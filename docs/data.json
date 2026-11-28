@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29 04:20",
+ "updated_at": "2026-11-29 04:25",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-11-29 04:07:35",
+   "newest": "2026-11-29 04:24:38",
    "backfill_days": 7,
    "last_rescan": "2026-11-29 03:00:47"
   },
@@ -18,7 +18,7 @@
    "last_rescan": "2026-11-29 03:00:47"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-11-29 03:57:22",
+   "newest": "2026-11-29 04:24:05",
    "backfill_days": 7,
    "last_rescan": "2026-11-29 03:00:47"
   },
@@ -466,13 +466,13 @@
    "titles": [
     "9시) 멘헤라버스 좀보이드 서버 출동!!!"
    ],
-   "checked": "2026-11-29 02:05:20"
+   "checked": "2026-11-29 04:25:22"
   },
   "298928541": {
    "titles": [
     "타요릴파도끼 좀보이드 하드코어 api 많관부 / 벌칙 마크 하드코어 켠왕"
    ],
-   "checked": "2026-11-29 04:15:25"
+   "checked": "2026-11-29 04:25:22"
   },
   "298930107": {
    "titles": [
@@ -500,6 +500,58 @@
   }
  },
  "items": [
+  {
+   "id": "213873825",
+   "type": "CLIP",
+   "title": "[클립][멘헤라버스 좀보이드] 목욕 중인 타요에게 난입하는 양도끼 / 양도끼 목욕 훔쳐보는 타요",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261129/567/ab0e5cf8-4ee3-4dd8-9f57-b4e0a7ce93c8/44927567_r.jpg",
+   "date": "2026-11-29 04:24:38",
+   "views": "0",
+   "duration": "1:10",
+   "url": "https://vod.afreecatv.com/player/213873825",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "lilpa0309"
+   ],
+   "origin_nick": "릴파♬",
+   "org_title_no": "",
+   "org_timestamp": "1795893878",
+   "broad_no": "298928571",
+   "b_title": "[클립][멘헤라버스 좀보이드] 목욕 중인 타요에게 난입하는 양도끼 / 양도끼 목욕 훔쳐보는 타요",
+   "title_history": [],
+   "broad_title": "9시) 멘헤라버스 좀보이드 서버 출동!!!",
+   "unedited": false
+  },
+  {
+   "id": "213873819",
+   "type": "CLIP",
+   "title": "[클립][멘헤라버스 좀보이드] 목욕 중인 타요에게 난입하는 양도끼 / 양도끼 목욕 훔쳐보는 타요",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261129/563/c2c5e622-c347-4b1f-9949-1fb10a3a68ff/44927563_r.jpg",
+   "date": "2026-11-29 04:24:19",
+   "views": "0",
+   "duration": "1:10",
+   "url": "https://vod.afreecatv.com/player/213873819",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "mingyeolhee"
+   ],
+   "origin_nick": "민결희",
+   "org_title_no": "",
+   "org_timestamp": "1795893859",
+   "broad_no": "298928541",
+   "b_title": "[클립][멘헤라버스 좀보이드] 목욕 중인 타요에게 난입하는 양도끼 / 양도끼 목욕 훔쳐보는 타요",
+   "title_history": [],
+   "broad_title": "타요릴파도끼 좀보이드 하드코어 api 많관부 / 벌칙 마크 하드코어 켠왕",
+   "unedited": false
+  },
   {
    "id": "213864977",
    "type": "CATCH",
@@ -586,7 +638,7 @@
    "streamer_nick": "플라즈마단",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261129/043/f49875d0-23fe-4d55-8451-d7d7c7616a81/44925043_r.jpg",
    "date": "2026-11-29 01:26:41",
-   "views": "87",
+   "views": "89",
    "duration": "2:07",
    "url": "https://vod.afreecatv.com/player/213862179",
    "keywords": [
@@ -612,7 +664,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261129/327/cd7707b7-15b8-444f-85c3-cc09e133e586/22096327_r.jpg",
    "date": "2026-11-29 00:10:39",
-   "views": "78",
+   "views": "80",
    "duration": "0:32",
    "url": "https://vod.afreecatv.com/player/213855081",
    "keywords": [
@@ -794,7 +846,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261128/333/b9948ffa-71f4-4f58-a329-e8a32ff0173a/44919333_r.jpg",
    "date": "2026-11-28 22:00:35",
-   "views": "84",
+   "views": "85",
    "duration": "2:10",
    "url": "https://vod.afreecatv.com/player/213841931",
    "keywords": [
@@ -820,7 +872,7 @@
    "streamer_nick": "Kohlhaas",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0013_480x270_light.png",
    "date": "2026-11-28 21:56:16",
-   "views": "6786",
+   "views": "6841",
    "duration": "0:23",
    "url": "https://vod.afreecatv.com/player/213841565",
    "keywords": [
@@ -872,7 +924,7 @@
    "streamer_nick": "주장._.",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261128/351/8db206ff-f258-4397-9d50-43b0762594a2/22092351_r.jpg",
    "date": "2026-11-28 21:14:09",
-   "views": "33",
+   "views": "34",
    "duration": "0:57",
    "url": "https://vod.afreecatv.com/player/213837245",
    "keywords": [
@@ -898,7 +950,7 @@
    "streamer_nick": "√주르기",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261128/611/b13d9aba-993d-45bf-9b34-f4ae05c9aaae/44916611_r.jpg",
    "date": "2026-11-28 20:34:52",
-   "views": "276",
+   "views": "277",
    "duration": "1:47",
    "url": "https://vod.afreecatv.com/player/213833489",
    "keywords": [
@@ -924,7 +976,7 @@
    "streamer_nick": "잔잔벼리♬",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261128/607/3ea995d3-5516-4859-adac-dbf580402aa1/22091607_r.jpg",
    "date": "2026-11-28 20:33:49",
-   "views": "71",
+   "views": "74",
    "duration": "0:18",
    "url": "https://vod.afreecatv.com/player/213833387",
    "keywords": [
