@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30 02:50",
+ "updated_at": "2026-11-30 02:55",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -13,7 +13,7 @@
    "last_rescan": "2026-11-30 00:00:42"
   },
   "도끼|CATCH": {
-   "newest": "2026-11-30 00:20:19",
+   "newest": "2026-11-30 02:54:24",
    "backfill_days": 7,
    "last_rescan": "2026-11-30 00:00:42"
   },
@@ -23,7 +23,7 @@
    "last_rescan": "2026-11-30 00:00:42"
   },
   "단코한끼|CATCH": {
-   "newest": "2026-11-30 00:55:36",
+   "newest": "2026-11-30 02:53:39",
    "backfill_days": 7,
    "last_rescan": "2026-11-30 00:00:42"
   },
@@ -575,7 +575,7 @@
     "타놀 시즌 6 공유체력 멘헤라버스",
     "타놀 시즌8 공유체력 멘헤라버스"
    ],
-   "checked": "2026-11-30 02:35:21"
+   "checked": "2026-11-30 02:55:20"
   },
   "298953549": {
    "titles": [
@@ -607,6 +607,58 @@
   }
  },
  "items": [
+  {
+   "id": "213963523",
+   "type": "CATCH",
+   "title": "[캐치][멘헤라버스 타요의놀이터] 혼자 몰래 다이아 풀셋 맞춘 타요ㅋㅋㅋㅋ / 릴파 : 뭐야? / 양도끼 : 결희 갑빠 하나 만들어놓고 / 민결희 : 나 생각해주는건 도끼밖에 없다",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261130/975/d611b0b4-da02-4736-8888-c1f644834da2/22117975_r.jpg",
+   "date": "2026-11-30 02:54:24",
+   "views": "0",
+   "duration": "0:48",
+   "url": "https://vod.afreecatv.com/player/213963523",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "lilpa0309"
+   ],
+   "origin_nick": "릴파♬",
+   "org_title_no": "",
+   "org_timestamp": "1795974864",
+   "broad_no": "298953297",
+   "b_title": "[캐치][멘헤라버스 타요의놀이터] 혼자 몰래 다이아 풀셋 맞춘 타요ㅋㅋㅋㅋ / 릴파 : 뭐야? / 양도끼 : 결희 갑빠 하나 만들어놓고 / 민결희 : 나 생각해주는건 도끼밖에 없다",
+   "title_history": [],
+   "broad_title": "9시) 멘헤라버스 이번에는 마크하코 도전기",
+   "unedited": false
+  },
+  {
+   "id": "213963493",
+   "type": "CATCH",
+   "title": "[캐치][멘헤라버스 타요의놀이터] 혼자 몰래 다이아 풀셋 맞춘 타요ㅋㅋㅋㅋ / 릴파 : 뭐야? / 양도끼 : 결희 갑빠 하나 만들어놓고 / 민결희 : 나 생각해주는건 도끼밖에 없다",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261130/971/a2f4de3d-7446-4156-82a5-c702bc9b6334/22117971_r.jpg",
+   "date": "2026-11-30 02:54:03",
+   "views": "0",
+   "duration": "0:48",
+   "url": "https://vod.afreecatv.com/player/213963493",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "mingyeolhee"
+   ],
+   "origin_nick": "민결희",
+   "org_title_no": "",
+   "org_timestamp": "1795974843",
+   "broad_no": "298953229",
+   "b_title": "[캐치][멘헤라버스 타요의놀이터] 혼자 몰래 다이아 풀셋 맞춘 타요ㅋㅋㅋㅋ / 릴파 : 뭐야? / 양도끼 : 결희 갑빠 하나 만들어놓고 / 민결희 : 나 생각해주는건 도끼밖에 없다",
+   "title_history": [],
+   "broad_title": "타놀 시즌8 공유체력 멘헤라버스",
+   "unedited": false
+  },
   {
    "id": "213951927",
    "type": "CLIP",
@@ -797,7 +849,7 @@
    "streamer_nick": "새결",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261129/517/8103040b-5ac5-43bf-a5b5-24a49dd4b90d/44946517_r.jpg",
    "date": "2026-11-29 22:25:48",
-   "views": "30",
+   "views": "31",
    "duration": "3:50",
    "url": "https://vod.afreecatv.com/player/213938239",
    "keywords": [
@@ -823,7 +875,7 @@
    "streamer_nick": "새결",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261129/509/887285e5-d23f-4262-b2b0-a6b750b1621d/44946509_r.jpg",
    "date": "2026-11-29 22:25:38",
-   "views": "22",
+   "views": "23",
    "duration": "3:48",
    "url": "https://vod.afreecatv.com/player/213938227",
    "keywords": [
@@ -979,7 +1031,7 @@
    "streamer_nick": "새결",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261129/741/4fb27bdb-1550-4952-be25-46594f9071d3/44943741_r.jpg",
    "date": "2026-11-29 21:08:27",
-   "views": "69",
+   "views": "70",
    "duration": "3:23",
    "url": "https://vod.afreecatv.com/player/213930211",
    "keywords": [
@@ -1551,7 +1603,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261129_22108155_1_r",
    "date": "2026-11-29 17:49:17",
-   "views": "137",
+   "views": "138",
    "duration": "0:32",
    "url": "https://vod.afreecatv.com/player/213911223",
    "keywords": [
@@ -1863,7 +1915,7 @@
    "streamer_nick": "딸기:Ð",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261129/371/deb98b57-b8dd-45d6-88d0-3e621d0bacdc/22104371_r.jpg",
    "date": "2026-11-29 14:59:50",
-   "views": "236",
+   "views": "238",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/213897869",
    "keywords": [
@@ -1941,7 +1993,7 @@
    "streamer_nick": "빙코크요",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261129_22104259_1_r",
    "date": "2026-11-29 14:54:01",
-   "views": "163",
+   "views": "165",
    "duration": "0:35",
    "url": "https://vod.afreecatv.com/player/213897453",
    "keywords": [
@@ -2019,7 +2071,7 @@
    "streamer_nick": "빙코크요",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261129_22103743_1_r",
    "date": "2026-11-29 14:21:24",
-   "views": "174",
+   "views": "175",
    "duration": "0:24",
    "url": "https://vod.afreecatv.com/player/213895293",
    "keywords": [
@@ -2123,7 +2175,7 @@
    "streamer_nick": "동그란펭귄_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261129/143/0898f470-8e37-47ed-9bba-e7033e7b4c46/22103143_r.jpg",
    "date": "2026-11-29 13:33:33",
-   "views": "381",
+   "views": "386",
    "duration": "0:37",
    "url": "https://vod.afreecatv.com/player/213892381",
    "keywords": [
@@ -2175,7 +2227,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261129_22100969_1_r",
    "date": "2026-11-29 08:44:01",
-   "views": "66",
+   "views": "67",
    "duration": "0:43",
    "url": "https://vod.afreecatv.com/player/213881241",
    "keywords": [
@@ -2201,7 +2253,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261129_22100955_1_r",
    "date": "2026-11-29 08:38:50",
-   "views": "144",
+   "views": "145",
    "duration": "0:53",
    "url": "https://vod.afreecatv.com/player/213881133",
    "keywords": [
