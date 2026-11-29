@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29 19:10",
+ "updated_at": "2026-11-29 19:15",
  "authors": [
   "양도끼"
  ],
@@ -10,6 +10,23 @@
   "양도끼": 12.0
  },
  "items": [
+  {
+   "id": "213919139",
+   "type": "POST",
+   "title": "여러분~",
+   "content": "제가 일어난.지 얼마 안됐어요 헤헷30~40분쯤에 킬게욧",
+   "date": "2026-11-29 19:11:57",
+   "url": "https://www.sooplive.com/station/yangdoki/post/213919139",
+   "author_id": "yangdoki",
+   "author_nick": "양도끼",
+   "station_id": "yangdoki",
+   "station_nick": "양도끼",
+   "thumbnail": null,
+   "photos": 0,
+   "views": 315,
+   "likes": 51,
+   "comments": 14
+  },
   {
    "id": "213816805",
    "type": "POST",
@@ -23,7 +40,7 @@
    "station_nick": "양도끼",
    "thumbnail": "https://stimg.sooplive.com/NORMAL_BBS/9/26435439/50881795853728594.png",
    "photos": 4,
-   "views": 1497,
+   "views": 1498,
    "likes": 114,
    "comments": 10
   },
