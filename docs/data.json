@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30 00:30",
+ "updated_at": "2026-11-30 00:35",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-11-29 23:11:40",
+   "newest": "2026-11-30 00:30:52",
    "backfill_days": 7,
    "last_rescan": "2026-11-30 00:00:42"
   },
@@ -18,7 +18,7 @@
    "last_rescan": "2026-11-30 00:00:42"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-11-30 00:16:05",
+   "newest": "2026-11-30 00:30:43",
    "backfill_days": 7,
    "last_rescan": "2026-11-30 00:00:42"
   },
@@ -545,7 +545,7 @@
    "titles": [
     "오퍼 m 질문 받습니다"
    ],
-   "checked": "2026-11-30 00:00:42"
+   "checked": "2026-11-30 00:35:20"
   },
   "298945131": {
    "titles": [
@@ -563,7 +563,7 @@
    "titles": [
     "여어"
    ],
-   "checked": "2026-11-30 00:00:42"
+   "checked": "2026-11-30 00:35:20"
   },
   "298953229": {
    "titles": [
@@ -583,9 +583,10 @@
     "타요 릴파 양도끼 민결희 돌아온 타요의 놀이터 시즌2",
     "타요 릴파 양도끼 민결희 돌아온 타요의 놀이터 시즌4",
     "타요 릴파 양도끼 민결희 돌아온 타요의 놀이터 시즌5",
-    "타요 릴파 양도끼 민결희 돌아온 타요의 놀이터 시즌6"
+    "타요 릴파 양도끼 민결희 돌아온 타요의 놀이터 시즌6",
+    "타요 릴파 양도끼 민결희 돌아온 타요의 놀이터 시즌7"
    ],
-   "checked": "2026-11-30 00:10:25"
+   "checked": "2026-11-30 00:35:20"
   },
   "298952161": {
    "titles": [
@@ -599,10 +600,88 @@
    "titles": [
     "9시) 멘헤라버스 이번에는 마크하코 도전기"
    ],
-   "checked": "2026-11-30 00:00:42"
+   "checked": "2026-11-30 00:35:20"
   }
  },
  "items": [
+  {
+   "id": "213951927",
+   "type": "CLIP",
+   "title": "[클립]타요의 놀이터 섭종콘서트 / 양도끼 - 어떻게 이별까지 사랑하겠어 널 사랑하는거지 / 타요 반응",
+   "streamer_id": "gsghost",
+   "streamer_nick": "√주르기",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261130/543/84bba724-a760-4556-b4b4-6fd70c607be6/44950543_r.jpg",
+   "date": "2026-11-30 00:30:52",
+   "views": "8",
+   "duration": "4:58",
+   "url": "https://vod.afreecatv.com/player/213951927",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "b13246"
+   ],
+   "origin_nick": "타요~",
+   "org_title_no": "",
+   "org_timestamp": "1795966252",
+   "broad_no": "298953549",
+   "b_title": "[클립]타요의 놀이터 섭종콘서트 / 양도끼 - 어떻게 이별까지 사랑하겠어 널 사랑하는거지 / 타요 반응",
+   "title_history": [],
+   "broad_title": "타요 릴파 양도끼 민결희 돌아온 타요의 놀이터 시즌7",
+   "unedited": false
+  },
+  {
+   "id": "213951917",
+   "type": "CLIP",
+   "title": "[클립][타놀6 섭종콘] 양도끼 - 어떻게 이별까지 사랑하겠어, 널 사랑하는 거지 (AKMU / 악뮤) // 타요 시점",
+   "streamer_id": "habeeya777",
+   "streamer_nick": "하비야",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261130/539/33d42509-7c4a-404f-a3b6-80fd3acf74ee/44950539_r.jpg",
+   "date": "2026-11-30 00:30:41",
+   "views": "4",
+   "duration": "4:58",
+   "url": "https://vod.afreecatv.com/player/213951917",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "b13246"
+   ],
+   "origin_nick": "타요~",
+   "org_title_no": "",
+   "org_timestamp": "1795966241",
+   "broad_no": "298953549",
+   "b_title": "[클립][타놀6 섭종콘] 양도끼 - 어떻게 이별까지 사랑하겠어, 널 사랑하는 거지 (AKMU / 악뮤) // 타요 시점",
+   "title_history": [],
+   "broad_title": "타요 릴파 양도끼 민결희 돌아온 타요의 놀이터 시즌7",
+   "unedited": false
+  },
+  {
+   "id": "213951889",
+   "type": "CLIP",
+   "title": "[클립]타놀 시즌6 섭종콘 양도끼 - 어떻게 이별까지 사랑하겠어, 널 사랑하는 거지(악동뮤지션)",
+   "streamer_id": "tmwmsgm",
+   "streamer_nick": "E익",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261130/529/e24e4463-5590-4e1b-abd9-e45cabf077ee/44950529_r.jpg",
+   "date": "2026-11-30 00:30:23",
+   "views": "8",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/213951889",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "lilpa0309"
+   ],
+   "origin_nick": "릴파♬",
+   "org_title_no": "",
+   "org_timestamp": "1795966223",
+   "broad_no": "298953297",
+   "b_title": "[클립]타놀 시즌6 섭종콘 양도끼 - 어떻게 이별까지 사랑하겠어, 널 사랑하는 거지(악동뮤지션)",
+   "title_history": [],
+   "broad_title": "9시) 멘헤라버스 이번에는 마크하코 도전기",
+   "unedited": false
+  },
   {
    "id": "213950793",
    "type": "CATCH",
@@ -611,7 +690,7 @@
    "streamer_nick": "주장._.",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261130/947/9f2595bf-9a78-4b57-bb7e-8a4e4ae84b01/22115947_r.jpg",
    "date": "2026-11-30 00:20:19",
-   "views": "9",
+   "views": "10",
    "duration": "0:44",
    "url": "https://vod.afreecatv.com/player/213950793",
    "keywords": [
@@ -652,7 +731,7 @@
    "broad_no": "298953549",
    "b_title": "[클립]\t릴파 민결희 양도끼 타요(?) 비명 공명",
    "title_history": [],
-   "broad_title": "타요 릴파 양도끼 민결희 돌아온 타요의 놀이터 시즌6",
+   "broad_title": "타요 릴파 양도끼 민결희 돌아온 타요의 놀이터 시즌7",
    "unedited": false
   },
   {
@@ -689,7 +768,7 @@
    "streamer_nick": "월룩이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261129/549/ad253031-e7d5-4971-b02b-b501b3023813/44946549_r.jpg",
    "date": "2026-11-29 22:26:37",
-   "views": "1600",
+   "views": "1625",
    "duration": "4:11",
    "url": "https://vod.afreecatv.com/player/213938317",
    "keywords": [
@@ -741,7 +820,7 @@
    "streamer_nick": "새결",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261129/509/887285e5-d23f-4262-b2b0-a6b750b1621d/44946509_r.jpg",
    "date": "2026-11-29 22:25:38",
-   "views": "17",
+   "views": "19",
    "duration": "3:48",
    "url": "https://vod.afreecatv.com/player/213938227",
    "keywords": [
@@ -808,7 +887,7 @@
    "broad_no": "298953549",
    "b_title": "[클립][타놀3 섭종콘] 양도끼 - 성간비행 (나카지마 메구미, 마크로스 프론티어 OST, 한국어 VER.) // 타요 시점",
    "title_history": [],
-   "broad_title": "타요 릴파 양도끼 민결희 돌아온 타요의 놀이터 시즌6",
+   "broad_title": "타요 릴파 양도끼 민결희 돌아온 타요의 놀이터 시즌7",
    "unedited": false
   },
   {
@@ -834,7 +913,7 @@
    "broad_no": "298953549",
    "b_title": "[타요 반응] 타놀 섭종콘3 / 양도끼 - 성간비행",
    "title_history": [],
-   "broad_title": "타요 릴파 양도끼 민결희 돌아온 타요의 놀이터 시즌6",
+   "broad_title": "타요 릴파 양도끼 민결희 돌아온 타요의 놀이터 시즌7",
    "unedited": false
   },
   {
@@ -897,7 +976,7 @@
    "streamer_nick": "새결",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261129/741/4fb27bdb-1550-4952-be25-46594f9071d3/44943741_r.jpg",
    "date": "2026-11-29 21:08:27",
-   "views": "61",
+   "views": "62",
    "duration": "3:23",
    "url": "https://vod.afreecatv.com/player/213930211",
    "keywords": [
@@ -912,7 +991,7 @@
    "broad_no": "298953549",
    "b_title": "[타요] 여태껏 5090 글카로 60hz로 방송한 양도끼... 모구구랑 친하지? 어울려",
    "title_history": [],
-   "broad_title": "타요 릴파 양도끼 민결희 돌아온 타요의 놀이터 시즌6",
+   "broad_title": "타요 릴파 양도끼 민결희 돌아온 타요의 놀이터 시즌7",
    "unedited": false
   },
   {
@@ -964,7 +1043,7 @@
    "broad_no": "298953549",
    "b_title": "[타요 반응] 양도끼 선물을 준다고? 내가? 너가 가져와, 데브펜 싸게 해줄게",
    "title_history": [],
-   "broad_title": "타요 릴파 양도끼 민결희 돌아온 타요의 놀이터 시즌6",
+   "broad_title": "타요 릴파 양도끼 민결희 돌아온 타요의 놀이터 시즌7",
    "unedited": false
   },
   {
@@ -1469,7 +1548,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261129_22108155_1_r",
    "date": "2026-11-29 17:49:17",
-   "views": "118",
+   "views": "119",
    "duration": "0:32",
    "url": "https://vod.afreecatv.com/player/213911223",
    "keywords": [
@@ -1781,7 +1860,7 @@
    "streamer_nick": "딸기:Ð",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261129/371/deb98b57-b8dd-45d6-88d0-3e621d0bacdc/22104371_r.jpg",
    "date": "2026-11-29 14:59:50",
-   "views": "185",
+   "views": "188",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/213897869",
    "keywords": [
@@ -1807,7 +1886,7 @@
    "streamer_nick": "빙코크요",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261129_22104335_1_r",
    "date": "2026-11-29 14:58:32",
-   "views": "75",
+   "views": "76",
    "duration": "0:34",
    "url": "https://vod.afreecatv.com/player/213897763",
    "keywords": [
@@ -1859,7 +1938,7 @@
    "streamer_nick": "빙코크요",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261129_22104259_1_r",
    "date": "2026-11-29 14:54:01",
-   "views": "124",
+   "views": "127",
    "duration": "0:35",
    "url": "https://vod.afreecatv.com/player/213897453",
    "keywords": [
@@ -1885,7 +1964,7 @@
    "streamer_nick": "빙코크요",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261129_22104219_1_r",
    "date": "2026-11-29 14:51:23",
-   "views": "136",
+   "views": "138",
    "duration": "0:56",
    "url": "https://vod.afreecatv.com/player/213897261",
    "keywords": [
@@ -1937,7 +2016,7 @@
    "streamer_nick": "빙코크요",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261129_22103743_1_r",
    "date": "2026-11-29 14:21:24",
-   "views": "133",
+   "views": "136",
    "duration": "0:24",
    "url": "https://vod.afreecatv.com/player/213895293",
    "keywords": [
@@ -2041,7 +2120,7 @@
    "streamer_nick": "동그란펭귄_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261129/143/0898f470-8e37-47ed-9bba-e7033e7b4c46/22103143_r.jpg",
    "date": "2026-11-29 13:33:33",
-   "views": "310",
+   "views": "311",
    "duration": "0:37",
    "url": "https://vod.afreecatv.com/player/213892381",
    "keywords": [
@@ -2067,7 +2146,7 @@
    "streamer_nick": "해피356",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261129_22103079_1_r",
    "date": "2026-11-29 13:28:55",
-   "views": "198",
+   "views": "199",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/213892111",
    "keywords": [
@@ -2223,7 +2302,7 @@
    "streamer_nick": "주장._.",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261129/497/5e498713-1388-4d72-a70e-483d7e192415/22100497_r.jpg",
    "date": "2026-11-29 07:08:16",
-   "views": "127",
+   "views": "128",
    "duration": "0:56",
    "url": "https://vod.afreecatv.com/player/213879029",
    "keywords": [
@@ -25231,7 +25310,7 @@
    "streamer_nick": "고려_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261018/907/7846e99d-03dd-4645-b2dc-f36f6cecaf2c/21391907_r.jpg",
    "date": "2026-10-18 21:22:26",
-   "views": "651",
+   "views": "652",
    "duration": "0:25",
    "url": "https://vod.afreecatv.com/player/210175285",
    "keywords": [
