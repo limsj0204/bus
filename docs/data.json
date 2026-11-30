@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30 18:04",
+ "updated_at": "2026-11-30 18:05",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-11-30 17:51:35",
+   "newest": "2026-11-30 18:02:50",
    "backfill_days": 7,
    "last_rescan": "2026-11-30 18:00:48"
   },
@@ -33,7 +33,7 @@
    "last_rescan": "2026-11-30 18:00:48"
   },
   "함장|CATCH": {
-   "newest": "2026-11-30 17:42:29",
+   "newest": "2026-11-30 18:04:57",
    "backfill_days": 7,
    "last_rescan": "2026-11-30 18:00:48"
   },
@@ -644,6 +644,32 @@
  },
  "items": [
   {
+   "id": "214001003",
+   "type": "CLIP",
+   "title": "[클립]양도끼 지금 주식 시작해도 누눙지보다 잘 할 것 같다?",
+   "streamer_id": "nzeladus",
+   "streamer_nick": "SunMoonStar",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261130/043/b9bf83c8-67a7-4146-b699-c2c561ca7d05/44963043_r.jpg",
+   "date": "2026-11-30 18:02:50",
+   "views": "1",
+   "duration": "1:26",
+   "url": "https://vod.afreecatv.com/player/214001003",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "wjdfogur98"
+   ],
+   "origin_nick": "대월향",
+   "org_title_no": "",
+   "org_timestamp": "1796029370",
+   "broad_no": "298969867",
+   "b_title": "[클립]양도끼 지금 주식 시작해도 누눙지보다 잘 할 것 같다?",
+   "title_history": [],
+   "broad_title": "블루점프 4기 우주함장 양도끼 인터뷰 + 거탐쇼!",
+   "unedited": false
+  },
+  {
    "id": "214000789",
    "type": "CLIP",
    "title": "[클립] 데뷔 방송에 자신감 넘치는 함장",
@@ -807,7 +833,7 @@
    "streamer_nick": "식량꽁처",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261130/671/596737ba-e711-4c1e-9f68-6301f5d04334/22123671_r.jpg",
    "date": "2026-11-30 17:42:21",
-   "views": "226",
+   "views": "243",
    "duration": "0:30",
    "url": "https://vod.afreecatv.com/player/213999319",
    "keywords": [
@@ -911,7 +937,7 @@
    "streamer_nick": "하이라잇생구",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1130/17/thumb/1796027084993311_R_7.jpg",
    "date": "2026-11-30 17:22:30",
-   "views": "28",
+   "views": "30",
    "duration": "0:57",
    "url": "https://vod.afreecatv.com/player/213997795",
    "keywords": [
@@ -1198,7 +1224,7 @@
    "streamer_nick": "구르는키위",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261130/435/e77c1934-4b83-48bb-b21f-e45edf47c53a/22122435_r.jpg",
    "date": "2026-11-30 15:43:31",
-   "views": "324",
+   "views": "335",
    "duration": "0:57",
    "url": "https://vod.afreecatv.com/player/213991447",
    "keywords": [
@@ -1276,7 +1302,7 @@
    "streamer_nick": "해피356",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261130_22122209_1_r",
    "date": "2026-11-30 15:15:51",
-   "views": "6",
+   "views": "7",
    "duration": "0:53",
    "url": "https://vod.afreecatv.com/player/213989989",
    "keywords": [
@@ -1380,7 +1406,7 @@
    "streamer_nick": "해피356",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261130_22121765_1_r",
    "date": "2026-11-30 14:31:24",
-   "views": "9",
+   "views": "10",
    "duration": "0:18",
    "url": "https://vod.afreecatv.com/player/213987347",
    "keywords": [
@@ -1484,7 +1510,7 @@
    "streamer_nick": "힙뚤♬",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261130/385/9ea15060-7b94-429a-a773-798c603216d6/22118385_r.jpg",
    "date": "2026-11-30 04:08:47",
-   "views": "424",
+   "views": "428",
    "duration": "0:20",
    "url": "https://vod.afreecatv.com/player/213967155",
    "keywords": [
@@ -1718,7 +1744,7 @@
    "streamer_nick": "주장._.",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261130/947/9f2595bf-9a78-4b57-bb7e-8a4e4ae84b01/22115947_r.jpg",
    "date": "2026-11-30 00:20:19",
-   "views": "1247",
+   "views": "1256",
    "duration": "0:44",
    "url": "https://vod.afreecatv.com/player/213950793",
    "keywords": [
@@ -2888,7 +2914,7 @@
    "streamer_nick": "딸기:Ð",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261129/371/deb98b57-b8dd-45d6-88d0-3e621d0bacdc/22104371_r.jpg",
    "date": "2026-11-29 14:59:50",
-   "views": "410",
+   "views": "411",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/213897869",
    "keywords": [
