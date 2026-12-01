@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01 15:15",
+ "updated_at": "2026-12-01 15:20",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-01 14:46:56",
+   "newest": "2026-12-01 15:15:32",
    "backfill_days": 7,
    "last_rescan": "2026-12-01 15:00:45"
   },
@@ -679,7 +679,7 @@
     "(거의) 한정판 굿즈 팝니다!!!!! 첫 굿즈입니다!!! 불성 포함!!",
     "즐거운 와우~"
    ],
-   "checked": "2026-12-01 01:35:20"
+   "checked": "2026-12-01 15:20:26"
   },
   "298973635": {
    "titles": [
@@ -750,6 +750,32 @@
  },
  "items": [
   {
+   "id": "214085103",
+   "type": "CLIP",
+   "title": "[클립]양도끼: 햇비한테 내가 얼마나 햇병아리로 보이겠어 / 햇비 반응",
+   "streamer_id": "crew124",
+   "streamer_nick": "펠레르",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261201_44986917_1_r",
+   "date": "2026-12-01 15:15:32",
+   "views": "2",
+   "duration": "1:14",
+   "url": "https://vod.afreecatv.com/player/214085103",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "htvv2i"
+   ],
+   "origin_nick": "햇비",
+   "org_title_no": "214045489",
+   "org_timestamp": "1796105732",
+   "broad_no": "298972495",
+   "b_title": "[클립]양도끼: 햇비한테 내가 얼마나 햇병아리로 보이겠어 / 햇비 반응",
+   "title_history": [],
+   "broad_title": "즐거운 와우~",
+   "unedited": false
+  },
+  {
    "id": "214083017",
    "type": "CLIP",
    "title": "[클립]함박이가 된 양도끼 (눙지반응)",
@@ -783,7 +809,7 @@
    "streamer_nick": "뚜삼잉",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261201_44986285_1_r",
    "date": "2026-12-01 14:35:53",
-   "views": "8",
+   "views": "9",
    "duration": "1:45",
    "url": "https://vod.afreecatv.com/player/214082579",
    "keywords": [
@@ -835,7 +861,7 @@
    "streamer_nick": "소세지빵사와",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261201_393_54ba4aa6-0345-41f4-a0b2-782e60e05e99_44985393_r&column=2&t=1796105334",
    "date": "2026-12-01 13:31:16",
-   "views": "21",
+   "views": "22",
    "duration": "1:25",
    "url": "https://vod.afreecatv.com/player/214079163",
    "keywords": [
@@ -887,7 +913,7 @@
    "streamer_nick": "플래너",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261201_22137551_1_r",
    "date": "2026-12-01 13:30:11",
-   "views": "40",
+   "views": "43",
    "duration": "0:45",
    "url": "https://vod.afreecatv.com/player/214079117",
    "keywords": [
@@ -939,7 +965,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261201_44985001_1_r",
    "date": "2026-12-01 13:02:37",
-   "views": "19",
+   "views": "22",
    "duration": "0:58",
    "url": "https://vod.afreecatv.com/player/214077695",
    "keywords": [
@@ -965,7 +991,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261201_44984971_1_r&column=2&t=1796097632",
    "date": "2026-12-01 12:59:37",
-   "views": "43",
+   "views": "44",
    "duration": "1:32",
    "url": "https://vod.afreecatv.com/player/214077575",
    "keywords": [
@@ -1095,7 +1121,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261201_22136075_1_r",
    "date": "2026-12-01 09:26:01",
-   "views": "108",
+   "views": "110",
    "duration": "0:21",
    "url": "https://vod.afreecatv.com/player/214069351",
    "keywords": [
@@ -1121,7 +1147,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261201_44982905_1_r",
    "date": "2026-12-01 08:18:57",
-   "views": "94",
+   "views": "96",
    "duration": "0:50",
    "url": "https://vod.afreecatv.com/player/214067363",
    "keywords": [
@@ -1147,7 +1173,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261201_22135567_1_r",
    "date": "2026-12-01 07:54:53",
-   "views": "114",
+   "views": "118",
    "duration": "0:40",
    "url": "https://vod.afreecatv.com/player/214066655",
    "keywords": [
@@ -1225,7 +1251,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261201_44979951_1_r",
    "date": "2026-12-01 02:04:02",
-   "views": "309",
+   "views": "310",
    "duration": "3:03",
    "url": "https://vod.afreecatv.com/player/214052821",
    "keywords": [
@@ -1251,7 +1277,7 @@
    "streamer_nick": "동그란펭귄_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261201/053/8ed3420a-6081-4ecd-a830-f3481dcf74b2/22132053_r.jpg",
    "date": "2026-12-01 00:07:28",
-   "views": "513",
+   "views": "515",
    "duration": "0:30",
    "url": "https://vod.afreecatv.com/player/214039729",
    "keywords": [
@@ -1329,7 +1355,7 @@
    "streamer_nick": "하이라잇생구",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261130_031_cb95775e-7822-4ba9-b334-e1309bf945ff_44974031_r&column=2&t=1796049128",
    "date": "2026-11-30 23:27:48",
-   "views": "768",
+   "views": "772",
    "duration": "2:21",
    "url": "https://vod.afreecatv.com/player/214034539",
    "keywords": [
@@ -1797,7 +1823,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261130/405/c34f2e6f-c650-4a51-8dd9-87a051df4263/22126405_r.jpg",
    "date": "2026-11-30 19:58:11",
-   "views": "1605",
+   "views": "1607",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/214011489",
    "keywords": [
@@ -2189,7 +2215,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261130/265/625a4266-3752-4e4e-99d4-f13b621493f6/22124265_r.jpg",
    "date": "2026-11-30 18:13:52",
-   "views": "420",
+   "views": "421",
    "duration": "0:44",
    "url": "https://vod.afreecatv.com/player/214001941",
    "keywords": [
@@ -2529,7 +2555,7 @@
    "streamer_nick": "식량꽁처",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261130/671/596737ba-e711-4c1e-9f68-6301f5d04334/22123671_r.jpg",
    "date": "2026-11-30 17:42:21",
-   "views": "782",
+   "views": "783",
    "duration": "0:30",
    "url": "https://vod.afreecatv.com/player/213999319",
    "keywords": [
@@ -2920,7 +2946,7 @@
    "streamer_nick": "구르는키위",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261130/435/e77c1934-4b83-48bb-b21f-e45edf47c53a/22122435_r.jpg",
    "date": "2026-11-30 15:43:31",
-   "views": "1535",
+   "views": "1538",
    "duration": "0:57",
    "url": "https://vod.afreecatv.com/player/213991447",
    "keywords": [
@@ -2946,7 +2972,7 @@
    "streamer_nick": "해피356",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261130_22122255_1_r",
    "date": "2026-11-30 15:23:54",
-   "views": "142",
+   "views": "145",
    "duration": "0:59",
    "url": "https://vod.afreecatv.com/player/213990417",
    "keywords": [
@@ -3024,7 +3050,7 @@
    "streamer_nick": "해피356",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261130_22122095_1_r",
    "date": "2026-11-30 15:05:29",
-   "views": "251",
+   "views": "253",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/213989321",
    "keywords": [
@@ -3102,7 +3128,7 @@
    "streamer_nick": "해피356",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261130_22121765_1_r",
    "date": "2026-11-30 14:31:24",
-   "views": "212",
+   "views": "214",
    "duration": "0:18",
    "url": "https://vod.afreecatv.com/player/213987347",
    "keywords": [
@@ -3206,7 +3232,7 @@
    "streamer_nick": "힙뚤♬",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261130/385/9ea15060-7b94-429a-a773-798c603216d6/22118385_r.jpg",
    "date": "2026-11-30 04:08:47",
-   "views": "849",
+   "views": "850",
    "duration": "0:20",
    "url": "https://vod.afreecatv.com/player/213967155",
    "keywords": [
@@ -7367,7 +7393,7 @@
    "streamer_nick": "주서리．",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261126/275/ef930a8f-0b31-45df-82c1-420f8428fa36/22064275_r.jpg",
    "date": "2026-11-26 23:26:55",
-   "views": "78",
+   "views": "79",
    "duration": "0:11",
    "url": "https://vod.afreecatv.com/player/213680169",
    "keywords": [
