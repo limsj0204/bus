@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03 03:55",
+ "updated_at": "2026-12-03 04:01",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -13,7 +13,7 @@
    "last_rescan": "2026-12-03 03:00:46"
   },
   "도끼|CATCH": {
-   "newest": "2026-12-03 03:25:51",
+   "newest": "2026-12-03 03:55:39",
    "backfill_days": 7,
    "last_rescan": "2026-12-03 03:00:46"
   },
@@ -837,9 +837,10 @@
     "안녕하세요 5부 소화시키면서 카페 보기",
     "[로이세끼2] 안녕하세요 7부 오늘부터 진짜 시간 깝니다",
     "[로이세끼2] 안녕하세요 8부 밭 복구하기",
-    "[로이세끼2] 안녕하세요 9부 선배님 강화 돕기"
+    "[로이세끼2] 안녕하세요 9부 선배님 강화 돕기",
+    "안녕하세요 20부 진짜 방종"
    ],
-   "checked": "2026-12-02 21:45:28"
+   "checked": "2026-12-03 04:00:48"
   },
   "299017941": {
    "titles": [
@@ -884,6 +885,32 @@
   }
  },
  "items": [
+  {
+   "id": "214258997",
+   "type": "CATCH",
+   "title": "[캐치]좀보이드 전자레인지에 캔을 넣은 양도끼님 보는 힌콕:현실에서 하면 안되나?",
+   "streamer_id": "suuma121212",
+   "streamer_nick": "빙코크요",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261203_22168365_1_r",
+   "date": "2026-12-03 03:55:39",
+   "views": "0",
+   "duration": "0:40",
+   "url": "https://vod.afreecatv.com/player/214258997",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "hinqocorv"
+   ],
+   "origin_nick": "힌콕",
+   "org_title_no": "214251355",
+   "org_timestamp": "1796237739",
+   "broad_no": "299015637",
+   "b_title": "[캐치]좀보이드 전자레인지에 캔을 넣은 양도끼님 보는 힌콕:현실에서 하면 안되나?",
+   "title_history": [],
+   "broad_title": "안녕하세요 20부 진짜 방종",
+   "unedited": false
+  },
   {
    "id": "214241795",
    "type": "CLIP",
@@ -970,7 +997,7 @@
    "streamer_nick": "식량꽁처",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261203_45030159_1_r",
    "date": "2026-12-03 00:02:08",
-   "views": "83",
+   "views": "84",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/214239793",
    "keywords": [
@@ -1022,7 +1049,7 @@
    "streamer_nick": "닥스훈트랑",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261202/853/d985e440-e176-42e3-8cd0-00a40ca39a03/45029853_r.jpg",
    "date": "2026-12-02 23:52:30",
-   "views": "11",
+   "views": "12",
    "duration": "3:11",
    "url": "https://vod.afreecatv.com/player/214238641",
    "keywords": [
@@ -1048,7 +1075,7 @@
    "streamer_nick": "historia",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261202/255/53096565-b01c-4901-bc04-2853c98a74eb/45029255_r.jpg",
    "date": "2026-12-02 23:38:02",
-   "views": "17",
+   "views": "18",
    "duration": "2:21",
    "url": "https://vod.afreecatv.com/player/214236681",
    "keywords": [
@@ -1074,7 +1101,7 @@
    "streamer_nick": "닥스훈트랑",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261202/043/226daa13-c0a6-459f-a47f-3b9e6441a375/45029043_r.jpg",
    "date": "2026-12-02 23:33:21",
-   "views": "11",
+   "views": "12",
    "duration": "2:37",
    "url": "https://vod.afreecatv.com/player/214236027",
    "keywords": [
@@ -1516,7 +1543,7 @@
    "streamer_nick": "닥스훈트랑",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261202/841/8d622bb6-4ccf-4365-a5ff-6c5ab6596f4e/22160841_r.jpg",
    "date": "2026-12-02 20:57:53",
-   "views": "89",
+   "views": "92",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/214215717",
    "keywords": [
@@ -1542,7 +1569,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261202/447/8d50c476-cbce-4272-9845-a7b78ceae7e0/22160447_r.jpg",
    "date": "2026-12-02 20:40:44",
-   "views": "130",
+   "views": "133",
    "duration": "0:32",
    "url": "https://vod.afreecatv.com/player/214213695",
    "keywords": [
@@ -1552,7 +1579,7 @@
     "spbabobj"
    ],
    "origin_nick": "머독",
-   "org_title_no": "",
+   "org_title_no": "214258937",
    "org_timestamp": "1796211644",
    "broad_no": "299026573",
    "b_title": "[캐치][2026 SOOP 시상] 올해의 스트리머 수상에 레드윙즈(민결희, 양도끼, 강희또, 따린, 프리터)에게 축하받았다는 머독",
@@ -2530,7 +2557,7 @@
    "streamer_nick": "낭닥",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261201_22139769_1_r",
    "date": "2026-12-01 16:58:32",
-   "views": "391",
+   "views": "392",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/214091941",
    "keywords": [
