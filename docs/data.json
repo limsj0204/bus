@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02 17:30",
+ "updated_at": "2026-12-02 17:35",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-02 16:58:07",
+   "newest": "2026-12-02 17:30:35",
    "backfill_days": 7,
    "last_rescan": "2026-12-02 15:00:46"
   },
@@ -841,9 +841,41 @@
     "한세긴 버스터콜"
    ],
    "checked": "2026-12-02 17:20:28"
+  },
+  "299015701": {
+   "titles": [
+    "6시) 천타버스 12월 굿즈 티타임"
+   ],
+   "checked": "2026-12-02 17:35:21"
   }
  },
  "items": [
+  {
+   "id": "214195719",
+   "type": "CLIP",
+   "title": "[클립]일본어로 자기소개하는 양도끼 / 천양 반응",
+   "streamer_id": "smilodon17",
+   "streamer_nick": "스밀로돈_",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261202/899/fad4184b-ac52-44fe-98c3-c59e19aaa052/45015899_r.jpg",
+   "date": "2026-12-02 17:30:35",
+   "views": "7",
+   "duration": "0:53",
+   "url": "https://vod.afreecatv.com/player/214195719",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "243000"
+   ],
+   "origin_nick": "천양",
+   "org_title_no": "",
+   "org_timestamp": "1796200235",
+   "broad_no": "299015701",
+   "b_title": "[클립]일본어로 자기소개하는 양도끼 / 천양 반응",
+   "title_history": [],
+   "broad_title": "6시) 천타버스 12월 굿즈 티타임",
+   "unedited": false
+  },
   {
    "id": "214190809",
    "type": "CLIP",
@@ -852,7 +884,7 @@
    "streamer_nick": "플래너",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261202/827/4a825f85-78b3-4dac-a918-45565c2b9920/45014827_r.jpg",
    "date": "2026-12-02 16:12:48",
-   "views": "103",
+   "views": "108",
    "duration": "0:35",
    "url": "https://vod.afreecatv.com/player/214190809",
    "keywords": [
@@ -878,7 +910,7 @@
    "streamer_nick": "페데리쿵",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261202/465/e0866bb8-11e5-4ccb-a0ab-d4bd13eba2a2/45014465_r.jpg",
    "date": "2026-12-02 15:47:54",
-   "views": "17",
+   "views": "18",
    "duration": "2:27",
    "url": "https://vod.afreecatv.com/player/214189403",
    "keywords": [
@@ -930,7 +962,7 @@
    "streamer_nick": "라트",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261202/685/feb94442-8c6d-43d2-b93f-0f1929d77bdb/45013685_r.jpg",
    "date": "2026-12-02 14:44:46",
-   "views": "90",
+   "views": "93",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/214186215",
    "keywords": [
@@ -956,7 +988,7 @@
    "streamer_nick": "정말이러지마",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261202/657/9464ad8c-6c4d-4cc1-94c8-5d6729261427/45013657_r.jpg",
    "date": "2026-12-02 14:42:10",
-   "views": "64",
+   "views": "65",
    "duration": "1:40",
    "url": "https://vod.afreecatv.com/player/214186097",
    "keywords": [
@@ -982,7 +1014,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261202_45011689_1_r&column=2&t=1796177359",
    "date": "2026-12-02 11:07:59",
-   "views": "139",
+   "views": "140",
    "duration": "1:18",
    "url": "https://vod.afreecatv.com/player/214177447",
    "keywords": [
@@ -1008,7 +1040,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261202_45011591_1_r&column=2&t=1796176326",
    "date": "2026-12-02 10:50:02",
-   "views": "171",
+   "views": "174",
    "duration": "1:08",
    "url": "https://vod.afreecatv.com/player/214176873",
    "keywords": [
@@ -1086,7 +1118,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261202/329/316d62c6-bc22-4bfc-bc77-c0e63a4893ea/45006329_r.jpg",
    "date": "2026-12-02 01:14:45",
-   "views": "275",
+   "views": "277",
    "duration": "1:44",
    "url": "https://vod.afreecatv.com/player/214152011",
    "keywords": [
@@ -1164,7 +1196,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261201_45001447_1_r&column=2&t=1796134018",
    "date": "2026-12-01 23:04:38",
-   "views": "276",
+   "views": "278",
    "duration": "3:46",
    "url": "https://vod.afreecatv.com/player/214134443",
    "keywords": [
@@ -1476,7 +1508,7 @@
    "streamer_nick": "하이라잇생구",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261201_335_1303cefc-2230-4e55-b935-73b140ea0b56_44991335_r&column=2&t=1796118825",
    "date": "2026-12-01 18:48:16",
-   "views": "195",
+   "views": "196",
    "duration": "3:37",
    "url": "https://vod.afreecatv.com/player/214101947",
    "keywords": [
@@ -1580,7 +1612,7 @@
    "streamer_nick": "빙이닝",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261201/305/df0de4b5-bf15-4caa-a2e2-fca50017656b/22141305_r.jpg",
    "date": "2026-12-01 18:37:31",
-   "views": "225",
+   "views": "226",
    "duration": "0:40",
    "url": "https://vod.afreecatv.com/player/214100785",
    "keywords": [
@@ -2022,7 +2054,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261201_44984783_1_r&column=2&t=1796096563",
    "date": "2026-12-01 12:41:54",
-   "views": "78",
+   "views": "79",
    "duration": "2:36",
    "url": "https://vod.afreecatv.com/player/214076775",
    "keywords": [
@@ -2178,7 +2210,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261201_22135567_1_r",
    "date": "2026-12-01 07:54:53",
-   "views": "377",
+   "views": "379",
    "duration": "0:40",
    "url": "https://vod.afreecatv.com/player/214066655",
    "keywords": [
@@ -2282,7 +2314,7 @@
    "streamer_nick": "동그란펭귄_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261201/053/8ed3420a-6081-4ecd-a830-f3481dcf74b2/22132053_r.jpg",
    "date": "2026-12-01 00:07:28",
-   "views": "856",
+   "views": "857",
    "duration": "0:30",
    "url": "https://vod.afreecatv.com/player/214039729",
    "keywords": [
@@ -3951,7 +3983,7 @@
    "streamer_nick": "구르는키위",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261130/435/e77c1934-4b83-48bb-b21f-e45edf47c53a/22122435_r.jpg",
    "date": "2026-11-30 15:43:31",
-   "views": "1927",
+   "views": "1928",
    "duration": "0:57",
    "url": "https://vod.afreecatv.com/player/213991447",
    "keywords": [
