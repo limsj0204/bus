@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03 00:30",
+ "updated_at": "2026-12-03 00:35",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,22 +8,22 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-03 00:17:49",
+   "newest": "2026-12-03 00:32:32",
    "backfill_days": 7,
    "last_rescan": "2026-12-03 00:00:47"
   },
   "도끼|CATCH": {
-   "newest": "2026-12-03 00:28:03",
+   "newest": "2026-12-03 00:32:27",
    "backfill_days": 7,
    "last_rescan": "2026-12-03 00:00:47"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-03 00:03:06",
+   "newest": "2026-12-03 00:32:32",
    "backfill_days": 7,
    "last_rescan": "2026-12-03 00:00:47"
   },
   "단코한끼|CATCH": {
-   "newest": "2026-12-03 00:28:03",
+   "newest": "2026-12-03 00:32:27",
    "backfill_days": 7,
    "last_rescan": "2026-12-03 00:00:47"
   },
@@ -867,9 +867,10 @@
   },
   "299020169": {
    "titles": [
-    "[블리즈]💙그들과 더빙을 (W. 마로니, 양도끼, 탐랑)"
+    "[블리즈]💙그들과 더빙을 (W. 마로니, 양도끼, 탐랑)",
+    "[스윗와남HELP]💙후.. 마법학교 합격했다 이제 와우동만 들어가면된다"
    ],
-   "checked": "2026-12-03 00:00:47"
+   "checked": "2026-12-03 00:35:24"
   },
   "299016491": {
    "titles": [
@@ -887,7 +888,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261203_45030739_1_r",
    "date": "2026-12-03 00:17:49",
-   "views": "2",
+   "views": "3",
    "duration": "3:50",
    "url": "https://vod.afreecatv.com/player/214241795",
    "keywords": [
@@ -913,7 +914,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261203_45030699_1_r",
    "date": "2026-12-03 00:17:10",
-   "views": "5",
+   "views": "7",
    "duration": "4:35",
    "url": "https://vod.afreecatv.com/player/214241707",
    "keywords": [
@@ -939,7 +940,7 @@
    "streamer_nick": "식량꽁처",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261203_45030219_1_r",
    "date": "2026-12-03 00:03:38",
-   "views": "20",
+   "views": "31",
    "duration": "3:04",
    "url": "https://vod.afreecatv.com/player/214240025",
    "keywords": [
@@ -965,7 +966,7 @@
    "streamer_nick": "식량꽁처",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261203_45030159_1_r",
    "date": "2026-12-03 00:02:08",
-   "views": "22",
+   "views": "30",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/214239793",
    "keywords": [
@@ -1006,7 +1007,7 @@
    "broad_no": "299020169",
    "b_title": "[클립]윤이제님 - 더빙게임 트럭게이 2(W. 마로니, 양도끼, 탐랑)",
    "title_history": [],
-   "broad_title": "[블리즈]💙그들과 더빙을 (W. 마로니, 양도끼, 탐랑)",
+   "broad_title": "[스윗와남HELP]💙후.. 마법학교 합격했다 이제 와우동만 들어가면된다",
    "unedited": false
   },
   {
@@ -1032,7 +1033,7 @@
    "broad_no": "299020169",
    "b_title": "[클립]윤이제님 - 더빙게임 트럭게이 1(W. 마로니, 양도끼, 탐랑)",
    "title_history": [],
-   "broad_title": "[블리즈]💙그들과 더빙을 (W. 마로니, 양도끼, 탐랑)",
+   "broad_title": "[스윗와남HELP]💙후.. 마법학교 합격했다 이제 와우동만 들어가면된다",
    "unedited": false
   },
   {
@@ -1043,7 +1044,7 @@
    "streamer_nick": "historia",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261202/255/53096565-b01c-4901-bc04-2853c98a74eb/45029255_r.jpg",
    "date": "2026-12-02 23:38:02",
-   "views": "5",
+   "views": "6",
    "duration": "2:21",
    "url": "https://vod.afreecatv.com/player/214236681",
    "keywords": [
@@ -1084,7 +1085,7 @@
    "broad_no": "299020169",
    "b_title": "[클립]윤이제님 - 더빙게임 스즈메의 문단속(W. 마로니, 양도끼, 탐랑)",
    "title_history": [],
-   "broad_title": "[블리즈]💙그들과 더빙을 (W. 마로니, 양도끼, 탐랑)",
+   "broad_title": "[스윗와남HELP]💙후.. 마법학교 합격했다 이제 와우동만 들어가면된다",
    "unedited": false
   },
   {
@@ -1095,7 +1096,7 @@
    "streamer_nick": "닥스훈트랑",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261202/465/48166d97-09c2-4c5f-8389-061799ca66b5/22164465_r.jpg",
    "date": "2026-12-02 23:19:43",
-   "views": "3",
+   "views": "4",
    "duration": "0:40",
    "url": "https://vod.afreecatv.com/player/214234321",
    "keywords": [
@@ -1110,7 +1111,7 @@
    "broad_no": "299020169",
    "b_title": "[캐치]윤이제님 - 더빙게임 아뇨 뚱인데요(W. 마로니, 양도끼, 탐랑)",
    "title_history": [],
-   "broad_title": "[블리즈]💙그들과 더빙을 (W. 마로니, 양도끼, 탐랑)",
+   "broad_title": "[스윗와남HELP]💙후.. 마법학교 합격했다 이제 와우동만 들어가면된다",
    "unedited": false
   },
   {
@@ -1136,7 +1137,7 @@
    "broad_no": "299020169",
    "b_title": "[클립]윤이제님 - 더빙게임 사랑은열린문 (W. 양도끼, 탐랑)",
    "title_history": [],
-   "broad_title": "[블리즈]💙그들과 더빙을 (W. 마로니, 양도끼, 탐랑)",
+   "broad_title": "[스윗와남HELP]💙후.. 마법학교 합격했다 이제 와우동만 들어가면된다",
    "unedited": false
   },
   {
@@ -1162,7 +1163,7 @@
    "broad_no": "299020169",
    "b_title": "[클립]윤이제님 - 더빙게임 타짜(W. 마로니, 양도끼, 탐랑)",
    "title_history": [],
-   "broad_title": "[블리즈]💙그들과 더빙을 (W. 마로니, 양도끼, 탐랑)",
+   "broad_title": "[스윗와남HELP]💙후.. 마법학교 합격했다 이제 와우동만 들어가면된다",
    "unedited": false
   },
   {
@@ -1188,7 +1189,7 @@
    "broad_no": "299020169",
    "b_title": "[클립]윤이제님 - 더빙게임 셋쇼마루,카라(양도끼, 탐랑)",
    "title_history": [],
-   "broad_title": "[블리즈]💙그들과 더빙을 (W. 마로니, 양도끼, 탐랑)",
+   "broad_title": "[스윗와남HELP]💙후.. 마법학교 합격했다 이제 와우동만 들어가면된다",
    "unedited": false
   },
   {
@@ -1214,7 +1215,7 @@
    "broad_no": "299020169",
    "b_title": "[클립]윤이제님 - 더빙게임 바람(W. 마로니, 양도끼, 탐랑)",
    "title_history": [],
-   "broad_title": "[블리즈]💙그들과 더빙을 (W. 마로니, 양도끼, 탐랑)",
+   "broad_title": "[스윗와남HELP]💙후.. 마법학교 합격했다 이제 와우동만 들어가면된다",
    "unedited": false
   },
   {
@@ -1240,7 +1241,7 @@
    "broad_no": "299020169",
    "b_title": "[클립]윤이제님 - 더빙게임 이지두댄스(W. 마로니, 양도끼, 탐랑)",
    "title_history": [],
-   "broad_title": "[블리즈]💙그들과 더빙을 (W. 마로니, 양도끼, 탐랑)",
+   "broad_title": "[스윗와남HELP]💙후.. 마법학교 합격했다 이제 와우동만 들어가면된다",
    "unedited": false
   },
   {
@@ -1266,7 +1267,7 @@
    "broad_no": "299020169",
    "b_title": "[클립]윤이제님 - 더빙게임 핑구(W. 마로니, 양도끼, 탐랑)",
    "title_history": [],
-   "broad_title": "[블리즈]💙그들과 더빙을 (W. 마로니, 양도끼, 탐랑)",
+   "broad_title": "[스윗와남HELP]💙후.. 마법학교 합격했다 이제 와우동만 들어가면된다",
    "unedited": false
   },
   {
@@ -1277,7 +1278,7 @@
    "streamer_nick": "골든햐무스타",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261202/193/18d4136d-e925-4c73-a206-cbea912e1171/45025193_r.jpg",
    "date": "2026-12-02 22:11:07",
-   "views": "75",
+   "views": "78",
    "duration": "3:00",
    "url": "https://vod.afreecatv.com/player/214225309",
    "keywords": [
@@ -1318,7 +1319,7 @@
    "broad_no": "299020169",
    "b_title": "[클립]윤이제님 - 더빙게임 귀멸의칼날(W. 마로니, 양도끼, 탐랑)",
    "title_history": [],
-   "broad_title": "[블리즈]💙그들과 더빙을 (W. 마로니, 양도끼, 탐랑)",
+   "broad_title": "[스윗와남HELP]💙후.. 마법학교 합격했다 이제 와우동만 들어가면된다",
    "unedited": false
   },
   {
@@ -1344,7 +1345,7 @@
    "broad_no": "299020169",
    "b_title": "[클립]윤이제니 - 더빙게임 극한직업(W. 마로니, 양도끼, 탐랑)",
    "title_history": [],
-   "broad_title": "[블리즈]💙그들과 더빙을 (W. 마로니, 양도끼, 탐랑)",
+   "broad_title": "[스윗와남HELP]💙후.. 마법학교 합격했다 이제 와우동만 들어가면된다",
    "unedited": false
   },
   {
@@ -1370,7 +1371,7 @@
    "broad_no": "299020169",
    "b_title": "[클립]윤이제님 - 더빙게임 병맛 말죽거리(W. 마로니, 양도끼, 탐랑)",
    "title_history": [],
-   "broad_title": "[블리즈]💙그들과 더빙을 (W. 마로니, 양도끼, 탐랑)",
+   "broad_title": "[스윗와남HELP]💙후.. 마법학교 합격했다 이제 와우동만 들어가면된다",
    "unedited": false
   },
   {
@@ -1381,7 +1382,7 @@
    "streamer_nick": "닥스훈트랑",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261202/899/8e893a7c-b11b-4faf-9bc1-c3567a97e831/22161899_r.jpg",
    "date": "2026-12-02 21:38:37",
-   "views": "10",
+   "views": "11",
    "duration": "0:45",
    "url": "https://vod.afreecatv.com/player/214220951",
    "keywords": [
@@ -1396,7 +1397,7 @@
    "broad_no": "299020169",
    "b_title": "[캐치]윤이제님 - 더빙게임 중성마녀(W. 마로니, 양도끼, 탐랑)",
    "title_history": [],
-   "broad_title": "[블리즈]💙그들과 더빙을 (W. 마로니, 양도끼, 탐랑)",
+   "broad_title": "[스윗와남HELP]💙후.. 마법학교 합격했다 이제 와우동만 들어가면된다",
    "unedited": false
   },
   {
@@ -1422,7 +1423,7 @@
    "broad_no": "299020169",
    "b_title": "[클립]윤이제님 - 더빙게임 케로로 발음테스트 (W. 마로니, 양도끼, 탐랑)",
    "title_history": [],
-   "broad_title": "[블리즈]💙그들과 더빙을 (W. 마로니, 양도끼, 탐랑)",
+   "broad_title": "[스윗와남HELP]💙후.. 마법학교 합격했다 이제 와우동만 들어가면된다",
    "unedited": false
   },
   {
@@ -1448,7 +1449,7 @@
    "broad_no": "299020169",
    "b_title": "[클립]윤이제님 - 더빙게임 막장드라마(W. 마로니, 양도끼, 탐랑)",
    "title_history": [],
-   "broad_title": "[블리즈]💙그들과 더빙을 (W. 마로니, 양도끼, 탐랑)",
+   "broad_title": "[스윗와남HELP]💙후.. 마법학교 합격했다 이제 와우동만 들어가면된다",
    "unedited": false
   },
   {
@@ -1474,7 +1475,7 @@
    "broad_no": "299020169",
    "b_title": "[클립]윤이제님 - 더빙게임 치이카와 인어섬(W. 마로니, 양도끼, 탐랑)",
    "title_history": [],
-   "broad_title": "[블리즈]💙그들과 더빙을 (W. 마로니, 양도끼, 탐랑)",
+   "broad_title": "[스윗와남HELP]💙후.. 마법학교 합격했다 이제 와우동만 들어가면된다",
    "unedited": false
   },
   {
@@ -1485,7 +1486,7 @@
    "streamer_nick": "어머멍",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261202/361/66b6147f-9acb-4856-a578-ea323935a639/45022361_r.jpg",
    "date": "2026-12-02 21:07:28",
-   "views": "18",
+   "views": "19",
    "duration": "1:40",
    "url": "https://vod.afreecatv.com/player/214216921",
    "keywords": [
@@ -1495,7 +1496,7 @@
     "marronie"
    ],
    "origin_nick": "마로니!",
-   "org_title_no": "",
+   "org_title_no": "214242427",
    "org_timestamp": "1796213248",
    "broad_no": "299018583",
    "b_title": "[클립]로니 - 마로니 섬의 비밀 ( 로니, 이제, 도끼, 탐랑 )",
@@ -1511,7 +1512,7 @@
    "streamer_nick": "닥스훈트랑",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261202/841/8d622bb6-4ccf-4365-a5ff-6c5ab6596f4e/22160841_r.jpg",
    "date": "2026-12-02 20:57:53",
-   "views": "22",
+   "views": "24",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/214215717",
    "keywords": [
@@ -1526,7 +1527,7 @@
    "broad_no": "299020169",
    "b_title": "[캐치]윤이제님 - 더빙게임 올림푸스(윤이제,마로니,양도끼,탐랑)",
    "title_history": [],
-   "broad_title": "[블리즈]💙그들과 더빙을 (W. 마로니, 양도끼, 탐랑)",
+   "broad_title": "[스윗와남HELP]💙후.. 마법학교 합격했다 이제 와우동만 들어가면된다",
    "unedited": false
   },
   {
@@ -1537,7 +1538,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261202/447/8d50c476-cbce-4272-9845-a7b78ceae7e0/22160447_r.jpg",
    "date": "2026-12-02 20:40:44",
-   "views": "77",
+   "views": "78",
    "duration": "0:32",
    "url": "https://vod.afreecatv.com/player/214213695",
    "keywords": [
@@ -1875,7 +1876,7 @@
    "streamer_nick": "지나가는오팡",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261202_22153361_1_r",
    "date": "2026-12-02 07:58:25",
-   "views": "94",
+   "views": "95",
    "duration": "0:30",
    "url": "https://vod.afreecatv.com/player/214171521",
    "keywords": [
@@ -3305,7 +3306,7 @@
    "streamer_nick": "동그란펭귄_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261130/049/0ff9ba65-1249-4444-a4a3-fe02e79989e0/22129049_r.jpg",
    "date": "2026-11-30 21:55:18",
-   "views": "452",
+   "views": "453",
    "duration": "0:46",
    "url": "https://vod.afreecatv.com/player/214023799",
    "keywords": [
