@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03 20:31",
+ "updated_at": "2026-12-03 20:34",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-03 19:12:12",
+   "newest": "2026-12-03 20:31:30",
    "backfill_days": 7,
    "last_rescan": "2026-12-03 18:00:45"
   },
@@ -915,9 +915,67 @@
     "새히랑 🩵 33/330"
    ],
    "checked": "2026-12-03 20:10:33"
+  },
+  "299047879": {
+   "titles": [
+    "[UR:L] 버추얼 콘서트 월드컵"
+   ],
+   "checked": "2026-12-03 20:33:42"
   }
  },
  "items": [
+  {
+   "id": "214305587",
+   "type": "CLIP",
+   "title": "[클립]월드컵 양도끼",
+   "streamer_id": "kimhr777",
+   "streamer_nick": "스타피쉬",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261203/731/716473b5-5443-4aa1-9dfd-a747c2074e03/45045731_r.jpg",
+   "date": "2026-12-03 20:31:30",
+   "views": "0",
+   "duration": "4:04",
+   "url": "https://vod.afreecatv.com/player/214305587",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "llangkko0429"
+   ],
+   "origin_nick": "랑코_",
+   "org_title_no": "",
+   "org_timestamp": "1796297490",
+   "broad_no": "299047879",
+   "b_title": "[클립]월드컵 양도끼",
+   "title_history": [],
+   "broad_title": "[UR:L] 버추얼 콘서트 월드컵",
+   "unedited": false
+  },
+  {
+   "id": "214305525",
+   "type": "CLIP",
+   "title": "[클립]양도끼 - 성간비행 (마크로스 프론티어 OST)｜랑코 반응💜",
+   "streamer_id": "dlqtlt",
+   "streamer_nick": "랑묘",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261203/713/1f073c06-635f-4a94-9872-aa63f72140ad/45045713_r.jpg",
+   "date": "2026-12-03 20:30:53",
+   "views": "2",
+   "duration": "4:06",
+   "url": "https://vod.afreecatv.com/player/214305525",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "llangkko0429"
+   ],
+   "origin_nick": "랑코_",
+   "org_title_no": "",
+   "org_timestamp": "1796297453",
+   "broad_no": "299047879",
+   "b_title": "[클립]양도끼 - 성간비행 (마크로스 프론티어 OST)｜랑코 반응💜",
+   "title_history": [],
+   "broad_title": "[UR:L] 버추얼 콘서트 월드컵",
+   "unedited": false
+  },
   {
    "id": "214303161",
    "type": "CATCH",
@@ -1238,7 +1296,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261203_45038981_1_r",
    "date": "2026-12-03 13:50:17",
-   "views": "253",
+   "views": "255",
    "duration": "0:50",
    "url": "https://vod.afreecatv.com/player/214278337",
    "keywords": [
@@ -1264,7 +1322,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261203_45038885_1_r&column=2&t=1796272907",
    "date": "2026-12-03 13:41:21",
-   "views": "250",
+   "views": "251",
    "duration": "0:50",
    "url": "https://vod.afreecatv.com/player/214277903",
    "keywords": [
@@ -1290,7 +1348,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261203_22171643_1_r",
    "date": "2026-12-03 13:32:08",
-   "views": "213",
+   "views": "214",
    "duration": "0:30",
    "url": "https://vod.afreecatv.com/player/214277493",
    "keywords": [
@@ -1342,7 +1400,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261203_45038559_1_r&column=2&t=1796270580",
    "date": "2026-12-03 13:02:28",
-   "views": "188",
+   "views": "189",
    "duration": "1:26",
    "url": "https://vod.afreecatv.com/player/214276295",
    "keywords": [
@@ -1914,7 +1972,7 @@
    "streamer_nick": "닥스훈트랑",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261202/899/8e893a7c-b11b-4faf-9bc1-c3567a97e831/22161899_r.jpg",
    "date": "2026-12-02 21:38:37",
-   "views": "88",
+   "views": "89",
    "duration": "0:45",
    "url": "https://vod.afreecatv.com/player/214220951",
    "keywords": [
@@ -2070,7 +2128,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261202/447/8d50c476-cbce-4272-9845-a7b78ceae7e0/22160447_r.jpg",
    "date": "2026-12-02 20:40:44",
-   "views": "233",
+   "views": "235",
    "duration": "0:32",
    "url": "https://vod.afreecatv.com/player/214213695",
    "keywords": [
