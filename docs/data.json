@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03 14:10",
+ "updated_at": "2026-12-03 14:15",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-03 14:01:06",
+   "newest": "2026-12-03 14:12:09",
    "backfill_days": 7,
    "last_rescan": "2026-12-03 12:00:55"
   },
@@ -28,7 +28,7 @@
    "last_rescan": "2026-12-03 12:00:55"
   },
   "함장|CLIP": {
-   "newest": "2026-12-02 20:29:05",
+   "newest": "2026-12-03 14:12:09",
    "backfill_days": 7,
    "last_rescan": "2026-12-03 12:00:55"
   },
@@ -577,7 +577,7 @@
     "천이봤",
     "임하밍의 밍슐랭가이드"
    ],
-   "checked": "2026-12-03 13:40:27"
+   "checked": "2026-12-03 14:15:26"
   },
   "298943949": {
    "titles": [
@@ -933,7 +933,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261203/075/63139b2b-4fe6-4119-b92a-090d6e765432/45039075_r.jpg",
    "date": "2026-12-03 14:00:12",
-   "views": "1",
+   "views": "3",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/214278809",
    "keywords": [
@@ -959,7 +959,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261203_45038981_1_r",
    "date": "2026-12-03 13:50:17",
-   "views": "12",
+   "views": "16",
    "duration": "0:50",
    "url": "https://vod.afreecatv.com/player/214278337",
    "keywords": [
@@ -985,7 +985,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261203_45038885_1_r&column=2&t=1796272907",
    "date": "2026-12-03 13:41:21",
-   "views": "19",
+   "views": "23",
    "duration": "0:50",
    "url": "https://vod.afreecatv.com/player/214277903",
    "keywords": [
@@ -1011,7 +1011,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261203_22171643_1_r",
    "date": "2026-12-03 13:32:08",
-   "views": "17",
+   "views": "23",
    "duration": "0:30",
    "url": "https://vod.afreecatv.com/player/214277493",
    "keywords": [
@@ -1035,9 +1035,9 @@
    "title": "[캐치]좀비 잡다가 API로 강제 스쿼트 당해서 죽는 양도끼 / 천양 반응",
    "streamer_id": "crew124",
    "streamer_nick": "펠레르",
-   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261203_22171609_1_r",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261203_22171609_1_r&column=2&t=1796274714",
    "date": "2026-12-03 13:26:44",
-   "views": "7",
+   "views": "8",
    "duration": "0:32",
    "url": "https://vod.afreecatv.com/player/214277247",
    "keywords": [
@@ -1063,7 +1063,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261203_45038559_1_r&column=2&t=1796270580",
    "date": "2026-12-03 13:02:28",
-   "views": "27",
+   "views": "29",
    "duration": "1:26",
    "url": "https://vod.afreecatv.com/player/214276295",
    "keywords": [
@@ -1115,7 +1115,7 @@
    "streamer_nick": "빙코크요",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261203_22168365_1_r",
    "date": "2026-12-03 03:55:39",
-   "views": "63",
+   "views": "64",
    "duration": "0:40",
    "url": "https://vod.afreecatv.com/player/214258997",
    "keywords": [
@@ -1349,7 +1349,7 @@
    "streamer_nick": "닥스훈트랑",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261202/465/48166d97-09c2-4c5f-8389-061799ca66b5/22164465_r.jpg",
    "date": "2026-12-02 23:19:43",
-   "views": "31",
+   "views": "32",
    "duration": "0:40",
    "url": "https://vod.afreecatv.com/player/214234321",
    "keywords": [
@@ -1635,7 +1635,7 @@
    "streamer_nick": "닥스훈트랑",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261202/899/8e893a7c-b11b-4faf-9bc1-c3567a97e831/22161899_r.jpg",
    "date": "2026-12-02 21:38:37",
-   "views": "81",
+   "views": "82",
    "duration": "0:45",
    "url": "https://vod.afreecatv.com/player/214220951",
    "keywords": [
@@ -1765,7 +1765,7 @@
    "streamer_nick": "닥스훈트랑",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261202/841/8d622bb6-4ccf-4365-a5ff-6c5ab6596f4e/22160841_r.jpg",
    "date": "2026-12-02 20:57:53",
-   "views": "207",
+   "views": "211",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/214215717",
    "keywords": [
