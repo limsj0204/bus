@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03 17:15",
+ "updated_at": "2026-12-03 17:20",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-03 17:10:01",
+   "newest": "2026-12-03 17:18:19",
    "backfill_days": 7,
    "last_rescan": "2026-12-03 15:00:46"
   },
@@ -908,10 +908,62 @@
    "titles": [
     "18시 소드아트온라인? 오픈런 아예 모르는 눈"
    ],
-   "checked": "2026-12-03 17:10:28"
+   "checked": "2026-12-03 17:20:29"
   }
  },
  "items": [
+  {
+   "id": "214289601",
+   "type": "CLIP",
+   "title": "[클립]본인을 답답해하는 사람이 별로 없다는 도끼 금자 반응 / \"자신만의 속도가 있는거지\"",
+   "streamer_id": "wnsdud4206",
+   "streamer_nick": "개랑놀은자",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261203/447/e9f7a338-0229-4853-8339-6980f2e7042d/45041447_r.jpg",
+   "date": "2026-12-03 17:18:19",
+   "views": "0",
+   "duration": "1:31",
+   "url": "https://vod.afreecatv.com/player/214289601",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "dlsn9911"
+   ],
+   "origin_nick": "제갈금자",
+   "org_title_no": "",
+   "org_timestamp": "1796285899",
+   "broad_no": "299041473",
+   "b_title": "[클립]본인을 답답해하는 사람이 별로 없다는 도끼 금자 반응 / \"자신만의 속도가 있는거지\"",
+   "title_history": [],
+   "broad_title": "18시 소드아트온라인? 오픈런 아예 모르는 눈",
+   "unedited": false
+  },
+  {
+   "id": "214289493",
+   "type": "CLIP",
+   "title": "[클립]눙지한테 주식 배월볼까했다가 금자 생각난 도끼 금자 반응 / \"하지마라..\"",
+   "streamer_id": "wnsdud4206",
+   "streamer_nick": "개랑놀은자",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261203/419/6d8a0ff5-3097-499b-808f-f6c656aaebc0/45041419_r.jpg",
+   "date": "2026-12-03 17:16:41",
+   "views": "2",
+   "duration": "3:22",
+   "url": "https://vod.afreecatv.com/player/214289493",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "dlsn9911"
+   ],
+   "origin_nick": "제갈금자",
+   "org_title_no": "",
+   "org_timestamp": "1796285801",
+   "broad_no": "299041473",
+   "b_title": "[클립]눙지한테 주식 배월볼까했다가 금자 생각난 도끼 금자 반응 / \"하지마라..\"",
+   "title_history": [],
+   "broad_title": "18시 소드아트온라인? 오픈런 아예 모르는 눈",
+   "unedited": false
+  },
   {
    "id": "214289091",
    "type": "CLIP",
@@ -920,7 +972,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261203_295_8c325b08-f55b-48a5-99a9-86b4026e5199_45041295_r&column=2&t=1796285443",
    "date": "2026-12-03 17:10:01",
-   "views": "5",
+   "views": "10",
    "duration": "2:15",
    "url": "https://vod.afreecatv.com/player/214289091",
    "keywords": [
@@ -1050,7 +1102,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261203/083/a3f827bf-5ed2-4ad5-af7d-29c4c5278298/45039083_r.jpg",
    "date": "2026-12-03 14:01:06",
-   "views": "34",
+   "views": "35",
    "duration": "0:59",
    "url": "https://vod.afreecatv.com/player/214278869",
    "keywords": [
@@ -1060,7 +1112,7 @@
     "haroha"
    ],
    "origin_nick": "하로하!",
-   "org_title_no": "",
+   "org_title_no": "214289299",
    "org_timestamp": "1796274066",
    "broad_no": "299039787",
    "b_title": "[클립]함박이가 된 양도끼 로하 반응",
@@ -1102,7 +1154,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261203_45038981_1_r",
    "date": "2026-12-03 13:50:17",
-   "views": "128",
+   "views": "131",
    "duration": "0:50",
    "url": "https://vod.afreecatv.com/player/214278337",
    "keywords": [
@@ -1128,7 +1180,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261203_45038885_1_r&column=2&t=1796272907",
    "date": "2026-12-03 13:41:21",
-   "views": "128",
+   "views": "131",
    "duration": "0:50",
    "url": "https://vod.afreecatv.com/player/214277903",
    "keywords": [
@@ -1154,7 +1206,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261203_22171643_1_r",
    "date": "2026-12-03 13:32:08",
-   "views": "82",
+   "views": "84",
    "duration": "0:30",
    "url": "https://vod.afreecatv.com/player/214277493",
    "keywords": [
@@ -1206,7 +1258,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261203_45038559_1_r&column=2&t=1796270580",
    "date": "2026-12-03 13:02:28",
-   "views": "103",
+   "views": "105",
    "duration": "1:26",
    "url": "https://vod.afreecatv.com/player/214276295",
    "keywords": [
