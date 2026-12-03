@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03 13:25",
+ "updated_at": "2026-12-03 13:30",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -13,7 +13,7 @@
    "last_rescan": "2026-12-03 12:00:55"
   },
   "도끼|CATCH": {
-   "newest": "2026-12-03 11:32:44",
+   "newest": "2026-12-03 13:26:44",
    "backfill_days": 7,
    "last_rescan": "2026-12-03 12:00:55"
   },
@@ -853,9 +853,10 @@
   "299015701": {
    "titles": [
     "6시) 천타버스 12월 굿즈 티타임",
-    "천타버스 갑질 피라미드 펀딩"
+    "천타버스 갑질 피라미드 펀딩",
+    "천타버스 12월 티타임"
    ],
-   "checked": "2026-12-02 23:30:46"
+   "checked": "2026-12-03 13:30:34"
   },
   "299018583": {
    "titles": [
@@ -893,6 +894,32 @@
  },
  "items": [
   {
+   "id": "214277247",
+   "type": "CATCH",
+   "title": "[캐치]좀비 잡다가 API로 강제 스쿼트 당해서 죽는 양도끼 / 천양 반응",
+   "streamer_id": "crew124",
+   "streamer_nick": "펠레르",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261203_22171609_1_r",
+   "date": "2026-12-03 13:26:44",
+   "views": "1",
+   "duration": "0:32",
+   "url": "https://vod.afreecatv.com/player/214277247",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "243000"
+   ],
+   "origin_nick": "천양",
+   "org_title_no": "214228519",
+   "org_timestamp": "1796272004",
+   "broad_no": "299015701",
+   "b_title": "[캐치]좀비 잡다가 API로 강제 스쿼트 당해서 죽는 양도끼 / 천양 반응",
+   "title_history": [],
+   "broad_title": "천타버스 12월 티타임",
+   "unedited": false
+  },
+  {
    "id": "214276295",
    "type": "CLIP",
    "title": "[클립]뉴 아바타 천양 반응 보고 호감도 올라간 양도끼 / 천양 반응",
@@ -900,7 +927,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261203_45038559_1_r&column=2&t=1796270580",
    "date": "2026-12-03 13:02:28",
-   "views": "13",
+   "views": "14",
    "duration": "1:26",
    "url": "https://vod.afreecatv.com/player/214276295",
    "keywords": [
@@ -952,7 +979,7 @@
    "streamer_nick": "빙코크요",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261203_22168365_1_r",
    "date": "2026-12-03 03:55:39",
-   "views": "53",
+   "views": "54",
    "duration": "0:40",
    "url": "https://vod.afreecatv.com/player/214258997",
    "keywords": [
@@ -1602,7 +1629,7 @@
    "streamer_nick": "닥스훈트랑",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261202/841/8d622bb6-4ccf-4365-a5ff-6c5ab6596f4e/22160841_r.jpg",
    "date": "2026-12-02 20:57:53",
-   "views": "200",
+   "views": "201",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/214215717",
    "keywords": [
@@ -1628,7 +1655,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261202/447/8d50c476-cbce-4272-9845-a7b78ceae7e0/22160447_r.jpg",
    "date": "2026-12-02 20:40:44",
-   "views": "212",
+   "views": "213",
    "duration": "0:32",
    "url": "https://vod.afreecatv.com/player/214213695",
    "keywords": [
