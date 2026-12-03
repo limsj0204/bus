@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03 15:10",
+ "updated_at": "2026-12-03 15:15",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-03 14:43:18",
+   "newest": "2026-12-03 15:13:07",
    "backfill_days": 7,
    "last_rescan": "2026-12-03 15:00:46"
   },
@@ -577,7 +577,7 @@
     "천이봤",
     "임하밍의 밍슐랭가이드"
    ],
-   "checked": "2026-12-03 14:45:27"
+   "checked": "2026-12-03 15:15:29"
   },
   "298943949": {
    "titles": [
@@ -896,10 +896,62 @@
     "화장실다녀올게요",
     "카페 보기 "
    ],
-   "checked": "2026-12-03 14:45:27"
+   "checked": "2026-12-03 15:15:29"
   }
  },
  "items": [
+  {
+   "id": "214282243",
+   "type": "CLIP",
+   "title": "[클립]양도끼 거짓말 탐지기 질문 \"나는 사실 술로 금자를 이길 수 있는데 못 마시는 척하는 거다\"를 보는 눙지 로하 반응",
+   "streamer_id": "wnsdud4206",
+   "streamer_nick": "개랑놀은자",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261203/757/38e3d617-f371-4707-93de-689181fdbc37/45039757_r.jpg",
+   "date": "2026-12-03 15:13:07",
+   "views": "0",
+   "duration": "2:20",
+   "url": "https://vod.afreecatv.com/player/214282243",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "haroha"
+   ],
+   "origin_nick": "하로하!",
+   "org_title_no": "",
+   "org_timestamp": "1796278387",
+   "broad_no": "299039787",
+   "b_title": "[클립]양도끼 거짓말 탐지기 질문 \"나는 사실 술로 금자를 이길 수 있는데 못 마시는 척하는 거다\"를 보는 눙지 로하 반응",
+   "title_history": [],
+   "broad_title": "카페 보기 ",
+   "unedited": false
+  },
+  {
+   "id": "214282103",
+   "type": "CLIP",
+   "title": "[클립]양도끼 거짓말 탐지기 질문 \"내가 지금 주식을 시작해도 눙지보다 잘할 것 같다\"를 보는 눙지 로하 반응",
+   "streamer_id": "wnsdud4206",
+   "streamer_nick": "개랑놀은자",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261203/731/1fab54d7-85b9-4b34-b91c-d50b8bb460fa/45039731_r.jpg",
+   "date": "2026-12-03 15:10:43",
+   "views": "1",
+   "duration": "3:24",
+   "url": "https://vod.afreecatv.com/player/214282103",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "haroha"
+   ],
+   "origin_nick": "하로하!",
+   "org_title_no": "",
+   "org_timestamp": "1796278243",
+   "broad_no": "299039787",
+   "b_title": "[클립]양도끼 거짓말 탐지기 질문 \"내가 지금 주식을 시작해도 눙지보다 잘할 것 같다\"를 보는 눙지 로하 반응",
+   "title_history": [],
+   "broad_title": "카페 보기 ",
+   "unedited": false
+  },
   {
    "id": "214280711",
    "type": "CLIP",
@@ -908,7 +960,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261203/423/23832f1f-29f5-4449-a75c-0c38131ce5e9/45039423_r.jpg",
    "date": "2026-12-03 14:43:18",
-   "views": "8",
+   "views": "10",
    "duration": "1:43",
    "url": "https://vod.afreecatv.com/player/214280711",
    "keywords": [
@@ -934,7 +986,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261203/083/a3f827bf-5ed2-4ad5-af7d-29c4c5278298/45039083_r.jpg",
    "date": "2026-12-03 14:01:06",
-   "views": "17",
+   "views": "19",
    "duration": "0:59",
    "url": "https://vod.afreecatv.com/player/214278869",
    "keywords": [
@@ -986,7 +1038,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261203_45038981_1_r",
    "date": "2026-12-03 13:50:17",
-   "views": "57",
+   "views": "61",
    "duration": "0:50",
    "url": "https://vod.afreecatv.com/player/214278337",
    "keywords": [
@@ -1012,7 +1064,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261203_45038885_1_r&column=2&t=1796272907",
    "date": "2026-12-03 13:41:21",
-   "views": "68",
+   "views": "72",
    "duration": "0:50",
    "url": "https://vod.afreecatv.com/player/214277903",
    "keywords": [
@@ -1038,7 +1090,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261203_22171643_1_r",
    "date": "2026-12-03 13:32:08",
-   "views": "48",
+   "views": "49",
    "duration": "0:30",
    "url": "https://vod.afreecatv.com/player/214277493",
    "keywords": [
@@ -1090,7 +1142,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261203_45038559_1_r&column=2&t=1796270580",
    "date": "2026-12-03 13:02:28",
-   "views": "54",
+   "views": "57",
    "duration": "1:26",
    "url": "https://vod.afreecatv.com/player/214276295",
    "keywords": [
@@ -1792,7 +1844,7 @@
    "streamer_nick": "닥스훈트랑",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261202/841/8d622bb6-4ccf-4365-a5ff-6c5ab6596f4e/22160841_r.jpg",
    "date": "2026-12-02 20:57:53",
-   "views": "216",
+   "views": "217",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/214215717",
    "keywords": [
@@ -4786,7 +4838,7 @@
    "streamer_nick": "감성꼬마._.",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261130_44962051_1_r",
    "date": "2026-11-30 17:18:07",
-   "views": "96",
+   "views": "97",
    "duration": "4:27",
    "url": "https://vod.afreecatv.com/player/213997505",
    "keywords": [
