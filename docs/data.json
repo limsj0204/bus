@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03 16:45",
+ "updated_at": "2026-12-03 16:50",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-03 15:13:07",
+   "newest": "2026-12-03 16:47:13",
    "backfill_days": 7,
    "last_rescan": "2026-12-03 15:00:46"
   },
@@ -577,7 +577,7 @@
     "천이봤",
     "임하밍의 밍슐랭가이드"
    ],
-   "checked": "2026-12-03 16:20:28"
+   "checked": "2026-12-03 16:50:31"
   },
   "298943949": {
    "titles": [
@@ -856,7 +856,7 @@
     "천타버스 갑질 피라미드 펀딩",
     "천타버스 12월 티타임"
    ],
-   "checked": "2026-12-03 16:15:32"
+   "checked": "2026-12-03 16:50:31"
   },
   "299018583": {
    "titles": [
@@ -896,10 +896,42 @@
     "화장실다녀올게요",
     "카페 보기 "
    ],
-   "checked": "2026-12-03 16:20:28"
+   "checked": "2026-12-03 16:50:31"
+  },
+  "299042153": {
+   "titles": [
+    "오늘은 6시부터 소드아트온라인을 볼 거예요!!!!"
+   ],
+   "checked": "2026-12-03 16:50:31"
   }
  },
  "items": [
+  {
+   "id": "214287587",
+   "type": "CLIP",
+   "title": "[클립]블루점프 선배님들께 보내는 도끼 후배의 영상편지 로니 반응",
+   "streamer_id": "wnsdud4206",
+   "streamer_nick": "개랑놀은자",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261203/017/7b50443c-5ff2-4075-89b6-ab25ffc3f617/45041017_r.jpg",
+   "date": "2026-12-03 16:47:13",
+   "views": "1",
+   "duration": "1:20",
+   "url": "https://vod.afreecatv.com/player/214287587",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "marronie"
+   ],
+   "origin_nick": "마로니!",
+   "org_title_no": "",
+   "org_timestamp": "1796284033",
+   "broad_no": "299042153",
+   "b_title": "[클립]블루점프 선배님들께 보내는 도끼 후배의 영상편지 로니 반응",
+   "title_history": [],
+   "broad_title": "오늘은 6시부터 소드아트온라인을 볼 거예요!!!!",
+   "unedited": false
+  },
   {
    "id": "214282243",
    "type": "CLIP",
@@ -986,7 +1018,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261203/083/a3f827bf-5ed2-4ad5-af7d-29c4c5278298/45039083_r.jpg",
    "date": "2026-12-03 14:01:06",
-   "views": "31",
+   "views": "32",
    "duration": "0:59",
    "url": "https://vod.afreecatv.com/player/214278869",
    "keywords": [
@@ -1038,7 +1070,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261203_45038981_1_r",
    "date": "2026-12-03 13:50:17",
-   "views": "103",
+   "views": "110",
    "duration": "0:50",
    "url": "https://vod.afreecatv.com/player/214278337",
    "keywords": [
@@ -1064,7 +1096,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261203_45038885_1_r&column=2&t=1796272907",
    "date": "2026-12-03 13:41:21",
-   "views": "108",
+   "views": "110",
    "duration": "0:50",
    "url": "https://vod.afreecatv.com/player/214277903",
    "keywords": [
@@ -1090,7 +1122,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261203_22171643_1_r",
    "date": "2026-12-03 13:32:08",
-   "views": "71",
+   "views": "72",
    "duration": "0:30",
    "url": "https://vod.afreecatv.com/player/214277493",
    "keywords": [
@@ -1142,7 +1174,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261203_45038559_1_r&column=2&t=1796270580",
    "date": "2026-12-03 13:02:28",
-   "views": "90",
+   "views": "93",
    "duration": "1:26",
    "url": "https://vod.afreecatv.com/player/214276295",
    "keywords": [
@@ -20523,7 +20555,7 @@
    "streamer_nick": "잔잔벼리♬",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261110_44512101_1_r",
    "date": "2026-11-10 23:57:12",
-   "views": "97",
+   "views": "98",
    "duration": "1:19",
    "url": "https://vod.afreecatv.com/player/212270233",
    "keywords": [
