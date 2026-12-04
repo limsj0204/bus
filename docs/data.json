@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05 08:10",
+ "updated_at": "2026-12-05 08:15",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -13,7 +13,7 @@
    "last_rescan": "2026-12-05 06:00:48"
   },
   "도끼|CATCH": {
-   "newest": "2026-12-05 02:28:02",
+   "newest": "2026-12-05 08:14:26",
    "backfill_days": 7,
    "last_rescan": "2026-12-05 06:00:48"
   },
@@ -987,6 +987,32 @@
   }
  },
  "items": [
+  {
+   "id": "214445659",
+   "type": "CATCH",
+   "title": "[캐치]양도끼 울어!!!",
+   "streamer_id": "di5556",
+   "streamer_nick": "박카스_",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261205/307/97bfcbe5-8516-4f04-a7d9-0678125c6292/22201307_r.jpg",
+   "date": "2026-12-05 08:14:26",
+   "views": "0",
+   "duration": "0:49",
+   "url": "https://vod.afreecatv.com/player/214445659",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "b13246"
+   ],
+   "origin_nick": "타요~",
+   "org_title_no": "",
+   "org_timestamp": "1796426066",
+   "broad_no": "299075221",
+   "b_title": "[캐치]양도끼 울어!!!",
+   "title_history": [],
+   "broad_title": "타요 오랜만에 술 한잔 합니다",
+   "unedited": false
+  },
   {
    "id": "214445477",
    "type": "CLIP",
@@ -1983,7 +2009,7 @@
    "streamer_nick": "주장._.",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/013/f6d8be4e-c072-4b36-8e75-d466fb7fe29e/22195013_r.jpg",
    "date": "2026-12-04 22:05:42",
-   "views": "104",
+   "views": "106",
    "duration": "0:55",
    "url": "https://vod.afreecatv.com/player/214405671",
    "keywords": [
@@ -2295,7 +2321,7 @@
    "streamer_nick": "주장._.",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/741/6fc81c29-d84f-481a-a26f-1b1c0cd04eb9/22193741_r.jpg",
    "date": "2026-12-04 21:15:52",
-   "views": "169",
+   "views": "172",
    "duration": "0:48",
    "url": "https://vod.afreecatv.com/player/214400285",
    "keywords": [
@@ -2321,7 +2347,7 @@
    "streamer_nick": "칼리노스",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/647/8c9005c4-716d-4248-b1b9-663c5ae27fb9/22193647_r.jpg",
    "date": "2026-12-04 21:10:41",
-   "views": "111",
+   "views": "112",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/214399743",
    "keywords": [
@@ -2373,7 +2399,7 @@
    "streamer_nick": "감각_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/311/a71b4c85-d6e4-41b2-8533-15a5f5b5c12a/22193311_r.jpg",
    "date": "2026-12-04 20:53:29",
-   "views": "239",
+   "views": "241",
    "duration": "0:11",
    "url": "https://vod.afreecatv.com/player/214398037",
    "keywords": [
@@ -2997,7 +3023,7 @@
    "streamer_nick": "빵안사온단츄",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261204_22188447_1_r&column=2&t=1796363825",
    "date": "2026-12-04 14:50:31",
-   "views": "908",
+   "views": "910",
    "duration": "0:48",
    "url": "https://vod.afreecatv.com/player/214370781",
    "keywords": [
