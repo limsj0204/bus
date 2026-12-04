@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04 15:05",
+ "updated_at": "2026-12-04 15:10",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-04 15:01:42",
+   "newest": "2026-12-04 15:06:02",
    "backfill_days": 7,
    "last_rescan": "2026-12-04 15:00:43"
   },
@@ -18,7 +18,7 @@
    "last_rescan": "2026-12-04 15:00:43"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-04 15:01:49",
+   "newest": "2026-12-04 15:06:02",
    "backfill_days": 7,
    "last_rescan": "2026-12-04 15:00:43"
   },
@@ -948,19 +948,45 @@
    "titles": [
     "12시 AGF 음원공개"
    ],
-   "checked": "2026-12-04 15:00:43"
+   "checked": "2026-12-04 15:10:30"
   }
  },
  "items": [
   {
-   "id": "214371377",
+   "id": "214371585",
    "type": "CLIP",
-   "title": "[클립][단츄] 양도끼 마로니 윤이제 탐랑 - 더빙게임 핑구 편식",
+   "title": "[단츄] 양도끼 : 영국은 영어 써요? (단츄 : 유럽에서 쓰는 말이 불어 아니야? 영국이 유럽이야? 영국이 섬이라고요? 뭔가 튀르키예랑 칠레랑 되게 가까이 있을 것 같아)",
    "streamer_id": "kty724",
    "streamer_nick": "빵안사온단츄",
-   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261204_45062313_1_r",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261204_45062377_1_r&column=2&t=1796364527",
+   "date": "2026-12-04 15:06:02",
+   "views": "2",
+   "duration": "4:48",
+   "url": "https://vod.afreecatv.com/player/214371585",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "danchu17"
+   ],
+   "origin_nick": "단츄♪",
+   "org_title_no": "214370515",
+   "org_timestamp": "1796364362",
+   "broad_no": "299063969",
+   "b_title": "[단츄] 양도끼 : 영국은 영어 써요? (단츄 : 유럽에서 쓰는 말이 불어 아니야? 영국이 유럽이야? 영국이 섬이라고요? 뭔가 튀르키예랑 칠레랑 되게 가까이 있을 것 같아)",
+   "title_history": [],
+   "broad_title": "12시 AGF 음원공개",
+   "unedited": false
+  },
+  {
+   "id": "214371377",
+   "type": "CLIP",
+   "title": "[단츄] 양도끼 마로니 윤이제 탐랑 - 더빙게임 핑구 편식",
+   "streamer_id": "kty724",
+   "streamer_nick": "빵안사온단츄",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261204_45062313_1_r&column=2&t=1796364520",
    "date": "2026-12-04 15:01:42",
-   "views": "1",
+   "views": "4",
    "duration": "1:55",
    "url": "https://vod.afreecatv.com/player/214371377",
    "keywords": [
@@ -973,7 +999,7 @@
    "org_title_no": "214370515",
    "org_timestamp": "1796364102",
    "broad_no": "299063969",
-   "b_title": "[클립][단츄] 양도끼 마로니 윤이제 탐랑 - 더빙게임 핑구 편식",
+   "b_title": "[단츄] 양도끼 마로니 윤이제 탐랑 - 더빙게임 핑구 편식",
    "title_history": [],
    "broad_title": "12시 AGF 음원공개",
    "unedited": false
@@ -1012,7 +1038,7 @@
    "streamer_nick": "동그란펭귄_",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261204_45062251_1_r",
    "date": "2026-12-04 14:57:20",
-   "views": "6",
+   "views": "7",
    "duration": "3:05",
    "url": "https://vod.afreecatv.com/player/214371149",
    "keywords": [
@@ -1038,7 +1064,7 @@
    "streamer_nick": "빵안사온단츄",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261204_22188447_1_r&column=2&t=1796363825",
    "date": "2026-12-04 14:50:31",
-   "views": "24",
+   "views": "34",
    "duration": "0:48",
    "url": "https://vod.afreecatv.com/player/214370781",
    "keywords": [
@@ -1064,7 +1090,7 @@
    "streamer_nick": "융스로",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261204_45061761_1_r",
    "date": "2026-12-04 14:25:09",
-   "views": "6",
+   "views": "8",
    "duration": "0:32",
    "url": "https://vod.afreecatv.com/player/214369433",
    "keywords": [
@@ -1142,7 +1168,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261204_45057025_1_r",
    "date": "2026-12-04 02:39:12",
-   "views": "226",
+   "views": "227",
    "duration": "1:41",
    "url": "https://vod.afreecatv.com/player/214344833",
    "keywords": [
@@ -1168,7 +1194,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/055/608b7245-b305-4325-8453-090aabd5039b/45054055_r.jpg",
    "date": "2026-12-04 00:31:22",
-   "views": "930",
+   "views": "931",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/214333415",
    "keywords": [
@@ -1532,7 +1558,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261203/083/a3f827bf-5ed2-4ad5-af7d-29c4c5278298/45039083_r.jpg",
    "date": "2026-12-03 14:01:06",
-   "views": "61",
+   "views": "62",
    "duration": "0:59",
    "url": "https://vod.afreecatv.com/player/214278869",
    "keywords": [
@@ -1662,7 +1688,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261203_22171609_1_r&column=2&t=1796274714",
    "date": "2026-12-03 13:26:44",
-   "views": "244",
+   "views": "246",
    "duration": "0:32",
    "url": "https://vod.afreecatv.com/player/214277247",
    "keywords": [
