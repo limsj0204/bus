@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04 18:50",
+ "updated_at": "2026-12-04 18:55",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-04 18:19:30",
+   "newest": "2026-12-04 18:50:39",
    "backfill_days": 7,
    "last_rescan": "2026-12-04 18:00:43"
   },
@@ -660,7 +660,7 @@
    "titles": [
     "블루점프 4기 우주함장 양도끼 인터뷰 + 거탐쇼!"
    ],
-   "checked": "2026-12-04 18:20:27"
+   "checked": "2026-12-04 18:55:22"
   },
   "298966777": {
    "titles": [
@@ -948,7 +948,7 @@
    "titles": [
     "12시 AGF 음원공개"
    ],
-   "checked": "2026-12-04 18:25:22"
+   "checked": "2026-12-04 18:55:22"
   },
   "299067021": {
    "titles": [
@@ -960,6 +960,32 @@
  },
  "items": [
   {
+   "id": "214386297",
+   "type": "CLIP",
+   "title": "[클립]재데뷔이후 일본쪽에서 관심을 받은 양도끼 + 일본팬분들을 위한 일본어 인사",
+   "streamer_id": "creator215",
+   "streamer_nick": "비행선♭",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261204_45066001_1_r",
+   "date": "2026-12-04 18:50:39",
+   "views": "0",
+   "duration": "4:45",
+   "url": "https://vod.afreecatv.com/player/214386297",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "wjdfogur98"
+   ],
+   "origin_nick": "대월향",
+   "org_title_no": "214002043",
+   "org_timestamp": "1796377839",
+   "broad_no": "298969867",
+   "b_title": "[클립]재데뷔이후 일본쪽에서 관심을 받은 양도끼 + 일본팬분들을 위한 일본어 인사",
+   "title_history": [],
+   "broad_title": "블루점프 4기 우주함장 양도끼 인터뷰 + 거탐쇼!",
+   "unedited": false
+  },
+  {
    "id": "214383705",
    "type": "CLIP",
    "title": "[클립]대월향 \"도끼님 억울하면 1등을 하세요~\" 양도끼 \"다 대월향탓이야ㅠㅠㅠ\"",
@@ -967,7 +993,7 @@
    "streamer_nick": "비행선♭",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261204_45065283_1_r",
    "date": "2026-12-04 18:19:30",
-   "views": "1",
+   "views": "2",
    "duration": "3:11",
    "url": "https://vod.afreecatv.com/player/214383705",
    "keywords": [
@@ -993,7 +1019,7 @@
    "streamer_nick": "비행선♭",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261204_45065055_1_r",
    "date": "2026-12-04 18:11:16",
-   "views": "3",
+   "views": "4",
    "duration": "4:51",
    "url": "https://vod.afreecatv.com/player/214383023",
    "keywords": [
@@ -1019,7 +1045,7 @@
    "streamer_nick": "동그란펭귄_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/789/d2c467ff-84fd-4905-b3b0-62bea668506e/45064789_r.jpg",
    "date": "2026-12-04 17:56:32",
-   "views": "25",
+   "views": "27",
    "duration": "1:02",
    "url": "https://vod.afreecatv.com/player/214381839",
    "keywords": [
@@ -1175,7 +1201,7 @@
    "streamer_nick": "빵안사온단츄",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261204_22188447_1_r&column=2&t=1796363825",
    "date": "2026-12-04 14:50:31",
-   "views": "237",
+   "views": "238",
    "duration": "0:48",
    "url": "https://vod.afreecatv.com/player/214370781",
    "keywords": [
@@ -1279,7 +1305,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261204_45057025_1_r",
    "date": "2026-12-04 02:39:12",
-   "views": "274",
+   "views": "276",
    "duration": "1:41",
    "url": "https://vod.afreecatv.com/player/214344833",
    "keywords": [
@@ -1305,7 +1331,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/055/608b7245-b305-4325-8453-090aabd5039b/45054055_r.jpg",
    "date": "2026-12-04 00:31:22",
-   "views": "1013",
+   "views": "1018",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/214333415",
    "keywords": [
@@ -1773,7 +1799,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261203_22171643_1_r",
    "date": "2026-12-03 13:32:08",
-   "views": "1100",
+   "views": "1106",
    "duration": "0:30",
    "url": "https://vod.afreecatv.com/player/214277493",
    "keywords": [
@@ -5365,7 +5391,7 @@
    "streamer_nick": "빌공이육",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261130/675/867dc594-8964-4cec-b37c-3ebc9a38e5a9/22123675_r.jpg",
    "date": "2026-11-30 17:42:29",
-   "views": "84",
+   "views": "85",
    "duration": "0:12",
    "url": "https://vod.afreecatv.com/player/213999333",
    "keywords": [

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04 18:50",
+ "updated_at": "2026-12-04 18:55",
  "authors": [
   "양도끼"
  ],
@@ -10,6 +10,23 @@
   "양도끼": 12.0
  },
  "items": [
+  {
+   "id": "214386327",
+   "type": "POST",
+   "title": "7시반쯤 뱅온이용",
+   "content": "아직 집에 도착을 못해써잇!!!지금 가는듕!!!",
+   "date": "2026-12-04 18:50:50",
+   "url": "https://www.sooplive.com/station/yangdoki/post/214386327",
+   "author_id": "yangdoki",
+   "author_nick": "양도끼",
+   "station_id": "yangdoki",
+   "station_nick": "양도끼",
+   "thumbnail": null,
+   "photos": 0,
+   "views": 139,
+   "likes": 28,
+   "comments": 9
+  },
   {
    "id": "214192475",
    "type": "POST",
@@ -23,7 +40,7 @@
    "station_nick": "양도끼",
    "thumbnail": null,
    "photos": 0,
-   "views": 866,
+   "views": 868,
    "likes": 105,
    "comments": 29
   },
