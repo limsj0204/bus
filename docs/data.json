@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04 21:50",
+ "updated_at": "2026-12-04 21:55",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-04 21:39:07",
+   "newest": "2026-12-04 21:53:00",
    "backfill_days": 7,
    "last_rescan": "2026-12-04 21:00:46"
   },
@@ -18,7 +18,7 @@
    "last_rescan": "2026-12-04 21:00:46"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-04 21:38:55",
+   "newest": "2026-12-04 21:51:59",
    "backfill_days": 7,
    "last_rescan": "2026-12-04 21:00:46"
   },
@@ -38,7 +38,7 @@
    "last_rescan": "2026-12-04 21:00:46"
   },
   "돆|CLIP": {
-   "newest": "2026-12-01 20:08:10",
+   "newest": "2026-12-04 21:51:23",
    "backfill_days": 7,
    "last_rescan": "2026-12-04 21:00:46"
   },
@@ -961,15 +961,16 @@
    "titles": [
     "타요 할말이 너무 많읍니다,,",
     "타요 릴파 양도끼 민결희",
-    "타요 릴파 양도끼 민결희 1부 틀린그림찾기"
+    "타요 릴파 양도끼 민결희 1부 틀린그림찾기",
+    "타요 릴파 양도끼 민결희 2부 더빙게임"
    ],
-   "checked": "2026-12-04 21:40:27"
+   "checked": "2026-12-04 21:55:21"
   },
   "299074339": {
    "titles": [
     "9시) 멘헤라버스 더빙 합방"
    ],
-   "checked": "2026-12-04 21:40:27"
+   "checked": "2026-12-04 21:55:21"
   },
   "299069363": {
    "titles": [
@@ -980,6 +981,136 @@
  },
  "items": [
   {
+   "id": "214404293",
+   "type": "CLIP",
+   "title": "[클립]더빙게임 이지두댄스ㅋㅋ양도끼ㅋㅋㅋ(w.타요 릴파 양도끼 민결희)",
+   "streamer_id": "suuma121212",
+   "streamer_nick": "빙코크요",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261204/633/ecadea6e-6dfc-418a-8868-885421d2f31a/45071633_r.jpg",
+   "date": "2026-12-04 21:53:00",
+   "views": "2",
+   "duration": "2:44",
+   "url": "https://vod.afreecatv.com/player/214404293",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "b13246"
+   ],
+   "origin_nick": "타요~",
+   "org_title_no": "",
+   "org_timestamp": "1796388780",
+   "broad_no": "299075221",
+   "b_title": "[클립]더빙게임 이지두댄스ㅋㅋ양도끼ㅋㅋㅋ(w.타요 릴파 양도끼 민결희)",
+   "title_history": [],
+   "broad_title": "타요 릴파 양도끼 민결희 2부 더빙게임",
+   "unedited": false
+  },
+  {
+   "id": "214404259",
+   "type": "CLIP",
+   "title": "[클립]릴파&양도끼&타요&민결희 무언가 단단히 잘못된 이지두댄스",
+   "streamer_id": "ysk304",
+   "streamer_nick": "월룩이",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261204/625/3c5b03fe-f8e8-4d64-ab62-ff42ffc200de/45071625_r.jpg",
+   "date": "2026-12-04 21:52:34",
+   "views": "34",
+   "duration": "2:58",
+   "url": "https://vod.afreecatv.com/player/214404259",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "lilpa0309"
+   ],
+   "origin_nick": "릴파♬",
+   "org_title_no": "",
+   "org_timestamp": "1796388754",
+   "broad_no": "299074339",
+   "b_title": "[클립]릴파&양도끼&타요&민결희 무언가 단단히 잘못된 이지두댄스",
+   "title_history": [],
+   "broad_title": "9시) 멘헤라버스 더빙 합방",
+   "unedited": false
+  },
+  {
+   "id": "214404213",
+   "type": "CLIP",
+   "title": "[클립]릴파&양도끼&타요&민결희 무언가 단단히 잘못된 이지두댄스",
+   "streamer_id": "ysk304",
+   "streamer_nick": "월룩이",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261204/613/d0aac48c-a3f3-4323-9e0a-7c2914a55857/45071613_r.jpg",
+   "date": "2026-12-04 21:52:02",
+   "views": "38",
+   "duration": "3:01",
+   "url": "https://vod.afreecatv.com/player/214404213",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "b13246"
+   ],
+   "origin_nick": "타요~",
+   "org_title_no": "",
+   "org_timestamp": "1796388722",
+   "broad_no": "299075221",
+   "b_title": "[클립]릴파&양도끼&타요&민결희 무언가 단단히 잘못된 이지두댄스",
+   "title_history": [],
+   "broad_title": "타요 릴파 양도끼 민결희 2부 더빙게임",
+   "unedited": false
+  },
+  {
+   "id": "214404193",
+   "type": "CLIP",
+   "title": "[클립] [멘헤라버스 더빙게임] 짱구가 인상케한 도끼님의 알렉산더와 릴단콘 향이 첨가된 이지두 댄스 더빙 결과/ 릴파넴 반응",
+   "streamer_id": "ndyat254",
+   "streamer_nick": "아잉네지박령",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261204/603/94279f9a-a052-4da3-a9a4-f81b559cbac1/45071603_r.jpg",
+   "date": "2026-12-04 21:51:50",
+   "views": "2",
+   "duration": "2:38",
+   "url": "https://vod.afreecatv.com/player/214404193",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "lilpa0309"
+   ],
+   "origin_nick": "릴파♬",
+   "org_title_no": "",
+   "org_timestamp": "1796388710",
+   "broad_no": "299074339",
+   "b_title": "[클립] [멘헤라버스 더빙게임] 짱구가 인상케한 도끼님의 알렉산더와 릴단콘 향이 첨가된 이지두 댄스 더빙 결과/ 릴파넴 반응",
+   "title_history": [],
+   "broad_title": "9시) 멘헤라버스 더빙 합방",
+   "unedited": false
+  },
+  {
+   "id": "214404091",
+   "type": "CLIP",
+   "title": "[클립][멘헤라버스 더빙게임]릴파X양도끼X민결희X타요 - 이지두댄스(DO DANCE)한국어 더빙",
+   "streamer_id": "doght",
+   "streamer_nick": "잔잔벼리♬",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261204/561/6be24ca8-56a8-4fd8-b468-e84b6f5355a8/45071561_r.jpg",
+   "date": "2026-12-04 21:50:55",
+   "views": "1",
+   "duration": "2:43",
+   "url": "https://vod.afreecatv.com/player/214404091",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "lilpa0309"
+   ],
+   "origin_nick": "릴파♬",
+   "org_title_no": "",
+   "org_timestamp": "1796388655",
+   "broad_no": "299074339",
+   "b_title": "[클립][멘헤라버스 더빙게임]릴파X양도끼X민결희X타요 - 이지두댄스(DO DANCE)한국어 더빙",
+   "title_history": [],
+   "broad_title": "9시) 멘헤라버스 더빙 합방",
+   "unedited": false
+  },
+  {
    "id": "214402705",
    "type": "CLIP",
    "title": "[클립]타요&릴파&민결희&양도끼 자이언티 마법의 성 조롱쇼 더빙 / 릴파 시점",
@@ -987,7 +1118,7 @@
    "streamer_nick": "월룩이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/175/a3047441-09b4-4e22-b126-17773f4155f8/45071175_r.jpg",
    "date": "2026-12-04 21:39:07",
-   "views": "91",
+   "views": "93",
    "duration": "1:52",
    "url": "https://vod.afreecatv.com/player/214402705",
    "keywords": [
@@ -1013,7 +1144,7 @@
    "streamer_nick": "월룩이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/153/3e713a39-507e-4735-9efb-d4152d83a46b/45071153_r.jpg",
    "date": "2026-12-04 21:38:24",
-   "views": "203",
+   "views": "236",
    "duration": "1:44",
    "url": "https://vod.afreecatv.com/player/214402625",
    "keywords": [
@@ -1028,7 +1159,7 @@
    "broad_no": "299075221",
    "b_title": "[클립]타요&릴파&민결희&양도끼 자이언티 마법의 성 조롱쇼 더빙",
    "title_history": [],
-   "broad_title": "타요 릴파 양도끼 민결희 1부 틀린그림찾기",
+   "broad_title": "타요 릴파 양도끼 민결희 2부 더빙게임",
    "unedited": false
   },
   {
@@ -1091,7 +1222,7 @@
    "streamer_nick": "주장._.",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/741/6fc81c29-d84f-481a-a26f-1b1c0cd04eb9/22193741_r.jpg",
    "date": "2026-12-04 21:15:52",
-   "views": "5",
+   "views": "7",
    "duration": "0:48",
    "url": "https://vod.afreecatv.com/player/214400285",
    "keywords": [
@@ -1143,7 +1274,7 @@
    "streamer_nick": "√주르기",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/199/c4c6f506-be9c-4ba3-b6bc-3314f101c06c/45070199_r.jpg",
    "date": "2026-12-04 21:05:00",
-   "views": "128",
+   "views": "132",
    "duration": "1:40",
    "url": "https://vod.afreecatv.com/player/214399181",
    "keywords": [
@@ -1158,7 +1289,7 @@
    "broad_no": "299075221",
    "b_title": "[클립]양도끼: 리캡 1위 릴파 리캡 2위 양도끼 그리고 결희다 타요: 내가 니 방송 왜 봐야 돼 민결희: ? 뭐가 거기 내가 없다고? 그럴 수 있지",
    "title_history": [],
-   "broad_title": "타요 릴파 양도끼 민결희 1부 틀린그림찾기",
+   "broad_title": "타요 릴파 양도끼 민결희 2부 더빙게임",
    "unedited": false
   },
   {
@@ -1169,7 +1300,7 @@
    "streamer_nick": "감각_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/311/a71b4c85-d6e4-41b2-8533-15a5f5b5c12a/22193311_r.jpg",
    "date": "2026-12-04 20:53:29",
-   "views": "9",
+   "views": "10",
    "duration": "0:11",
    "url": "https://vod.afreecatv.com/player/214398037",
    "keywords": [
@@ -1184,7 +1315,7 @@
    "broad_no": "299075221",
    "b_title": "[캐치]타요 : 양도끼 굿즈보내",
    "title_history": [],
-   "broad_title": "타요 릴파 양도끼 민결희 1부 틀린그림찾기",
+   "broad_title": "타요 릴파 양도끼 민결희 2부 더빙게임",
    "unedited": false
   },
   {
@@ -1195,7 +1326,7 @@
    "streamer_nick": "√주르기",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/225/e9075d8b-f36f-454a-b570-2afcc6eddc6a/45069225_r.jpg",
    "date": "2026-12-04 20:36:59",
-   "views": "181",
+   "views": "184",
    "duration": "2:39",
    "url": "https://vod.afreecatv.com/player/214396151",
    "keywords": [
@@ -1210,7 +1341,7 @@
    "broad_no": "299075221",
    "b_title": "[클립]타요 리캡 1릴파2도끼3이라",
    "title_history": [],
-   "broad_title": "타요 릴파 양도끼 민결희 1부 틀린그림찾기",
+   "broad_title": "타요 릴파 양도끼 민결희 2부 더빙게임",
    "unedited": false
   },
   {
@@ -1221,7 +1352,7 @@
    "streamer_nick": "비행선♭",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261204_45068969_1_r",
    "date": "2026-12-04 20:30:47",
-   "views": "0",
+   "views": "1",
    "duration": "2:29",
    "url": "https://vod.afreecatv.com/player/214395397",
    "keywords": [
@@ -1299,7 +1430,7 @@
    "streamer_nick": "비행선♭",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261204_45068575_1_r",
    "date": "2026-12-04 20:19:23",
-   "views": "2",
+   "views": "3",
    "duration": "3:48",
    "url": "https://vod.afreecatv.com/player/214394131",
    "keywords": [
@@ -1351,7 +1482,7 @@
    "streamer_nick": "비행선♭",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261204_45068071_1_r",
    "date": "2026-12-04 20:04:01",
-   "views": "1",
+   "views": "2",
    "duration": "4:47",
    "url": "https://vod.afreecatv.com/player/214392663",
    "keywords": [
@@ -1377,7 +1508,7 @@
    "streamer_nick": "비행선♭",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261204_45067865_1_r",
    "date": "2026-12-04 19:56:05",
-   "views": "2",
+   "views": "3",
    "duration": "1:17",
    "url": "https://vod.afreecatv.com/player/214391941",
    "keywords": [
@@ -1455,7 +1586,7 @@
    "streamer_nick": "비행선♭",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261204_45067223_1_r",
    "date": "2026-12-04 19:34:45",
-   "views": "1",
+   "views": "2",
    "duration": "1:39",
    "url": "https://vod.afreecatv.com/player/214390065",
    "keywords": [
@@ -1585,7 +1716,7 @@
    "streamer_nick": "비행선♭",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261204_45065283_1_r",
    "date": "2026-12-04 18:19:30",
-   "views": "3",
+   "views": "4",
    "duration": "3:11",
    "url": "https://vod.afreecatv.com/player/214383705",
    "keywords": [
@@ -1663,7 +1794,7 @@
    "streamer_nick": "비행선♭",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261204_45064783_1_r",
    "date": "2026-12-04 17:56:04",
-   "views": "4",
+   "views": "5",
    "duration": "3:32",
    "url": "https://vod.afreecatv.com/player/214381799",
    "keywords": [
@@ -1793,7 +1924,7 @@
    "streamer_nick": "빵안사온단츄",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261204_22188447_1_r&column=2&t=1796363825",
    "date": "2026-12-04 14:50:31",
-   "views": "434",
+   "views": "437",
    "duration": "0:48",
    "url": "https://vod.afreecatv.com/player/214370781",
    "keywords": [
@@ -2391,7 +2522,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261203_22171643_1_r",
    "date": "2026-12-03 13:32:08",
-   "views": "1190",
+   "views": "1192",
    "duration": "0:30",
    "url": "https://vod.afreecatv.com/player/214277493",
    "keywords": [
