@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05 00:31",
+ "updated_at": "2026-12-05 00:35",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -964,7 +964,7 @@
     "타요 릴파 양도끼 민결희 1부 틀린그림찾기",
     "타요 릴파 양도끼 민결희 2부 더빙게임"
    ],
-   "checked": "2026-12-05 00:00:57"
+   "checked": "2026-12-05 00:35:20"
   },
   "299074339": {
    "titles": [
@@ -976,7 +976,7 @@
    "titles": [
     "멘헤라버스 더빙편"
    ],
-   "checked": "2026-12-05 00:00:57"
+   "checked": "2026-12-05 00:35:20"
   }
  },
  "items": [
@@ -988,7 +988,7 @@
    "streamer_nick": "잔잔벼리♬",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261205/073/578495aa-5024-45fd-9e86-8fe78a049698/45077073_r.jpg",
    "date": "2026-12-05 00:28:05",
-   "views": "0",
+   "views": "1",
    "duration": "2:39",
    "url": "https://vod.afreecatv.com/player/214421415",
    "keywords": [
@@ -1033,6 +1033,32 @@
    "unedited": false
   },
   {
+   "id": "214420613",
+   "type": "CLIP",
+   "title": "[클립]귀칼 아카자 과거회상 더빙게임 타요반응(타요,릴파,민결희,양도끼)",
+   "streamer_id": "tdnpqxns8",
+   "streamer_nick": "또구치",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261205/845/8ff981f1-ad0a-4664-bf34-fedfffe6ae31/45076845_r.jpg",
+   "date": "2026-12-05 00:20:24",
+   "views": "12",
+   "duration": "2:35",
+   "url": "https://vod.afreecatv.com/player/214420613",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "b13246"
+   ],
+   "origin_nick": "타요~",
+   "org_title_no": "",
+   "org_timestamp": "1796397624",
+   "broad_no": "299075221",
+   "b_title": "[클립]귀칼 아카자 과거회상 더빙게임 타요반응(타요,릴파,민결희,양도끼)",
+   "title_history": [],
+   "broad_title": "타요 릴파 양도끼 민결희 2부 더빙게임",
+   "unedited": false
+  },
+  {
    "id": "214419541",
    "type": "CLIP",
    "title": "[클립][멘헤라버스 더빙게임]릴파X양도끼X민결희X타요 - [그날 본 꽃의 이름을 우리는 아직 모른다]극장판 예고편",
@@ -1040,7 +1066,7 @@
    "streamer_nick": "잔잔벼리♬",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261205/505/b7ae881b-4554-4e99-a04b-5027f0bc8b1a/45076505_r.jpg",
    "date": "2026-12-05 00:11:39",
-   "views": "6",
+   "views": "7",
    "duration": "2:43",
    "url": "https://vod.afreecatv.com/player/214419541",
    "keywords": [
@@ -1196,7 +1222,7 @@
    "streamer_nick": "월룩이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/121/d9ffbf24-b280-4bdc-8a4d-8d1976a98674/45075121_r.jpg",
    "date": "2026-12-04 23:33:31",
-   "views": "142",
+   "views": "144",
    "duration": "2:25",
    "url": "https://vod.afreecatv.com/player/214415067",
    "keywords": [
@@ -2236,7 +2262,7 @@
    "streamer_nick": "감각_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/311/a71b4c85-d6e4-41b2-8533-15a5f5b5c12a/22193311_r.jpg",
    "date": "2026-12-04 20:53:29",
-   "views": "22",
+   "views": "23",
    "duration": "0:11",
    "url": "https://vod.afreecatv.com/player/214398037",
    "keywords": [
@@ -2860,7 +2886,7 @@
    "streamer_nick": "빵안사온단츄",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261204_22188447_1_r&column=2&t=1796363825",
    "date": "2026-12-04 14:50:31",
-   "views": "609",
+   "views": "613",
    "duration": "0:48",
    "url": "https://vod.afreecatv.com/player/214370781",
    "keywords": [
@@ -3484,7 +3510,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261203_22171609_1_r&column=2&t=1796274714",
    "date": "2026-12-03 13:26:44",
-   "views": "301",
+   "views": "302",
    "duration": "0:32",
    "url": "https://vod.afreecatv.com/player/214277247",
    "keywords": [
@@ -3562,7 +3588,7 @@
    "streamer_nick": "빙코크요",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261203_22168365_1_r",
    "date": "2026-12-03 03:55:39",
-   "views": "210",
+   "views": "211",
    "duration": "0:40",
    "url": "https://vod.afreecatv.com/player/214258997",
    "keywords": [
