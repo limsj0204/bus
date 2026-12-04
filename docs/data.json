@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04 21:15",
+ "updated_at": "2026-12-04 21:20",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,12 +8,12 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-04 21:10:44",
+   "newest": "2026-12-04 21:19:32",
    "backfill_days": 7,
    "last_rescan": "2026-12-04 21:00:46"
   },
   "도끼|CATCH": {
-   "newest": "2026-12-04 21:10:41",
+   "newest": "2026-12-04 21:15:52",
    "backfill_days": 7,
    "last_rescan": "2026-12-04 21:00:46"
   },
@@ -969,9 +969,67 @@
     "9시) 멘헤라버스 더빙 합방"
    ],
    "checked": "2026-12-04 21:15:28"
+  },
+  "299069363": {
+   "titles": [
+    "멘헤라버스 더빙편"
+   ],
+   "checked": "2026-12-04 21:20:27"
   }
  },
  "items": [
+  {
+   "id": "214400653",
+   "type": "CLIP",
+   "title": "[클립]민결희X타요 vs 릴파X양도끼 - 틀린그림찾기",
+   "streamer_id": "doght",
+   "streamer_nick": "잔잔벼리♬",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261204/605/eecdfba8-e566-43b1-980c-a303c012f28e/45070605_r.jpg",
+   "date": "2026-12-04 21:19:32",
+   "views": "0",
+   "duration": "2:03",
+   "url": "https://vod.afreecatv.com/player/214400653",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "lilpa0309"
+   ],
+   "origin_nick": "릴파♬",
+   "org_title_no": "",
+   "org_timestamp": "1796386772",
+   "broad_no": "299074339",
+   "b_title": "[클립]민결희X타요 vs 릴파X양도끼 - 틀린그림찾기",
+   "title_history": [],
+   "broad_title": "9시) 멘헤라버스 더빙 합방",
+   "unedited": false
+  },
+  {
+   "id": "214400285",
+   "type": "CATCH",
+   "title": "[민결희] 타요, 결희 vs 릴파, 양도끼 틀린그림찾기",
+   "streamer_id": "wkdwn427",
+   "streamer_nick": "주장._.",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261204/741/6fc81c29-d84f-481a-a26f-1b1c0cd04eb9/22193741_r.jpg",
+   "date": "2026-12-04 21:15:52",
+   "views": "0",
+   "duration": "0:48",
+   "url": "https://vod.afreecatv.com/player/214400285",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "mingyeolhee"
+   ],
+   "origin_nick": "민결희",
+   "org_title_no": "",
+   "org_timestamp": "1796386552",
+   "broad_no": "299069363",
+   "b_title": "[민결희] 타요, 결희 vs 릴파, 양도끼 틀린그림찾기",
+   "title_history": [],
+   "broad_title": "멘헤라버스 더빙편",
+   "unedited": false
+  },
   {
    "id": "214399743",
    "type": "CATCH",
@@ -980,7 +1038,7 @@
    "streamer_nick": "칼리노스",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/647/8c9005c4-716d-4248-b1b9-663c5ae27fb9/22193647_r.jpg",
    "date": "2026-12-04 21:10:41",
-   "views": "4",
+   "views": "7",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/214399743",
    "keywords": [
@@ -1006,7 +1064,7 @@
    "streamer_nick": "√주르기",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/199/c4c6f506-be9c-4ba3-b6bc-3314f101c06c/45070199_r.jpg",
    "date": "2026-12-04 21:05:00",
-   "views": "63",
+   "views": "84",
    "duration": "1:40",
    "url": "https://vod.afreecatv.com/player/214399181",
    "keywords": [
@@ -1058,7 +1116,7 @@
    "streamer_nick": "√주르기",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/225/e9075d8b-f36f-454a-b570-2afcc6eddc6a/45069225_r.jpg",
    "date": "2026-12-04 20:36:59",
-   "views": "159",
+   "views": "160",
    "duration": "2:39",
    "url": "https://vod.afreecatv.com/player/214396151",
    "keywords": [
@@ -1578,7 +1636,7 @@
    "streamer_nick": "빵안사온단츄",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261204_45062313_1_r&column=2&t=1796364520",
    "date": "2026-12-04 15:01:42",
-   "views": "65",
+   "views": "66",
    "duration": "1:55",
    "url": "https://vod.afreecatv.com/player/214371377",
    "keywords": [
@@ -1630,7 +1688,7 @@
    "streamer_nick": "동그란펭귄_",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261204_45062251_1_r",
    "date": "2026-12-04 14:57:20",
-   "views": "79",
+   "views": "80",
    "duration": "3:05",
    "url": "https://vod.afreecatv.com/player/214371149",
    "keywords": [
@@ -1656,7 +1714,7 @@
    "streamer_nick": "빵안사온단츄",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261204_22188447_1_r&column=2&t=1796363825",
    "date": "2026-12-04 14:50:31",
-   "views": "391",
+   "views": "393",
    "duration": "0:48",
    "url": "https://vod.afreecatv.com/player/214370781",
    "keywords": [
