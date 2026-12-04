@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04 20:25",
+ "updated_at": "2026-12-04 20:31",
  "authors": [
   "양도끼"
  ],
@@ -10,6 +10,23 @@
   "양도끼": 12.0
  },
  "items": [
+  {
+   "id": "214394933",
+   "type": "POST",
+   "title": "아놔",
+   "content": "여러분 미안합니다진짜 켜요!!!!!!!",
+   "date": "2026-12-04 20:26:43",
+   "url": "https://www.sooplive.com/station/yangdoki/post/214394933",
+   "author_id": "yangdoki",
+   "author_nick": "양도끼",
+   "station_id": "yangdoki",
+   "station_nick": "양도끼",
+   "thumbnail": null,
+   "photos": 0,
+   "views": 333,
+   "likes": 53,
+   "comments": 12
+  },
   {
    "id": "214386327",
    "type": "POST",
@@ -23,8 +40,8 @@
    "station_nick": "양도끼",
    "thumbnail": null,
    "photos": 0,
-   "views": 613,
-   "likes": 85,
+   "views": 644,
+   "likes": 86,
    "comments": 23
   },
   {
@@ -261,7 +278,7 @@
    "station_nick": "양도끼",
    "thumbnail": "https://stimg.sooplive.com/NORMAL_BBS/9/26435439/24731795505363182.jpeg",
    "photos": 1,
-   "views": 4082,
+   "views": 4085,
    "likes": 159,
    "comments": 16
   },
