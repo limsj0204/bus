@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05 00:21",
+ "updated_at": "2026-12-05 00:26",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-05 00:12:21",
+   "newest": "2026-12-05 00:20:53",
    "backfill_days": 7,
    "last_rescan": "2026-12-05 00:00:57"
   },
@@ -18,7 +18,7 @@
    "last_rescan": "2026-12-05 00:00:57"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-05 00:12:21",
+   "newest": "2026-12-05 00:20:53",
    "backfill_days": 7,
    "last_rescan": "2026-12-05 00:00:57"
   },
@@ -970,7 +970,7 @@
    "titles": [
     "9시) 멘헤라버스 더빙 합방"
    ],
-   "checked": "2026-12-05 00:15:30"
+   "checked": "2026-12-05 00:25:46"
   },
   "299069363": {
    "titles": [
@@ -981,6 +981,32 @@
  },
  "items": [
   {
+   "id": "214420619",
+   "type": "CLIP",
+   "title": "[클립][멘헤라버스 더빙게임]릴파X양도끼X민결희X타요 - [귀멸의 칼날 무한성편]아카자 회상씬",
+   "streamer_id": "doght",
+   "streamer_nick": "잔잔벼리♬",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261205/849/4d00a775-bf35-4934-9506-f3ecd3e8c57f/45076849_r.jpg",
+   "date": "2026-12-05 00:20:28",
+   "views": "1",
+   "duration": "2:42",
+   "url": "https://vod.afreecatv.com/player/214420619",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "lilpa0309"
+   ],
+   "origin_nick": "릴파♬",
+   "org_title_no": "",
+   "org_timestamp": "1796397628",
+   "broad_no": "299074339",
+   "b_title": "[클립][멘헤라버스 더빙게임]릴파X양도끼X민결희X타요 - [귀멸의 칼날 무한성편]아카자 회상씬",
+   "title_history": [],
+   "broad_title": "9시) 멘헤라버스 더빙 합방",
+   "unedited": false
+  },
+  {
    "id": "214419541",
    "type": "CLIP",
    "title": "[클립][멘헤라버스 더빙게임]릴파X양도끼X민결희X타요 - [그날 본 꽃의 이름을 우리는 아직 모른다]극장판 예고편",
@@ -988,7 +1014,7 @@
    "streamer_nick": "잔잔벼리♬",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261205/505/b7ae881b-4554-4e99-a04b-5027f0bc8b1a/45076505_r.jpg",
    "date": "2026-12-05 00:11:39",
-   "views": "3",
+   "views": "4",
    "duration": "2:43",
    "url": "https://vod.afreecatv.com/player/214419541",
    "keywords": [
@@ -1144,7 +1170,7 @@
    "streamer_nick": "월룩이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/121/d9ffbf24-b280-4bdc-8a4d-8d1976a98674/45075121_r.jpg",
    "date": "2026-12-04 23:33:31",
-   "views": "134",
+   "views": "137",
    "duration": "2:25",
    "url": "https://vod.afreecatv.com/player/214415067",
    "keywords": [
@@ -1274,7 +1300,7 @@
    "streamer_nick": "빙코크요",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/057/984fda3d-f254-47d4-b92b-5997bb24d348/45074057_r.jpg",
    "date": "2026-12-04 23:01:56",
-   "views": "16",
+   "views": "17",
    "duration": "2:55",
    "url": "https://vod.afreecatv.com/player/214411711",
    "keywords": [
@@ -1300,7 +1326,7 @@
    "streamer_nick": "월룩이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/915/58578ce6-1703-4802-b88c-dc174162a047/45073915_r.jpg",
    "date": "2026-12-04 22:57:46",
-   "views": "180",
+   "views": "181",
    "duration": "2:55",
    "url": "https://vod.afreecatv.com/player/214411225",
    "keywords": [
@@ -1794,7 +1820,7 @@
    "streamer_nick": "주장._.",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/013/f6d8be4e-c072-4b36-8e75-d466fb7fe29e/22195013_r.jpg",
    "date": "2026-12-04 22:05:42",
-   "views": "18",
+   "views": "21",
    "duration": "0:55",
    "url": "https://vod.afreecatv.com/player/214405671",
    "keywords": [
@@ -2132,7 +2158,7 @@
    "streamer_nick": "칼리노스",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/647/8c9005c4-716d-4248-b1b9-663c5ae27fb9/22193647_r.jpg",
    "date": "2026-12-04 21:10:41",
-   "views": "45",
+   "views": "46",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/214399743",
    "keywords": [
@@ -2808,7 +2834,7 @@
    "streamer_nick": "빵안사온단츄",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261204_22188447_1_r&column=2&t=1796363825",
    "date": "2026-12-04 14:50:31",
-   "views": "593",
+   "views": "601",
    "duration": "0:48",
    "url": "https://vod.afreecatv.com/player/214370781",
    "keywords": [
