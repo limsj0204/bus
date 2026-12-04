@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04 14:50",
+ "updated_at": "2026-12-04 14:55",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -13,17 +13,17 @@
    "last_rescan": "2026-12-04 12:00:45"
   },
   "도끼|CATCH": {
-   "newest": "2026-12-03 20:05:51",
+   "newest": "2026-12-04 14:50:31",
    "backfill_days": 7,
    "last_rescan": "2026-12-04 12:00:45"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-04 14:34:49",
+   "newest": "2026-12-04 14:54:22",
    "backfill_days": 7,
    "last_rescan": "2026-12-04 12:00:45"
   },
   "단코한끼|CATCH": {
-   "newest": "2026-12-04 14:49:08",
+   "newest": "2026-12-04 14:54:36",
    "backfill_days": 7,
    "last_rescan": "2026-12-04 12:00:45"
   },
@@ -943,9 +943,41 @@
     "야르야르. 만렙입니다.👍와우동 좋아요 부탁드립니다."
    ],
    "checked": "2026-12-04 14:30:36"
+  },
+  "299063969": {
+   "titles": [
+    "12시 AGF 음원공개"
+   ],
+   "checked": "2026-12-04 14:55:20"
   }
  },
  "items": [
+  {
+   "id": "214370781",
+   "type": "CATCH",
+   "title": "[캐치][단츄] 양도끼 2026년 SOOP 리캡 - 타요, 민결희, 단츄 (3등)",
+   "streamer_id": "kty724",
+   "streamer_nick": "빵안사온단츄",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261204_22188447_1_r",
+   "date": "2026-12-04 14:50:31",
+   "views": "7",
+   "duration": "0:48",
+   "url": "https://vod.afreecatv.com/player/214370781",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "danchu17"
+   ],
+   "origin_nick": "단츄♪",
+   "org_title_no": "214370515",
+   "org_timestamp": "1796363431",
+   "broad_no": "299063969",
+   "b_title": "[캐치][단츄] 양도끼 2026년 SOOP 리캡 - 타요, 민결희, 단츄 (3등)",
+   "title_history": [],
+   "broad_title": "12시 AGF 음원공개",
+   "unedited": false
+  },
   {
    "id": "214369433",
    "type": "CLIP",
@@ -980,7 +1012,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261204_45057297_1_r",
    "date": "2026-12-04 03:01:27",
-   "views": "162",
+   "views": "163",
    "duration": "2:10",
    "url": "https://vod.afreecatv.com/player/214346143",
    "keywords": [
@@ -1032,7 +1064,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261204_45057025_1_r",
    "date": "2026-12-04 02:39:12",
-   "views": "223",
+   "views": "224",
    "duration": "1:41",
    "url": "https://vod.afreecatv.com/player/214344833",
    "keywords": [
@@ -1188,7 +1220,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261203/597/271aae07-f874-42c3-a8b4-9b3e7397562a/45041597_r.jpg",
    "date": "2026-12-03 17:26:50",
-   "views": "151",
+   "views": "152",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/214290191",
    "keywords": [
@@ -1526,7 +1558,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261203_22171643_1_r",
    "date": "2026-12-03 13:32:08",
-   "views": "903",
+   "views": "904",
    "duration": "0:30",
    "url": "https://vod.afreecatv.com/player/214277493",
    "keywords": [
@@ -1552,7 +1584,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261203_22171609_1_r&column=2&t=1796274714",
    "date": "2026-12-03 13:26:44",
-   "views": "242",
+   "views": "244",
    "duration": "0:32",
    "url": "https://vod.afreecatv.com/player/214277247",
    "keywords": [
