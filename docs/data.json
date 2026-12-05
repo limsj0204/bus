@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05 18:20",
+ "updated_at": "2026-12-05 18:25",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-05 15:55:49",
+   "newest": "2026-12-05 18:23:15",
    "backfill_days": 7,
    "last_rescan": "2026-12-05 18:00:42"
   },
@@ -18,12 +18,12 @@
    "last_rescan": "2026-12-05 18:00:42"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-05 18:10:56",
+   "newest": "2026-12-05 18:24:15",
    "backfill_days": 7,
    "last_rescan": "2026-12-05 18:00:42"
   },
   "단코한끼|CATCH": {
-   "newest": "2026-12-05 18:19:37",
+   "newest": "2026-12-05 18:21:35",
    "backfill_days": 7,
    "last_rescan": "2026-12-05 18:00:42"
   },
@@ -998,9 +998,73 @@
     "로이세끼2 강화할사람?"
    ],
    "checked": "2026-12-05 18:15:41"
+  },
+  "299092907": {
+   "titles": [
+    "기습 오리지널 의상 공개 풀트쇼 / 와우동, 비챤 레이드 UP 눌러조 [이브닛]"
+   ],
+   "checked": "2026-12-05 18:25:22"
+  },
+  "299091195": {
+   "titles": [
+    "5시) 소아온 1쿨 정주행 (안본눈)"
+   ],
+   "checked": "2026-12-05 18:25:22"
   }
  },
  "items": [
+  {
+   "id": "214479559",
+   "type": "CLIP",
+   "title": "[클립]단츄랑 호칭 정리한 여르미 /한결: 단츄언니~ 도끼 언니~",
+   "streamer_id": "tulip0509",
+   "streamer_nick": "자연스러워따",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261205/571/83c5dcb6-89dd-45d1-90e2-5bc72295dff5/45090571_r.jpg",
+   "date": "2026-12-05 18:23:15",
+   "views": "1",
+   "duration": "1:01",
+   "url": "https://vod.afreecatv.com/player/214479559",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "kaksjak0730"
+   ],
+   "origin_nick": "한결___",
+   "org_title_no": "",
+   "org_timestamp": "1796462595",
+   "broad_no": "299092907",
+   "b_title": "[클립]단츄랑 호칭 정리한 여르미 /한결: 단츄언니~ 도끼 언니~",
+   "title_history": [],
+   "broad_title": "기습 오리지널 의상 공개 풀트쇼 / 와우동, 비챤 레이드 UP 눌러조 [이브닛]",
+   "unedited": false
+  },
+  {
+   "id": "214479481",
+   "type": "CLIP",
+   "title": "[클립]대표적인 센터백으로 뮤즈, 양도끼, 마이곰이 소개하는 문모모",
+   "streamer_id": "donkis",
+   "streamer_nick": "메론사이다",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261205_45090549_1_r",
+   "date": "2026-12-05 18:22:13",
+   "views": "4",
+   "duration": "0:51",
+   "url": "https://vod.afreecatv.com/player/214479481",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "doormomo"
+   ],
+   "origin_nick": "문모모",
+   "org_title_no": "214472513",
+   "org_timestamp": "1796462533",
+   "broad_no": "299091195",
+   "b_title": "[클립]대표적인 센터백으로 뮤즈, 양도끼, 마이곰이 소개하는 문모모",
+   "title_history": [],
+   "broad_title": "5시) 소아온 1쿨 정주행 (안본눈)",
+   "unedited": false
+  },
   {
    "id": "214467055",
    "type": "CLIP",
@@ -1009,7 +1073,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261205_45087167_1_r",
    "date": "2026-12-05 15:55:49",
-   "views": "96",
+   "views": "97",
    "duration": "3:48",
    "url": "https://vod.afreecatv.com/player/214467055",
    "keywords": [
@@ -1061,7 +1125,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261205/341/1f53abaa-6c22-494f-b499-5e2514d76faa/45086341_r.jpg",
    "date": "2026-12-05 15:04:07",
-   "views": "37",
+   "views": "38",
    "duration": "3:11",
    "url": "https://vod.afreecatv.com/player/214463685",
    "keywords": [
@@ -1139,7 +1203,7 @@
    "streamer_nick": "새결",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261205/375/0906f25f-2018-4a59-bc66-fa5b1c5e7d8f/45082375_r.jpg",
    "date": "2026-12-05 08:17:22",
-   "views": "104",
+   "views": "105",
    "duration": "0:57",
    "url": "https://vod.afreecatv.com/player/214445741",
    "keywords": [
@@ -2179,7 +2243,7 @@
    "streamer_nick": "주장._.",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/013/f6d8be4e-c072-4b36-8e75-d466fb7fe29e/22195013_r.jpg",
    "date": "2026-12-04 22:05:42",
-   "views": "528",
+   "views": "529",
    "duration": "0:55",
    "url": "https://vod.afreecatv.com/player/214405671",
    "keywords": [
@@ -2491,7 +2555,7 @@
    "streamer_nick": "주장._.",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/741/6fc81c29-d84f-481a-a26f-1b1c0cd04eb9/22193741_r.jpg",
    "date": "2026-12-04 21:15:52",
-   "views": "479",
+   "views": "481",
    "duration": "0:48",
    "url": "https://vod.afreecatv.com/player/214400285",
    "keywords": [
@@ -2517,7 +2581,7 @@
    "streamer_nick": "칼리노스",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/647/8c9005c4-716d-4248-b1b9-663c5ae27fb9/22193647_r.jpg",
    "date": "2026-12-04 21:10:41",
-   "views": "232",
+   "views": "234",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/214399743",
    "keywords": [
@@ -3193,7 +3257,7 @@
    "streamer_nick": "빵안사온단츄",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261204_22188447_1_r&column=2&t=1796363825",
    "date": "2026-12-04 14:50:31",
-   "views": "1938",
+   "views": "1942",
    "duration": "0:48",
    "url": "https://vod.afreecatv.com/player/214370781",
    "keywords": [
