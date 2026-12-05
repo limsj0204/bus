@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05 23:15",
+ "updated_at": "2026-12-05 23:20",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-05 23:13:53",
+   "newest": "2026-12-05 23:18:22",
    "backfill_days": 7,
    "last_rescan": "2026-12-05 21:00:45"
   },
@@ -18,7 +18,7 @@
    "last_rescan": "2026-12-05 21:00:45"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-05 22:27:12",
+   "newest": "2026-12-05 23:18:22",
    "backfill_days": 7,
    "last_rescan": "2026-12-05 21:00:45"
   },
@@ -1017,10 +1017,148 @@
    "titles": [
     "[머독] 6시) 오퍼M 결승전 왔습니다 (머독팀 VS 고세구팀)"
    ],
-   "checked": "2026-12-05 23:15:25"
+   "checked": "2026-12-05 23:20:28"
+  },
+  "299090959": {
+   "titles": [
+    "D-DAY 오퍼레이션 대회! 머독팀 우승가보자 !"
+   ],
+   "checked": "2026-12-05 23:20:28"
   }
  },
  "items": [
+  {
+   "id": "214509211",
+   "type": "CLIP",
+   "title": "[클립][오퍼레이션M] 응원하러 왔다가 머독&에스카에게 풍 뜯기는 양도끼ㅋㅋㅋㅋ (2/2) / 단코한끼(한결, 단츄) 소환 마려운 에스카",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261205/989/c5e9c5ba-36a8-4243-80ca-2bc2033e43e5/45099989_r.jpg",
+   "date": "2026-12-05 23:18:22",
+   "views": "6",
+   "duration": "3:00",
+   "url": "https://vod.afreecatv.com/player/214509211",
+   "keywords": [
+    "단코한끼",
+    "도끼"
+   ],
+   "origin_ids": [
+    "qkfhzhals"
+   ],
+   "origin_nick": "EscA_에스카",
+   "org_title_no": "",
+   "org_timestamp": "1796480302",
+   "broad_no": "299090959",
+   "b_title": "[클립][오퍼레이션M] 응원하러 왔다가 머독&에스카에게 풍 뜯기는 양도끼ㅋㅋㅋㅋ (2/2) / 단코한끼(한결, 단츄) 소환 마려운 에스카",
+   "title_history": [],
+   "broad_title": "D-DAY 오퍼레이션 대회! 머독팀 우승가보자 !",
+   "unedited": false
+  },
+  {
+   "id": "214509201",
+   "type": "CLIP",
+   "title": "[클립]양도끼님 쟁탈전 하는 에스카 머독 개돼지 듀오 1 ㅋㅋㅋㅋ",
+   "streamer_id": "nbazzi1245",
+   "streamer_nick": "뚱냐링배찌",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261205/985/0ef98ccc-3ffc-4869-a94b-e870b46f37ca/45099985_r.jpg",
+   "date": "2026-12-05 23:18:14",
+   "views": "1",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/214509201",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "spbabobj"
+   ],
+   "origin_nick": "머독",
+   "org_title_no": "",
+   "org_timestamp": "1796480294",
+   "broad_no": "299093555",
+   "b_title": "[클립]양도끼님 쟁탈전 하는 에스카 머독 개돼지 듀오 1 ㅋㅋㅋㅋ",
+   "title_history": [],
+   "broad_title": "[머독] 6시) 오퍼M 결승전 왔습니다 (머독팀 VS 고세구팀)",
+   "unedited": false
+  },
+  {
+   "id": "214509181",
+   "type": "CLIP",
+   "title": "[클립][오퍼레이션M] 응원하러 왔다가 머독&에스카에게 풍 뜯기는 양도끼ㅋㅋㅋㅋ (2/2) / 단코한끼(한결, 단츄) 소환 마려운 에스카",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261205/979/687868cf-6b65-4670-ba7e-470e02b96b41/45099979_r.jpg",
+   "date": "2026-12-05 23:18:08",
+   "views": "4",
+   "duration": "3:00",
+   "url": "https://vod.afreecatv.com/player/214509181",
+   "keywords": [
+    "단코한끼",
+    "도끼"
+   ],
+   "origin_ids": [
+    "spbabobj"
+   ],
+   "origin_nick": "머독",
+   "org_title_no": "",
+   "org_timestamp": "1796480288",
+   "broad_no": "299093555",
+   "b_title": "[클립][오퍼레이션M] 응원하러 왔다가 머독&에스카에게 풍 뜯기는 양도끼ㅋㅋㅋㅋ (2/2) / 단코한끼(한결, 단츄) 소환 마려운 에스카",
+   "title_history": [],
+   "broad_title": "[머독] 6시) 오퍼M 결승전 왔습니다 (머독팀 VS 고세구팀)",
+   "unedited": false
+  },
+  {
+   "id": "214509069",
+   "type": "CLIP",
+   "title": "[클립][오퍼레이션M] 응원하러 왔다가 머독&에스카에게 풍 뜯기는 양도끼ㅋㅋㅋㅋ (1/2) / 양도끼와의 친분으로 기싸움하는 머독&에스카",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261205/951/f42cfe54-cf50-4dc6-8d0a-01a40a74fb31/45099951_r.jpg",
+   "date": "2026-12-05 23:16:56",
+   "views": "8",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/214509069",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "qkfhzhals"
+   ],
+   "origin_nick": "EscA_에스카",
+   "org_title_no": "",
+   "org_timestamp": "1796480216",
+   "broad_no": "299090959",
+   "b_title": "[클립][오퍼레이션M] 응원하러 왔다가 머독&에스카에게 풍 뜯기는 양도끼ㅋㅋㅋㅋ (1/2) / 양도끼와의 친분으로 기싸움하는 머독&에스카",
+   "title_history": [],
+   "broad_title": "D-DAY 오퍼레이션 대회! 머독팀 우승가보자 !",
+   "unedited": false
+  },
+  {
+   "id": "214509041",
+   "type": "CLIP",
+   "title": "[클립][오퍼레이션M] 응원하러 왔다가 머독&에스카에게 풍 뜯기는 양도끼ㅋㅋㅋㅋ (1/2) / 양도끼와의 친분으로 기싸움하는 머독&에스카",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261205/943/cfcb7252-1173-41cf-9ce5-46f2fd7de34b/45099943_r.jpg",
+   "date": "2026-12-05 23:16:39",
+   "views": "14",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/214509041",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "spbabobj"
+   ],
+   "origin_nick": "머독",
+   "org_title_no": "",
+   "org_timestamp": "1796480199",
+   "broad_no": "299093555",
+   "b_title": "[클립][오퍼레이션M] 응원하러 왔다가 머독&에스카에게 풍 뜯기는 양도끼ㅋㅋㅋㅋ (1/2) / 양도끼와의 친분으로 기싸움하는 머독&에스카",
+   "title_history": [],
+   "broad_title": "[머독] 6시) 오퍼M 결승전 왔습니다 (머독팀 VS 고세구팀)",
+   "unedited": false
+  },
   {
    "id": "214508801",
    "type": "CLIP",
@@ -1029,7 +1167,7 @@
    "streamer_nick": "EJ_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261205/865/4b022548-8afc-4553-9293-ee55ce224542/45099865_r.jpg",
    "date": "2026-12-05 23:13:53",
-   "views": "14",
+   "views": "61",
    "duration": "3:25",
    "url": "https://vod.afreecatv.com/player/214508801",
    "keywords": [
@@ -1081,7 +1219,7 @@
    "streamer_nick": "자연스러워따",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261205/167/8c8a7074-b012-4bdd-a5e0-66fe171fc0de/45091167_r.jpg",
    "date": "2026-12-05 18:51:00",
-   "views": "82",
+   "views": "86",
    "duration": "2:21",
    "url": "https://vod.afreecatv.com/player/214481743",
    "keywords": [
@@ -1133,7 +1271,7 @@
    "streamer_nick": "메론사이다",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261205_45090549_1_r",
    "date": "2026-12-05 18:22:13",
-   "views": "89",
+   "views": "93",
    "duration": "0:51",
    "url": "https://vod.afreecatv.com/player/214479481",
    "keywords": [
@@ -1315,7 +1453,7 @@
    "streamer_nick": "박카스_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261205/307/97bfcbe5-8516-4f04-a7d9-0678125c6292/22201307_r.jpg",
    "date": "2026-12-05 08:14:26",
-   "views": "270",
+   "views": "271",
    "duration": "0:49",
    "url": "https://vod.afreecatv.com/player/214445659",
    "keywords": [
@@ -2017,7 +2155,7 @@
    "streamer_nick": "축구도사여",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/513/88209fab-18f8-4f61-a797-e946006e8a00/22195513_r.jpg",
    "date": "2026-12-04 22:28:11",
-   "views": "458",
+   "views": "459",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/214408133",
    "keywords": [
@@ -2329,7 +2467,7 @@
    "streamer_nick": "주장._.",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/013/f6d8be4e-c072-4b36-8e75-d466fb7fe29e/22195013_r.jpg",
    "date": "2026-12-04 22:05:42",
-   "views": "618",
+   "views": "619",
    "duration": "0:55",
    "url": "https://vod.afreecatv.com/player/214405671",
    "keywords": [
@@ -2641,7 +2779,7 @@
    "streamer_nick": "주장._.",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/741/6fc81c29-d84f-481a-a26f-1b1c0cd04eb9/22193741_r.jpg",
    "date": "2026-12-04 21:15:52",
-   "views": "591",
+   "views": "597",
    "duration": "0:48",
    "url": "https://vod.afreecatv.com/player/214400285",
    "keywords": [
@@ -3343,7 +3481,7 @@
    "streamer_nick": "빵안사온단츄",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261204_22188447_1_r&column=2&t=1796363825",
    "date": "2026-12-04 14:50:31",
-   "views": "2276",
+   "views": "2281",
    "duration": "0:48",
    "url": "https://vod.afreecatv.com/player/214370781",
    "keywords": [
