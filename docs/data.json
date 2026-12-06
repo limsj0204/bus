@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06 21:55",
+ "updated_at": "2026-12-06 22:01",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-06 21:13:06",
+   "newest": "2026-12-06 21:58:22",
    "backfill_days": 7,
    "last_rescan": "2026-12-06 21:00:45"
   },
@@ -1045,9 +1045,41 @@
     "유니온 8천 간다"
    ],
    "checked": "2026-12-06 21:35:19"
+  },
+  "299124339": {
+   "titles": [
+    "타요 나 너무 많은 일이 잇엇어..."
+   ],
+   "checked": "2026-12-06 22:00:40"
   }
  },
  "items": [
+  {
+   "id": "214594359",
+   "type": "CLIP",
+   "title": "[클립]타요 VR 대회 피해야하는 사람 양도끼,박재박",
+   "streamer_id": "njungoaming",
+   "streamer_nick": "감각_",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261206/887/4e71fd8b-c551-49fc-bc50-b8f88b74bda6/45122887_r.jpg",
+   "date": "2026-12-06 21:58:22",
+   "views": "5",
+   "duration": "1:22",
+   "url": "https://vod.afreecatv.com/player/214594359",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "b13246"
+   ],
+   "origin_nick": "타요~",
+   "org_title_no": "",
+   "org_timestamp": "1796561902",
+   "broad_no": "299124339",
+   "b_title": "[클립]타요 VR 대회 피해야하는 사람 양도끼,박재박",
+   "title_history": [],
+   "broad_title": "타요 나 너무 많은 일이 잇엇어...",
+   "unedited": false
+  },
   {
    "id": "214582945",
    "type": "CLIP",
@@ -1056,7 +1088,7 @@
    "streamer_nick": "동그란펭귄_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261206/199/0dc4a2c3-9cdf-40c1-906b-09b11b05b92d/45119199_r.jpg",
    "date": "2026-12-06 20:02:54",
-   "views": "46",
+   "views": "47",
    "duration": "0:59",
    "url": "https://vod.afreecatv.com/player/214582945",
    "keywords": [
@@ -1082,7 +1114,7 @@
    "streamer_nick": "동그란펭귄_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261206/179/402d161a-fc88-4222-b44e-7473348daceb/45119179_r.jpg",
    "date": "2026-12-06 20:02:04",
-   "views": "68",
+   "views": "69",
    "duration": "1:44",
    "url": "https://vod.afreecatv.com/player/214582849",
    "keywords": [
@@ -1108,7 +1140,7 @@
    "streamer_nick": "하이라잇생구",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1206/20/thumb/1796555121981370_R_7.jpg",
    "date": "2026-12-06 20:00:11",
-   "views": "47",
+   "views": "49",
    "duration": "0:49",
    "url": "https://vod.afreecatv.com/player/214582653",
    "keywords": [
@@ -1267,7 +1299,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261206_029_d59b1ae7-be52-40c3-b88b-7230f5d79a13_45113029_r&column=2&t=1796535530",
    "date": "2026-12-06 14:37:55",
-   "views": "101",
+   "views": "103",
    "duration": "2:30",
    "url": "https://vod.afreecatv.com/player/214558747",
    "keywords": [
@@ -1371,7 +1403,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261205/989/c5e9c5ba-36a8-4243-80ca-2bc2033e43e5/45099989_r.jpg",
    "date": "2026-12-05 23:18:22",
-   "views": "129",
+   "views": "130",
    "duration": "3:00",
    "url": "https://vod.afreecatv.com/player/214509211",
    "keywords": [
