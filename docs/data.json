@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 00:45",
+ "updated_at": "2026-12-07 00:50",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-07 00:32:56",
+   "newest": "2026-12-07 00:45:51",
    "backfill_days": 7,
    "last_rescan": "2026-12-07 00:00:47"
   },
@@ -1043,25 +1043,59 @@
    "titles": [
     "AGF 문제의 불수능 짭금이 판독기 문제풀기 굿즈 오늘 단 하루 남음 ㅠ",
     "유니온 8천 간다",
-    "찐메짱이의 [유챔 8천.]"
+    "찐메짱이의 [유챔 8천.]",
+    "로이세끼 2 따린이와 황금만들기 (나만)"
    ],
-   "checked": "2026-12-07 00:20:26"
+   "checked": "2026-12-07 00:50:28"
   },
   "299124339": {
    "titles": [
     "타요 나 너무 많은 일이 잇엇어...",
-    "타요 쉽밭논들 서버 일일게스트 벌칙 중국가서 여장하고 방송하기"
+    "타요 쉽밭논들 서버 일일게스트 벌칙 중국가서 여장하고 방송하기",
+    "타요 창중에 창은 쉽창이다 잠수함게임 sonar 민결희 얼그레 따린 화양"
    ],
-   "checked": "2026-12-07 00:20:26"
+   "checked": "2026-12-07 00:50:28"
   },
   "299126017": {
    "titles": [
     "🌹짜히가 와써🌹"
    ],
    "checked": "2026-12-07 00:25:23"
+  },
+  "299130919": {
+   "titles": [
+    "김장 안담그는 집으로 시집갈래"
+   ],
+   "checked": "2026-12-07 00:50:28"
   }
  },
  "items": [
+  {
+   "id": "214614269",
+   "type": "CLIP",
+   "title": "[클립]클립 보자마자 도끼님께 칼연락하는 비소",
+   "streamer_id": "minto09",
+   "streamer_nick": "낑크린싹",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261207/767/c7875c50-2908-4f68-8f41-793fffd1e7ef/45128767_r.jpg",
+   "date": "2026-12-07 00:45:51",
+   "views": "2",
+   "duration": "0:55",
+   "url": "https://vod.afreecatv.com/player/214614269",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "secretto486"
+   ],
+   "origin_nick": "비밀소녀♥",
+   "org_title_no": "",
+   "org_timestamp": "1796571951",
+   "broad_no": "299130919",
+   "b_title": "[클립]클립 보자마자 도끼님께 칼연락하는 비소",
+   "title_history": [],
+   "broad_title": "김장 안담그는 집으로 시집갈래",
+   "unedited": false
+  },
   {
    "id": "214607015",
    "type": "CLIP",
@@ -1163,7 +1197,7 @@
    "broad_no": "299124339",
    "b_title": "[클립]타요 VR 대회 피해야하는 사람 양도끼,박재박",
    "title_history": [],
-   "broad_title": "타요 쉽밭논들 서버 일일게스트 벌칙 중국가서 여장하고 방송하기",
+   "broad_title": "타요 창중에 창은 쉽창이다 잠수함게임 sonar 민결희 얼그레 따린 화양",
    "unedited": false
   },
   {
@@ -1189,7 +1223,7 @@
    "broad_no": "299120563",
    "b_title": "[클립]남자 양도끼 [2/2] / 민결희 반응",
    "title_history": [],
-   "broad_title": "찐메짱이의 [유챔 8천.]",
+   "broad_title": "로이세끼 2 따린이와 황금만들기 (나만)",
    "unedited": false
   },
   {
@@ -1200,7 +1234,7 @@
    "streamer_nick": "동그란펭귄_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261206/179/402d161a-fc88-4222-b44e-7473348daceb/45119179_r.jpg",
    "date": "2026-12-06 20:02:04",
-   "views": "101",
+   "views": "102",
    "duration": "1:44",
    "url": "https://vod.afreecatv.com/player/214582849",
    "keywords": [
@@ -1215,7 +1249,7 @@
    "broad_no": "299120563",
    "b_title": "[클립]남자 양도끼 [1/2] / 민결희 반응",
    "title_history": [],
-   "broad_title": "찐메짱이의 [유챔 8천.]",
+   "broad_title": "로이세끼 2 따린이와 황금만들기 (나만)",
    "unedited": false
   },
   {
@@ -1241,7 +1275,7 @@
    "broad_no": "299120563",
    "b_title": "TS 양도끼♥️결희 AI 팬아트 / 결희 반응 ㅋㅋㅋㅋㅋㅋㅋ",
    "title_history": [],
-   "broad_title": "찐메짱이의 [유챔 8천.]",
+   "broad_title": "로이세끼 2 따린이와 황금만들기 (나만)",
    "unedited": false
   },
   {
@@ -1252,7 +1286,7 @@
    "streamer_nick": "주장._.",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261206/931/77c0900a-b089-4570-b653-fec5ef6a4dd2/22228931_r.jpg",
    "date": "2026-12-06 19:58:29",
-   "views": "51",
+   "views": "54",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/214582501",
    "keywords": [
@@ -1267,7 +1301,7 @@
    "broad_no": "299120563",
    "b_title": "[민결희] 양도끼 남자 버전 + 깨알 ts대월향",
    "title_history": [],
-   "broad_title": "찐메짱이의 [유챔 8천.]",
+   "broad_title": "로이세끼 2 따린이와 황금만들기 (나만)",
    "unedited": false
   },
   {
@@ -1569,7 +1603,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261205/951/f42cfe54-cf50-4dc6-8d0a-01a40a74fb31/45099951_r.jpg",
    "date": "2026-12-05 23:16:56",
-   "views": "106",
+   "views": "107",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/214509069",
    "keywords": [
@@ -3233,7 +3267,7 @@
    "streamer_nick": "주장._.",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/741/6fc81c29-d84f-481a-a26f-1b1c0cd04eb9/22193741_r.jpg",
    "date": "2026-12-04 21:15:52",
-   "views": "1109",
+   "views": "1112",
    "duration": "0:48",
    "url": "https://vod.afreecatv.com/player/214400285",
    "keywords": [
@@ -3311,7 +3345,7 @@
    "streamer_nick": "감각_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/311/a71b4c85-d6e4-41b2-8533-15a5f5b5c12a/22193311_r.jpg",
    "date": "2026-12-04 20:53:29",
-   "views": "667",
+   "views": "668",
    "duration": "0:11",
    "url": "https://vod.afreecatv.com/player/214398037",
    "keywords": [
