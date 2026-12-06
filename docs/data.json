@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 01:00",
+ "updated_at": "2026-12-07 01:05",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-07 00:59:46",
+   "newest": "2026-12-07 01:04:09",
    "backfill_days": 7,
    "last_rescan": "2026-12-07 00:00:47"
   },
@@ -18,7 +18,7 @@
    "last_rescan": "2026-12-07 00:00:47"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-07 00:59:14",
+   "newest": "2026-12-07 01:03:19",
    "backfill_days": 7,
    "last_rescan": "2026-12-07 00:00:47"
   },
@@ -1044,9 +1044,10 @@
     "AGF 문제의 불수능 짭금이 판독기 문제풀기 굿즈 오늘 단 하루 남음 ㅠ",
     "유니온 8천 간다",
     "찐메짱이의 [유챔 8천.]",
-    "로이세끼 2 따린이와 황금만들기 (나만)"
+    "로이세끼 2 따린이와 황금만들기 (나만)",
+    "타요가오래 ( 타요 따린 화양 얼그레)"
    ],
-   "checked": "2026-12-07 00:50:28"
+   "checked": "2026-12-07 01:05:19"
   },
   "299124339": {
    "titles": [
@@ -1054,7 +1055,7 @@
     "타요 쉽밭논들 서버 일일게스트 벌칙 중국가서 여장하고 방송하기",
     "타요 창중에 창은 쉽창이다 잠수함게임 sonar 민결희 얼그레 따린 화양"
    ],
-   "checked": "2026-12-07 00:50:28"
+   "checked": "2026-12-07 01:05:19"
   },
   "299126017": {
    "titles": [
@@ -1073,9 +1074,281 @@
     "[LAC] 아싸 타요형이랑 종겜 (양도끼,얼그레)"
    ],
    "checked": "2026-12-07 01:00:37"
+  },
+  "299131051": {
+   "titles": [
+    "잠수함게임 sonar (w. 타요, 민결희, 따린, 화양)"
+   ],
+   "checked": "2026-12-07 01:05:19"
+  },
+  "299121991": {
+   "titles": [
+    "갑자기 시작된 종겜ㅣ결희x타요x얼그레x화양"
+   ],
+   "checked": "2026-12-07 01:05:19"
   }
  },
  "items": [
+  {
+   "id": "214616213",
+   "type": "CLIP",
+   "title": "[클립]박재박의 왕홍 체험과 민결희의 방셀게시판 감상하는 타요, 양도끼, 민결희, 얼그레, 따린, 화양 (2/2)",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261207/211/26bb70f4-a88c-43bf-8718-d3e32c5861d9/45129211_r.jpg",
+   "date": "2026-12-07 01:04:09",
+   "views": "0",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/214616213",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "earlgre0u0"
+   ],
+   "origin_nick": "얼그레",
+   "org_title_no": "",
+   "org_timestamp": "1796573049",
+   "broad_no": "299131051",
+   "b_title": "[클립]박재박의 왕홍 체험과 민결희의 방셀게시판 감상하는 타요, 양도끼, 민결희, 얼그레, 따린, 화양 (2/2)",
+   "title_history": [],
+   "broad_title": "잠수함게임 sonar (w. 타요, 민결희, 따린, 화양)",
+   "unedited": false
+  },
+  {
+   "id": "214616191",
+   "type": "CLIP",
+   "title": "[클립]박재박의 왕홍 체험과 민결희의 방셀게시판 감상하는 타요, 양도끼, 민결희, 얼그레, 따린, 화양 (2/2)",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261207/203/3fb505bb-bc1d-41e0-b9a1-6753eca802f3/45129203_r.jpg",
+   "date": "2026-12-07 01:03:59",
+   "views": "0",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/214616191",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "insome0319"
+   ],
+   "origin_nick": "따린",
+   "org_title_no": "",
+   "org_timestamp": "1796573039",
+   "broad_no": "299121991",
+   "b_title": "[클립]박재박의 왕홍 체험과 민결희의 방셀게시판 감상하는 타요, 양도끼, 민결희, 얼그레, 따린, 화양 (2/2)",
+   "title_history": [],
+   "broad_title": "갑자기 시작된 종겜ㅣ결희x타요x얼그레x화양",
+   "unedited": false
+  },
+  {
+   "id": "214616173",
+   "type": "CLIP",
+   "title": "[클립]박재박의 왕홍 체험과 민결희의 방셀게시판 감상하는 타요, 양도끼, 민결희, 얼그레, 따린, 화양 (2/2)",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261207/195/1265f45d-e0a2-473e-a17d-a15184855de3/45129195_r.jpg",
+   "date": "2026-12-07 01:03:50",
+   "views": "0",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/214616173",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "hwayang3"
+   ],
+   "origin_nick": "화양씨",
+   "org_title_no": "",
+   "org_timestamp": "1796573030",
+   "broad_no": "299126693",
+   "b_title": "[클립]박재박의 왕홍 체험과 민결희의 방셀게시판 감상하는 타요, 양도끼, 민결희, 얼그레, 따린, 화양 (2/2)",
+   "title_history": [],
+   "broad_title": "[LAC] 아싸 타요형이랑 종겜 (양도끼,얼그레)",
+   "unedited": false
+  },
+  {
+   "id": "214616157",
+   "type": "CLIP",
+   "title": "[클립]박재박의 왕홍 체험과 민결희의 방셀게시판 감상하는 타요, 양도끼, 민결희, 얼그레, 따린, 화양 (2/2)",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261207/185/0bb5d588-95a6-4230-86fc-41d163d9e855/45129185_r.jpg",
+   "date": "2026-12-07 01:03:40",
+   "views": "0",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/214616157",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "b13246"
+   ],
+   "origin_nick": "타요~",
+   "org_title_no": "",
+   "org_timestamp": "1796573020",
+   "broad_no": "299124339",
+   "b_title": "[클립]박재박의 왕홍 체험과 민결희의 방셀게시판 감상하는 타요, 양도끼, 민결희, 얼그레, 따린, 화양 (2/2)",
+   "title_history": [],
+   "broad_title": "타요 창중에 창은 쉽창이다 잠수함게임 sonar 민결희 얼그레 따린 화양",
+   "unedited": false
+  },
+  {
+   "id": "214615921",
+   "type": "CLIP",
+   "title": "[클립]민결희+타요 VS 릴파+양도끼 틀린그림찾기 매직아이 대결 / 견자희 반응",
+   "streamer_id": "crew124",
+   "streamer_nick": "펠레르",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261207_133_04424db2-4013-4989-9d1f-138491c5ce09_45129133_r&column=2&t=1796572966",
+   "date": "2026-12-07 01:01:38",
+   "views": "8",
+   "duration": "2:14",
+   "url": "https://vod.afreecatv.com/player/214615921",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "gyeonjahee"
+   ],
+   "origin_nick": "견자희",
+   "org_title_no": "",
+   "org_timestamp": "1796572898",
+   "broad_no": "299126017",
+   "b_title": "[클립]민결희+타요 VS 릴파+양도끼 틀린그림찾기 매직아이 대결 / 견자희 반응",
+   "title_history": [],
+   "broad_title": "🌹짜히가 와써🌹",
+   "unedited": false
+  },
+  {
+   "id": "214615889",
+   "type": "CLIP",
+   "title": "[클립]박재박의 왕홍 체험과 민결희의 방셀 게시판 감상하는 타요, 양도끼, 민결희, 얼그레, 따린, 화양 (1/2)",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261207/125/72756d9f-f8dc-45c0-b6c2-7a72658630b0/45129125_r.jpg",
+   "date": "2026-12-07 01:01:23",
+   "views": "1",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/214615889",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "earlgre0u0"
+   ],
+   "origin_nick": "얼그레",
+   "org_title_no": "",
+   "org_timestamp": "1796572883",
+   "broad_no": "299131051",
+   "b_title": "[클립]박재박의 왕홍 체험과 민결희의 방셀 게시판 감상하는 타요, 양도끼, 민결희, 얼그레, 따린, 화양 (1/2)",
+   "title_history": [],
+   "broad_title": "잠수함게임 sonar (w. 타요, 민결희, 따린, 화양)",
+   "unedited": false
+  },
+  {
+   "id": "214615877",
+   "type": "CLIP",
+   "title": "[클립]박재박의 왕홍 체험과 민결희의 방셀 게시판 감상하는 타요, 양도끼, 민결희, 얼그레, 따린, 화양 (1/2)",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261207/119/c03044de-7bc9-4cf7-81ac-18496a7eb984/45129119_r.jpg",
+   "date": "2026-12-07 01:01:15",
+   "views": "1",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/214615877",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "insome0319"
+   ],
+   "origin_nick": "따린",
+   "org_title_no": "",
+   "org_timestamp": "1796572875",
+   "broad_no": "299121991",
+   "b_title": "[클립]박재박의 왕홍 체험과 민결희의 방셀 게시판 감상하는 타요, 양도끼, 민결희, 얼그레, 따린, 화양 (1/2)",
+   "title_history": [],
+   "broad_title": "갑자기 시작된 종겜ㅣ결희x타요x얼그레x화양",
+   "unedited": false
+  },
+  {
+   "id": "214615859",
+   "type": "CLIP",
+   "title": "[클립]박재박의 왕홍 체험과 민결희의 방셀 게시판 감상하는 타요, 양도끼, 민결희, 얼그레, 따린, 화양 (1/2)",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261207/113/f5b67d02-cd13-4d2d-b78c-67104d75aab2/45129113_r.jpg",
+   "date": "2026-12-07 01:01:07",
+   "views": "1",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/214615859",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "hwayang3"
+   ],
+   "origin_nick": "화양씨",
+   "org_title_no": "",
+   "org_timestamp": "1796572867",
+   "broad_no": "299126693",
+   "b_title": "[클립]박재박의 왕홍 체험과 민결희의 방셀 게시판 감상하는 타요, 양도끼, 민결희, 얼그레, 따린, 화양 (1/2)",
+   "title_history": [],
+   "broad_title": "[LAC] 아싸 타요형이랑 종겜 (양도끼,얼그레)",
+   "unedited": false
+  },
+  {
+   "id": "214615841",
+   "type": "CLIP",
+   "title": "[클립]박재박의 왕홍 체험과 민결희의 방셀 게시판 감상하는 타요, 양도끼, 민결희, 얼그레, 따린, 화양 (1/2)",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261207/111/88a2aef0-1179-47f8-8f89-5b0dd76eaac6/45129111_r.jpg",
+   "date": "2026-12-07 01:00:57",
+   "views": "1",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/214615841",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "b13246"
+   ],
+   "origin_nick": "타요~",
+   "org_title_no": "",
+   "org_timestamp": "1796572857",
+   "broad_no": "299124339",
+   "b_title": "[클립]박재박의 왕홍 체험과 민결희의 방셀 게시판 감상하는 타요, 양도끼, 민결희, 얼그레, 따린, 화양 (1/2)",
+   "title_history": [],
+   "broad_title": "타요 창중에 창은 쉽창이다 잠수함게임 sonar 민결희 얼그레 따린 화양",
+   "unedited": false
+  },
+  {
+   "id": "214615825",
+   "type": "CLIP",
+   "title": "[클립]박재박의 왕홍 체험과 민결희의 방셀 게시판 감상하는 타요, 양도끼, 민결희, 얼그레, 따린, 화양 (1/2)",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261207/107/63135f76-b7e0-4d98-be04-e74717789efd/45129107_r.jpg",
+   "date": "2026-12-07 01:00:48",
+   "views": "2",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/214615825",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "mingyeolhee"
+   ],
+   "origin_nick": "민결희",
+   "org_title_no": "",
+   "org_timestamp": "1796572848",
+   "broad_no": "299120563",
+   "b_title": "[클립]박재박의 왕홍 체험과 민결희의 방셀 게시판 감상하는 타요, 양도끼, 민결희, 얼그레, 따린, 화양 (1/2)",
+   "title_history": [],
+   "broad_title": "타요가오래 ( 타요 따린 화양 얼그레)",
+   "unedited": false
+  },
   {
    "id": "214614269",
    "type": "CLIP",
@@ -1084,7 +1357,7 @@
    "streamer_nick": "낑크린싹",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/767/c7875c50-2908-4f68-8f41-793fffd1e7ef/45128767_r.jpg",
    "date": "2026-12-07 00:45:51",
-   "views": "3",
+   "views": "4",
    "duration": "0:55",
    "url": "https://vod.afreecatv.com/player/214614269",
    "keywords": [
@@ -1162,7 +1435,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261206_987_8ab7ec66-23e7-49a0-ab3c-ff9a81a97124_45123987_r&column=2&t=1796563916",
    "date": "2026-12-06 22:30:22",
-   "views": "83",
+   "views": "84",
    "duration": "3:06",
    "url": "https://vod.afreecatv.com/player/214598003",
    "keywords": [
@@ -1188,7 +1461,7 @@
    "streamer_nick": "감각_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261206/887/4e71fd8b-c551-49fc-bc50-b8f88b74bda6/45122887_r.jpg",
    "date": "2026-12-06 21:58:22",
-   "views": "61",
+   "views": "62",
    "duration": "1:22",
    "url": "https://vod.afreecatv.com/player/214594359",
    "keywords": [
@@ -1214,7 +1487,7 @@
    "streamer_nick": "동그란펭귄_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261206/199/0dc4a2c3-9cdf-40c1-906b-09b11b05b92d/45119199_r.jpg",
    "date": "2026-12-06 20:02:54",
-   "views": "69",
+   "views": "70",
    "duration": "0:59",
    "url": "https://vod.afreecatv.com/player/214582945",
    "keywords": [
@@ -1229,7 +1502,7 @@
    "broad_no": "299120563",
    "b_title": "[클립]남자 양도끼 [2/2] / 민결희 반응",
    "title_history": [],
-   "broad_title": "로이세끼 2 따린이와 황금만들기 (나만)",
+   "broad_title": "타요가오래 ( 타요 따린 화양 얼그레)",
    "unedited": false
   },
   {
@@ -1240,7 +1513,7 @@
    "streamer_nick": "동그란펭귄_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261206/179/402d161a-fc88-4222-b44e-7473348daceb/45119179_r.jpg",
    "date": "2026-12-06 20:02:04",
-   "views": "103",
+   "views": "105",
    "duration": "1:44",
    "url": "https://vod.afreecatv.com/player/214582849",
    "keywords": [
@@ -1255,7 +1528,7 @@
    "broad_no": "299120563",
    "b_title": "[클립]남자 양도끼 [1/2] / 민결희 반응",
    "title_history": [],
-   "broad_title": "로이세끼 2 따린이와 황금만들기 (나만)",
+   "broad_title": "타요가오래 ( 타요 따린 화양 얼그레)",
    "unedited": false
   },
   {
@@ -1266,7 +1539,7 @@
    "streamer_nick": "하이라잇생구",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1206/20/thumb/1796555121981370_R_7.jpg",
    "date": "2026-12-06 20:00:11",
-   "views": "84",
+   "views": "87",
    "duration": "0:49",
    "url": "https://vod.afreecatv.com/player/214582653",
    "keywords": [
@@ -1281,7 +1554,7 @@
    "broad_no": "299120563",
    "b_title": "TS 양도끼♥️결희 AI 팬아트 / 결희 반응 ㅋㅋㅋㅋㅋㅋㅋ",
    "title_history": [],
-   "broad_title": "로이세끼 2 따린이와 황금만들기 (나만)",
+   "broad_title": "타요가오래 ( 타요 따린 화양 얼그레)",
    "unedited": false
   },
   {
@@ -1292,7 +1565,7 @@
    "streamer_nick": "주장._.",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261206/931/77c0900a-b089-4570-b653-fec5ef6a4dd2/22228931_r.jpg",
    "date": "2026-12-06 19:58:29",
-   "views": "56",
+   "views": "57",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/214582501",
    "keywords": [
@@ -1307,7 +1580,7 @@
    "broad_no": "299120563",
    "b_title": "[민결희] 양도끼 남자 버전 + 깨알 ts대월향",
    "title_history": [],
-   "broad_title": "로이세끼 2 따린이와 황금만들기 (나만)",
+   "broad_title": "타요가오래 ( 타요 따린 화양 얼그레)",
    "unedited": false
   },
   {
@@ -2961,7 +3234,7 @@
    "streamer_nick": "주장._.",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/013/f6d8be4e-c072-4b36-8e75-d466fb7fe29e/22195013_r.jpg",
    "date": "2026-12-04 22:05:42",
-   "views": "1110",
+   "views": "1111",
    "duration": "0:55",
    "url": "https://vod.afreecatv.com/player/214405671",
    "keywords": [
