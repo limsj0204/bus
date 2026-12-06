@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 03:15",
+ "updated_at": "2026-12-07 03:20",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-07 01:13:32",
+   "newest": "2026-12-07 03:17:34",
    "backfill_days": 7,
    "last_rescan": "2026-12-07 03:00:40"
   },
@@ -1090,9 +1090,41 @@
     "잠수함에서 생긴일ㅣ결희x타요x얼그레x화양x봄세이"
    ],
    "checked": "2026-12-07 02:55:21"
+  },
+  "298974265": {
+   "titles": [
+    "먼슬리 봉우리 + 해이봤 봉우봤 싹싹 털기"
+   ],
+   "checked": "2026-12-07 03:20:25"
   }
  },
  "items": [
+  {
+   "id": "214625721",
+   "type": "CLIP",
+   "title": "[클립]양도끼님 블루점프 데뷔 ~ 뉴바타 공개 / 해파린님 반응",
+   "streamer_id": "raplide",
+   "streamer_nick": "래플리",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261207_45131113_1_r",
+   "date": "2026-12-07 03:17:34",
+   "views": "1",
+   "duration": "2:20",
+   "url": "https://vod.afreecatv.com/player/214625721",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "haepalin"
+   ],
+   "origin_nick": "해파린~",
+   "org_title_no": "214047995",
+   "org_timestamp": "1796581054",
+   "broad_no": "298974265",
+   "b_title": "[클립]양도끼님 블루점프 데뷔 ~ 뉴바타 공개 / 해파린님 반응",
+   "title_history": [],
+   "broad_title": "먼슬리 봉우리 + 해이봤 봉우봤 싹싹 털기",
+   "unedited": false
+  },
   {
    "id": "214617157",
    "type": "CLIP",
@@ -1465,7 +1497,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261207_133_04424db2-4013-4989-9d1f-138491c5ce09_45129133_r&column=2&t=1796572966",
    "date": "2026-12-07 01:01:38",
-   "views": "116",
+   "views": "118",
    "duration": "2:14",
    "url": "https://vod.afreecatv.com/player/214615921",
    "keywords": [
@@ -1673,7 +1705,7 @@
    "streamer_nick": "잔잔벼리♬",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261206/003/a60fe3ab-14e7-407f-8310-dadeca3e6d42/45124003_r.jpg",
    "date": "2026-12-06 22:30:55",
-   "views": "106",
+   "views": "107",
    "duration": "3:15",
    "url": "https://vod.afreecatv.com/player/214598069",
    "keywords": [
@@ -1699,7 +1731,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261206_987_8ab7ec66-23e7-49a0-ab3c-ff9a81a97124_45123987_r&column=2&t=1796563916",
    "date": "2026-12-06 22:30:22",
-   "views": "127",
+   "views": "128",
    "duration": "3:06",
    "url": "https://vod.afreecatv.com/player/214598003",
    "keywords": [
@@ -1803,7 +1835,7 @@
    "streamer_nick": "하이라잇생구",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1206/20/thumb/1796555121981370_R_7.jpg",
    "date": "2026-12-06 20:00:11",
-   "views": "145",
+   "views": "146",
    "duration": "0:49",
    "url": "https://vod.afreecatv.com/player/214582653",
    "keywords": [
@@ -1829,7 +1861,7 @@
    "streamer_nick": "주장._.",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261206/931/77c0900a-b089-4570-b653-fec5ef6a4dd2/22228931_r.jpg",
    "date": "2026-12-06 19:58:29",
-   "views": "110",
+   "views": "112",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/214582501",
    "keywords": [
