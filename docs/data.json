@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06 22:30",
+ "updated_at": "2026-12-06 22:35",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-06 22:23:35",
+   "newest": "2026-12-06 22:30:55",
    "backfill_days": 7,
    "last_rescan": "2026-12-06 21:00:45"
   },
@@ -1048,12 +1048,71 @@
   },
   "299124339": {
    "titles": [
-    "타요 나 너무 많은 일이 잇엇어..."
+    "타요 나 너무 많은 일이 잇엇어...",
+    "타요 쉽밭논들 서버 일일게스트 벌칙 중국가서 여장하고 방송하기"
    ],
-   "checked": "2026-12-06 22:00:40"
+   "checked": "2026-12-06 22:35:21"
+  },
+  "299126017": {
+   "titles": [
+    "🌹짜히가 와써🌹"
+   ],
+   "checked": "2026-12-06 22:35:21"
   }
  },
  "items": [
+  {
+   "id": "214598069",
+   "type": "CLIP",
+   "title": "[클립][이거봤니]방심하면 안되는이유 - 릴파X타요X민결희X양도끼 - [마크 하코서버] | 자희님 반응",
+   "streamer_id": "doght",
+   "streamer_nick": "잔잔벼리♬",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261206/003/a60fe3ab-14e7-407f-8310-dadeca3e6d42/45124003_r.jpg",
+   "date": "2026-12-06 22:30:55",
+   "views": "2",
+   "duration": "3:15",
+   "url": "https://vod.afreecatv.com/player/214598069",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "gyeonjahee"
+   ],
+   "origin_nick": "견자희",
+   "org_title_no": "",
+   "org_timestamp": "1796563855",
+   "broad_no": "299126017",
+   "b_title": "[클립][이거봤니]방심하면 안되는이유 - 릴파X타요X민결희X양도끼 - [마크 하코서버] | 자희님 반응",
+   "title_history": [],
+   "broad_title": "🌹짜히가 와써🌹",
+   "unedited": false
+  },
+  {
+   "id": "214598003",
+   "type": "CLIP",
+   "title": "[클립]타놀 시즌9에서 방심하다가 크리퍼에게 터진 멘헤라버스 (타요, 민결희, 양도끼, 릴파) / 견자희 반응",
+   "streamer_id": "crew124",
+   "streamer_nick": "펠레르",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261206_987_8ab7ec66-23e7-49a0-ab3c-ff9a81a97124_45123987_r&column=2&t=1796563916",
+   "date": "2026-12-06 22:30:22",
+   "views": "10",
+   "duration": "3:06",
+   "url": "https://vod.afreecatv.com/player/214598003",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "gyeonjahee"
+   ],
+   "origin_nick": "견자희",
+   "org_title_no": "",
+   "org_timestamp": "1796563822",
+   "broad_no": "299126017",
+   "b_title": "[클립]타놀 시즌9에서 방심하다가 크리퍼에게 터진 멘헤라버스 (타요, 민결희, 양도끼, 릴파) / 견자희 반응",
+   "title_history": [],
+   "broad_title": "🌹짜히가 와써🌹",
+   "unedited": false
+  },
   {
    "id": "214594359",
    "type": "CLIP",
@@ -1062,7 +1121,7 @@
    "streamer_nick": "감각_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261206/887/4e71fd8b-c551-49fc-bc50-b8f88b74bda6/45122887_r.jpg",
    "date": "2026-12-06 21:58:22",
-   "views": "27",
+   "views": "29",
    "duration": "1:22",
    "url": "https://vod.afreecatv.com/player/214594359",
    "keywords": [
@@ -1077,7 +1136,7 @@
    "broad_no": "299124339",
    "b_title": "[클립]타요 VR 대회 피해야하는 사람 양도끼,박재박",
    "title_history": [],
-   "broad_title": "타요 나 너무 많은 일이 잇엇어...",
+   "broad_title": "타요 쉽밭논들 서버 일일게스트 벌칙 중국가서 여장하고 방송하기",
    "unedited": false
   },
   {
@@ -1509,7 +1568,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261205/943/cfcb7252-1173-41cf-9ce5-46f2fd7de34b/45099943_r.jpg",
    "date": "2026-12-05 23:16:39",
-   "views": "78",
+   "views": "79",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/214509041",
    "keywords": [
@@ -3147,7 +3206,7 @@
    "streamer_nick": "주장._.",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/741/6fc81c29-d84f-481a-a26f-1b1c0cd04eb9/22193741_r.jpg",
    "date": "2026-12-04 21:15:52",
-   "views": "1077",
+   "views": "1078",
    "duration": "0:48",
    "url": "https://vod.afreecatv.com/player/214400285",
    "keywords": [
