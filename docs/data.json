@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06 18:02",
+ "updated_at": "2026-12-06 18:05",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-06 16:54:41",
+   "newest": "2026-12-06 18:02:12",
    "backfill_days": 7,
    "last_rescan": "2026-12-06 18:00:40"
   },
@@ -660,7 +660,7 @@
    "titles": [
     "블루점프 4기 우주함장 양도끼 인터뷰 + 거탐쇼!"
    ],
-   "checked": "2026-12-06 17:35:27"
+   "checked": "2026-12-06 18:05:25"
   },
   "298966777": {
    "titles": [
@@ -1040,6 +1040,33 @@
  },
  "items": [
   {
+   "id": "214572587",
+   "type": "CLIP",
+   "title": "[클립]블루점프 4기 우주함장 양도끼 인터뷰 🚀 수줍은 자세",
+   "streamer_id": "kdiaya2002",
+   "streamer_nick": "FauV",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261206_45116405_1_r",
+   "date": "2026-12-06 18:02:12",
+   "views": "2",
+   "duration": "1:18",
+   "url": "https://vod.afreecatv.com/player/214572587",
+   "keywords": [
+    "도끼",
+    "함장"
+   ],
+   "origin_ids": [
+    "wjdfogur98"
+   ],
+   "origin_nick": "대월향",
+   "org_title_no": "214002043",
+   "org_timestamp": "1796547732",
+   "broad_no": "298969867",
+   "b_title": "[클립]블루점프 4기 우주함장 양도끼 인터뷰 🚀 수줍은 자세",
+   "title_history": [],
+   "broad_title": "블루점프 4기 우주함장 양도끼 인터뷰 + 거탐쇼!",
+   "unedited": false
+  },
+  {
    "id": "214567731",
    "type": "CLIP",
    "title": "[클립]블루점프 4기 우주함장 양도끼 등장",
@@ -1126,7 +1153,7 @@
    "streamer_nick": "안척추",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261206_45109065_1_r",
    "date": "2026-12-06 05:56:53",
-   "views": "61",
+   "views": "62",
    "duration": "3:44",
    "url": "https://vod.afreecatv.com/player/214539945",
    "keywords": [
@@ -1178,7 +1205,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261205/989/c5e9c5ba-36a8-4243-80ca-2bc2033e43e5/45099989_r.jpg",
    "date": "2026-12-05 23:18:22",
-   "views": "118",
+   "views": "119",
    "duration": "3:00",
    "url": "https://vod.afreecatv.com/player/214509211",
    "keywords": [
@@ -1310,7 +1337,7 @@
    "streamer_nick": "EJ_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261205/865/4b022548-8afc-4553-9293-ee55ce224542/45099865_r.jpg",
    "date": "2026-12-05 23:13:53",
-   "views": "265",
+   "views": "266",
    "duration": "3:25",
    "url": "https://vod.afreecatv.com/player/214508801",
    "keywords": [
@@ -1414,7 +1441,7 @@
    "streamer_nick": "메론사이다",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261205_45090549_1_r",
    "date": "2026-12-05 18:22:13",
-   "views": "220",
+   "views": "221",
    "duration": "0:51",
    "url": "https://vod.afreecatv.com/player/214479481",
    "keywords": [
@@ -2298,7 +2325,7 @@
    "streamer_nick": "축구도사여",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/513/88209fab-18f8-4f61-a797-e946006e8a00/22195513_r.jpg",
    "date": "2026-12-04 22:28:11",
-   "views": "838",
+   "views": "839",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/214408133",
    "keywords": [
@@ -3624,7 +3651,7 @@
    "streamer_nick": "빵안사온단츄",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261204_22188447_1_r&column=2&t=1796363825",
    "date": "2026-12-04 14:50:31",
-   "views": "2641",
+   "views": "2642",
    "duration": "0:48",
    "url": "https://vod.afreecatv.com/player/214370781",
    "keywords": [
@@ -4248,7 +4275,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261203_22171609_1_r&column=2&t=1796274714",
    "date": "2026-12-03 13:26:44",
-   "views": "404",
+   "views": "405",
    "duration": "0:32",
    "url": "https://vod.afreecatv.com/player/214277247",
    "keywords": [
