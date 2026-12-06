@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06 19:58",
+ "updated_at": "2026-12-06 20:01",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -13,7 +13,7 @@
    "last_rescan": "2026-12-06 18:00:40"
   },
   "도끼|CATCH": {
-   "newest": "2026-12-06 13:33:39",
+   "newest": "2026-12-06 19:58:29",
    "backfill_days": 7,
    "last_rescan": "2026-12-06 18:00:40"
   },
@@ -1037,9 +1037,41 @@
     "희희 재밌었당~"
    ],
    "checked": "2026-12-06 19:40:28"
+  },
+  "299120563": {
+   "titles": [
+    "AGF 문제의 불수능 짭금이 판독기 문제풀기 굿즈 오늘 단 하루 남음 ㅠ"
+   ],
+   "checked": "2026-12-06 20:00:40"
   }
  },
  "items": [
+  {
+   "id": "214582501",
+   "type": "CATCH",
+   "title": "[민결희] 양도끼 남자 버전 + 깨알 ts대월향",
+   "streamer_id": "wkdwn427",
+   "streamer_nick": "주장._.",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261206/931/77c0900a-b089-4570-b653-fec5ef6a4dd2/22228931_r.jpg",
+   "date": "2026-12-06 19:58:29",
+   "views": "0",
+   "duration": "1:00",
+   "url": "https://vod.afreecatv.com/player/214582501",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "mingyeolhee"
+   ],
+   "origin_nick": "민결희",
+   "org_title_no": "",
+   "org_timestamp": "1796554709",
+   "broad_no": "299120563",
+   "b_title": "[민결희] 양도끼 남자 버전 + 깨알 ts대월향",
+   "title_history": [],
+   "broad_title": "AGF 문제의 불수능 짭금이 판독기 문제풀기 굿즈 오늘 단 하루 남음 ㅠ",
+   "unedited": false
+  },
   {
    "id": "214580999",
    "type": "CLIP",
@@ -1155,7 +1187,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261206_029_d59b1ae7-be52-40c3-b88b-7230f5d79a13_45113029_r&column=2&t=1796535530",
    "date": "2026-12-06 14:37:55",
-   "views": "91",
+   "views": "92",
    "duration": "2:30",
    "url": "https://vod.afreecatv.com/player/214558747",
    "keywords": [
