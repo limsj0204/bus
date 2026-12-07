@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08 06:20",
+ "updated_at": "2026-12-08 06:25",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-08 03:16:32",
+   "newest": "2026-12-08 06:25:10",
    "backfill_days": 7,
    "last_rescan": "2026-12-08 06:00:41"
   },
@@ -49,7 +49,12 @@
   }
  },
  "broad_titles": {
-  "298279123": "10시) 인보키어 합방 (w.타요 민결희 양도끼 비챤)",
+  "298279123": {
+   "titles": [
+    "10시) 인보키어 합방 (w.타요 민결희 양도끼 비챤)"
+   ],
+   "checked": ""
+  },
   "298278569": "[10시] 공포겓임 인보키어 (w. 타요, 양도끼, 민결희, 릴파)",
   "298274447": "주식 물린 형님들을 위한 반값할인 (그로서리서울x한끼통살)",
   "298082603": "방탈출 합방 / 후열💖먼작귀💖 같이보기",
@@ -1168,7 +1173,7 @@
     "개쳐미워도다시한번 오닉시아준비하니다",
     "개쳐미워도다시한번 오닉시아준비하니다 영풍on"
    ],
-   "checked": "2026-12-08 05:55:23"
+   "checked": "2026-12-08 06:25:33"
   },
   "299102427": {
    "titles": [
@@ -1270,7 +1275,7 @@
    "streamer_nick": "어디있다옴",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261208/593/e141d380-46dc-4431-9753-8989e632b7ca/45150593_r.jpg",
    "date": "2026-12-08 01:16:21",
-   "views": "60",
+   "views": "61",
    "duration": "1:03",
    "url": "https://vod.afreecatv.com/player/214703537",
    "keywords": [
@@ -1322,7 +1327,7 @@
    "streamer_nick": "민트파이_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/767/cc0b3f0c-ed8d-48a7-ba65-8603e614954e/45144767_r.jpg",
    "date": "2026-12-07 22:16:54",
-   "views": "105",
+   "views": "106",
    "duration": "3:22",
    "url": "https://vod.afreecatv.com/player/214683565",
    "keywords": [
@@ -1530,7 +1535,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/737/7795c752-0f8d-4695-8c99-b8e06f0640f3/45141737_r.jpg",
    "date": "2026-12-07 20:44:33",
-   "views": "333",
+   "views": "334",
    "duration": "2:54",
    "url": "https://vod.afreecatv.com/player/214673491",
    "keywords": [
@@ -1712,7 +1717,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/795/3274e7b8-b7ac-43e3-8996-d38f2933d192/22246795_r.jpg",
    "date": "2026-12-07 20:12:06",
-   "views": "187",
+   "views": "189",
    "duration": "0:27",
    "url": "https://vod.afreecatv.com/player/214670495",
    "keywords": [
