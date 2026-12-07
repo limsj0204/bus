@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08 02:01",
+ "updated_at": "2026-12-08 02:05",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-08 01:16:25",
+   "newest": "2026-12-08 02:03:00",
    "backfill_days": 7,
    "last_rescan": "2026-12-08 00:00:46"
   },
@@ -1152,14 +1152,14 @@
     "10시) 신입 버튜버 데뷔 시킵니다.",
     "11시) 우왁굳의 마음을 흔들어라 - 와우동 군장검사"
    ],
-   "checked": "2026-12-08 01:35:21"
+   "checked": "2026-12-08 02:05:21"
   },
   "299144853": {
    "titles": [
     "깐이봣",
     "깐까 시점으로 멸망전 결승전 다시보기 ^_^"
    ],
-   "checked": "2026-12-08 01:35:21"
+   "checked": "2026-12-08 02:05:21"
   },
   "299153243": {
    "titles": [
@@ -1171,9 +1171,41 @@
   "299102427": {
    "titles": [],
    "checked": "2026-12-08 02:00:47"
+  },
+  "299142141": {
+   "titles": [
+    "허리띠 나왔습니다 야루~~~"
+   ],
+   "checked": "2026-12-08 02:05:21"
   }
  },
  "items": [
+  {
+   "id": "214707535",
+   "type": "CLIP",
+   "title": "[클립][마이곰이 반응] 대표적인 센터백으로 뮤즈, 양도끼, 마이곰이 소개하는 문모모",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261208_45151599_1_r",
+   "date": "2026-12-08 02:03:00",
+   "views": "1",
+   "duration": "1:17",
+   "url": "https://vod.afreecatv.com/player/214707535",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "mygomiee"
+   ],
+   "origin_nick": "마이곰이",
+   "org_title_no": "214702901",
+   "org_timestamp": "1796662980",
+   "broad_no": "299142141",
+   "b_title": "[클립][마이곰이 반응] 대표적인 센터백으로 뮤즈, 양도끼, 마이곰이 소개하는 문모모",
+   "title_history": [],
+   "broad_title": "허리띠 나왔습니다 야루~~~",
+   "unedited": false
+  },
   {
    "id": "214703541",
    "type": "CLIP",
@@ -1182,7 +1214,7 @@
    "streamer_nick": "먹물오징어_5",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261208/595/44866b8b-2e57-4a34-9d24-3167163da7e2/45150595_r.jpg",
    "date": "2026-12-08 01:16:25",
-   "views": "20",
+   "views": "21",
    "duration": "1:47",
    "url": "https://vod.afreecatv.com/player/214703541",
    "keywords": [
@@ -1208,7 +1240,7 @@
    "streamer_nick": "어디있다옴",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261208/593/e141d380-46dc-4431-9753-8989e632b7ca/45150593_r.jpg",
    "date": "2026-12-08 01:16:21",
-   "views": "25",
+   "views": "28",
    "duration": "1:03",
    "url": "https://vod.afreecatv.com/player/214703537",
    "keywords": [
@@ -1232,7 +1264,7 @@
    "streamer_nick": "드높이denope",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/809/1d65e2a4-4ab8-4546-885f-8e4167e9da1e/45144809_r.jpg",
    "date": "2026-12-07 22:17:30",
-   "views": "83",
+   "views": "84",
    "duration": "3:56",
    "url": "https://vod.afreecatv.com/player/214683673",
    "keywords": [
@@ -1258,7 +1290,7 @@
    "streamer_nick": "민트파이_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/767/cc0b3f0c-ed8d-48a7-ba65-8603e614954e/45144767_r.jpg",
    "date": "2026-12-07 22:16:54",
-   "views": "73",
+   "views": "74",
    "duration": "3:22",
    "url": "https://vod.afreecatv.com/player/214683565",
    "keywords": [
@@ -1284,7 +1316,7 @@
    "streamer_nick": "움직이는바지",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/685/bc8f4436-16de-414c-9802-35313685c001/45143685_r.jpg",
    "date": "2026-12-07 21:46:06",
-   "views": "37",
+   "views": "38",
    "duration": "1:53",
    "url": "https://vod.afreecatv.com/player/214679971",
    "keywords": [
@@ -1388,7 +1420,7 @@
    "streamer_nick": "라트",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/551/6e6e36b1-2db2-465e-864a-e9f9e7a06a47/45143551_r.jpg",
    "date": "2026-12-07 21:41:59",
-   "views": "40",
+   "views": "42",
    "duration": "1:45",
    "url": "https://vod.afreecatv.com/player/214679527",
    "keywords": [
@@ -1414,7 +1446,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/921/17fbfbe7-c1d9-42ce-806b-4b5a04473218/45142921_r.jpg",
    "date": "2026-12-07 21:21:24",
-   "views": "248",
+   "views": "250",
    "duration": "1:49",
    "url": "https://vod.afreecatv.com/player/214677339",
    "keywords": [
@@ -1440,7 +1472,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/945/0d99c94f-5028-450c-a8c0-bee7a04f82b3/45141945_r.jpg",
    "date": "2026-12-07 20:52:04",
-   "views": "309",
+   "views": "311",
    "duration": "2:47",
    "url": "https://vod.afreecatv.com/player/214674213",
    "keywords": [
@@ -1466,7 +1498,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/737/7795c752-0f8d-4695-8c99-b8e06f0640f3/45141737_r.jpg",
    "date": "2026-12-07 20:44:33",
-   "views": "276",
+   "views": "280",
    "duration": "2:54",
    "url": "https://vod.afreecatv.com/player/214673491",
    "keywords": [
@@ -1492,7 +1524,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/643/4cda94ab-d09c-4539-9ae1-0336fc574fd0/45141643_r.jpg",
    "date": "2026-12-07 20:42:40",
-   "views": "177",
+   "views": "179",
    "duration": "2:14",
    "url": "https://vod.afreecatv.com/player/214673265",
    "keywords": [
@@ -1544,7 +1576,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/547/5080116b-6d19-4990-a9c2-88250b5991ab/45141547_r.jpg",
    "date": "2026-12-07 20:40:09",
-   "views": "106",
+   "views": "107",
    "duration": "4:16",
    "url": "https://vod.afreecatv.com/player/214672983",
    "keywords": [
@@ -1570,7 +1602,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/341/02c08cfc-f88c-4829-9dd3-01f447d20474/45141341_r.jpg",
    "date": "2026-12-07 20:35:25",
-   "views": "179",
+   "views": "181",
    "duration": "3:50",
    "url": "https://vod.afreecatv.com/player/214672403",
    "keywords": [
@@ -1596,7 +1628,7 @@
    "streamer_nick": "소세지빵사와",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261207_043_1dd2dd09-0064-4aaf-8ae5-39163c10711b_45141043_r&column=2&t=1796642839",
    "date": "2026-12-07 20:24:35",
-   "views": "97",
+   "views": "98",
    "duration": "2:30",
    "url": "https://vod.afreecatv.com/player/214671527",
    "keywords": [
@@ -1622,7 +1654,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/903/a38af1d3-2083-4d51-80ac-f5437ae411ba/45140903_r.jpg",
    "date": "2026-12-07 20:18:42",
-   "views": "50",
+   "views": "52",
    "duration": "1:48",
    "url": "https://vod.afreecatv.com/player/214671057",
    "keywords": [
@@ -1632,7 +1664,7 @@
     "mingyeolhee"
    ],
    "origin_nick": "민결희",
-   "org_title_no": "",
+   "org_title_no": "214705307",
    "org_timestamp": "1796642322",
    "broad_no": "299146213",
    "b_title": "[클립]양도끼가 운전면허시험 떨어졌다는 민결희 / 본인 한국사 시험 썰 푸는 민결희",
@@ -1648,7 +1680,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/795/3274e7b8-b7ac-43e3-8996-d38f2933d192/22246795_r.jpg",
    "date": "2026-12-07 20:12:06",
-   "views": "93",
+   "views": "96",
    "duration": "0:27",
    "url": "https://vod.afreecatv.com/player/214670495",
    "keywords": [
@@ -1700,7 +1732,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261207_889_5c0d1d0d-6b3a-40ac-9910-0d31298aa24a_45138889_r&column=2&t=1796636812",
    "date": "2026-12-07 18:46:14",
-   "views": "60",
+   "views": "61",
    "duration": "2:58",
    "url": "https://vod.afreecatv.com/player/214663433",
    "keywords": [
@@ -1752,7 +1784,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261207_641_8e3d2e23-e066-4979-b95b-6e355a38727b_45138641_r&column=2&t=1796636798",
    "date": "2026-12-07 18:34:40",
-   "views": "60",
+   "views": "61",
    "duration": "3:00",
    "url": "https://vod.afreecatv.com/player/214662543",
    "keywords": [
@@ -1778,7 +1810,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261207_487_68f5f3dd-e1d7-4f97-8222-75719f609a36_45138487_r&column=2&t=1796635586",
    "date": "2026-12-07 18:26:01",
-   "views": "79",
+   "views": "81",
    "duration": "2:56",
    "url": "https://vod.afreecatv.com/player/214661825",
    "keywords": [
@@ -1830,7 +1862,7 @@
    "streamer_nick": "historia",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/339/37208c3a-22b8-46e6-8d29-3b122c7e6644/45138339_r.jpg",
    "date": "2026-12-07 18:18:17",
-   "views": "21",
+   "views": "22",
    "duration": "1:08",
    "url": "https://vod.afreecatv.com/player/214661223",
    "keywords": [
@@ -1840,7 +1872,7 @@
     "dlsn9911"
    ],
    "origin_nick": "제갈금자",
-   "org_title_no": "",
+   "org_title_no": "214695657",
    "org_timestamp": "1796635097",
    "broad_no": "299137809",
    "b_title": "[클립] 사랑의 하츄핑 더빙. 양도끼 제갈금자 누눙지 천양 하로하",
@@ -1856,7 +1888,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261207_257_b46437f2-4c03-4085-9995-74c460e6116b_45138257_r&column=2&t=1796634887",
    "date": "2026-12-07 18:14:24",
-   "views": "61",
+   "views": "62",
    "duration": "1:24",
    "url": "https://vod.afreecatv.com/player/214660923",
    "keywords": [
@@ -2116,7 +2148,7 @@
    "streamer_nick": "메론사이다",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261207_22244097_1_r",
    "date": "2026-12-07 17:16:30",
-   "views": "80",
+   "views": "81",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/214656783",
    "keywords": [
@@ -2246,7 +2278,7 @@
    "streamer_nick": "하이라잇생구",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1207/16/thumb/1796626997620190_R_7.jpg",
    "date": "2026-12-07 15:59:08",
-   "views": "135",
+   "views": "136",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/214652129",
    "keywords": [
@@ -2272,7 +2304,7 @@
    "streamer_nick": "피자치킨공주",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/177/3deff0f9-9879-4cff-aa85-36465559d311/22243177_r.jpg",
    "date": "2026-12-07 15:58:26",
-   "views": "111",
+   "views": "113",
    "duration": "0:42",
    "url": "https://vod.afreecatv.com/player/214652091",
    "keywords": [
@@ -2480,7 +2512,7 @@
    "streamer_nick": "라안서카리스",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/635/fbb04454-c0f9-4ed7-b8a5-7e90e905195d/22242635_r.jpg",
    "date": "2026-12-07 15:02:54",
-   "views": "86",
+   "views": "87",
    "duration": "0:34",
    "url": "https://vod.afreecatv.com/player/214649317",
    "keywords": [
@@ -2506,7 +2538,7 @@
    "streamer_nick": "소세지빵사와",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1207/18/thumb/1796634441395135_R_7.jpg",
    "date": "2026-12-07 15:01:56",
-   "views": "147",
+   "views": "149",
    "duration": "0:50",
    "url": "https://vod.afreecatv.com/player/214649263",
    "keywords": [
