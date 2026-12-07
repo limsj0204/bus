@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 17:45",
+ "updated_at": "2026-12-07 17:50",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-07 17:36:06",
+   "newest": "2026-12-07 17:49:25",
    "backfill_days": 7,
    "last_rescan": "2026-12-07 15:00:37"
   },
@@ -18,7 +18,7 @@
    "last_rescan": "2026-12-07 15:00:37"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-07 17:36:06",
+   "newest": "2026-12-07 17:49:25",
    "backfill_days": 7,
    "last_rescan": "2026-12-07 15:00:37"
   },
@@ -102,7 +102,7 @@
     "[클립][민결희 반응] 대월향의 양도끼 거짓말 탐지기 - 단츄와 대화가 필요해보이는 양도끼",
     "[클립]도끼야 너 차 퍼져도 그냥 갈래? 매드맥스야?"
    ],
-   "checked": "2026-12-07 17:20:24"
+   "checked": "2026-12-07 17:50:24"
   },
   "298134123": "악몽을 치료해줄 사람 어디없나",
   "298146241": "블루점프 인보키어 합방",
@@ -1105,7 +1105,7 @@
     "양도끼의 우상 운전면혀 1트 합격 제갈금자 등장",
     "블루점프와 천양의 더빙게임"
    ],
-   "checked": "2026-12-07 17:40:28"
+   "checked": "2026-12-07 17:50:24"
   },
   "299138699": {
    "titles": [
@@ -1116,6 +1116,32 @@
  },
  "items": [
   {
+   "id": "214659047",
+   "type": "CLIP",
+   "title": "[클립]으르렁 블루점프x천양 더빙 / 제갈금자x모구구x하로하x누눙지x양도끼x천양",
+   "streamer_id": "wnsdud4206",
+   "streamer_nick": "개랑놀은자",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261207_769_e666716d-3b07-4215-80cd-6bfb20a93cfc_45137769_r&column=2&t=1796633297",
+   "date": "2026-12-07 17:48:01",
+   "views": "7",
+   "duration": "2:59",
+   "url": "https://vod.afreecatv.com/player/214659047",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "dlsn9911"
+   ],
+   "origin_nick": "제갈금자",
+   "org_title_no": "",
+   "org_timestamp": "1796633281",
+   "broad_no": "299137809",
+   "b_title": "[클립]으르렁 블루점프x천양 더빙 / 제갈금자x모구구x하로하x누눙지x양도끼x천양",
+   "title_history": [],
+   "broad_title": "블루점프와 천양의 더빙게임",
+   "unedited": false
+  },
+  {
    "id": "214658089",
    "type": "CLIP",
    "title": "[클립]아이엠스타 - G선상의 SHINING SKY 블루점프x천양 더빙 / 제갈금자x모구구x하로하x누눙지x양도끼x천양",
@@ -1123,7 +1149,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261207_467_cfbf6b58-2416-40e3-8d7c-18966d4637e1_45137467_r&column=2&t=1796632564",
    "date": "2026-12-07 17:35:35",
-   "views": "4",
+   "views": "5",
    "duration": "2:17",
    "url": "https://vod.afreecatv.com/player/214658089",
    "keywords": [
@@ -1149,7 +1175,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261207_283_fce1ca63-112b-4df2-89b1-e43508350d44_45137283_r&column=2&t=1796631958",
    "date": "2026-12-07 17:23:42",
-   "views": "8",
+   "views": "11",
    "duration": "1:52",
    "url": "https://vod.afreecatv.com/player/214657269",
    "keywords": [
@@ -1201,7 +1227,7 @@
    "streamer_nick": "메론사이다",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261207_22244097_1_r",
    "date": "2026-12-07 17:16:30",
-   "views": "7",
+   "views": "10",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/214656783",
    "keywords": [
@@ -1227,7 +1253,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261207_047_1f6e5844-98f8-4d9b-91d8-f4a479cfb9e2_45137047_r&column=2&t=1796630828",
    "date": "2026-12-07 17:06:56",
-   "views": "8",
+   "views": "11",
    "duration": "1:55",
    "url": "https://vod.afreecatv.com/player/214656199",
    "keywords": [
@@ -1279,7 +1305,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261207_875_dd233bef-6877-468d-9b92-fcccdb3dd9f2_45136875_r&column=2&t=1796630315",
    "date": "2026-12-07 16:58:13",
-   "views": "13",
+   "views": "15",
    "duration": "2:52",
    "url": "https://vod.afreecatv.com/player/214655519",
    "keywords": [
@@ -1331,7 +1357,7 @@
    "streamer_nick": "하이라잇생구",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1207/16/thumb/1796626997620190_R_7.jpg",
    "date": "2026-12-07 15:59:08",
-   "views": "32",
+   "views": "33",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/214652129",
    "keywords": [
@@ -1435,7 +1461,7 @@
    "streamer_nick": "[캐치]",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/803/358c04a2-a2ca-4243-9729-651142870552/22242803_r.jpg",
    "date": "2026-12-07 15:22:45",
-   "views": "14",
+   "views": "16",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/214650293",
    "keywords": [
@@ -1461,7 +1487,7 @@
    "streamer_nick": "제갈뿡뿡띠",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/771/4fbffcb0-af71-4bfa-a975-780d8492ae34/45135771_r.jpg",
    "date": "2026-12-07 15:18:49",
-   "views": "174",
+   "views": "176",
    "duration": "2:18",
    "url": "https://vod.afreecatv.com/player/214650101",
    "keywords": [
@@ -1487,7 +1513,7 @@
    "streamer_nick": "제갈뿡뿡띠",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/675/2d7a7499-dea1-4d3d-85a7-5101f38dae0c/45135675_r.jpg",
    "date": "2026-12-07 15:12:51",
-   "views": "32",
+   "views": "33",
    "duration": "4:05",
    "url": "https://vod.afreecatv.com/player/214649795",
    "keywords": [
@@ -1591,7 +1617,7 @@
    "streamer_nick": "소세지빵사와",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/631/797d31fb-6fd4-411a-a8da-12ce3bd4ca91/22242631_r.jpg",
    "date": "2026-12-07 15:01:56",
-   "views": "21",
+   "views": "24",
    "duration": "0:50",
    "url": "https://vod.afreecatv.com/player/214649263",
    "keywords": [
@@ -1617,7 +1643,7 @@
    "streamer_nick": "소세지빵사와",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/513/f04c0251-5d4e-4b06-8516-c7c0726e0bc3/45135513_r.jpg",
    "date": "2026-12-07 14:57:12",
-   "views": "35",
+   "views": "36",
    "duration": "1:20",
    "url": "https://vod.afreecatv.com/player/214649057",
    "keywords": [
@@ -1669,7 +1695,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/367/fc88fab9-b1a3-4e04-a5f6-4d901ec2f4c5/45135367_r.jpg",
    "date": "2026-12-07 14:42:27",
-   "views": "48",
+   "views": "50",
    "duration": "2:07",
    "url": "https://vod.afreecatv.com/player/214648391",
    "keywords": [
@@ -1695,7 +1721,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/211/f932aa29-bd47-438e-8484-415beaafe12c/45135211_r.jpg",
    "date": "2026-12-07 14:29:02",
-   "views": "23",
+   "views": "25",
    "duration": "4:50",
    "url": "https://vod.afreecatv.com/player/214647757",
    "keywords": [
@@ -2475,7 +2501,7 @@
    "streamer_nick": "주장._.",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261206/931/77c0900a-b089-4570-b653-fec5ef6a4dd2/22228931_r.jpg",
    "date": "2026-12-06 19:58:29",
-   "views": "369",
+   "views": "371",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/214582501",
    "keywords": [
