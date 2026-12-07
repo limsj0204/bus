@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 15:45",
+ "updated_at": "2026-12-07 15:50",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -18,7 +18,7 @@
    "last_rescan": "2026-12-07 15:00:37"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-07 15:33:46",
+   "newest": "2026-12-07 15:45:42",
    "backfill_days": 7,
    "last_rescan": "2026-12-07 15:00:37"
   },
@@ -1103,10 +1103,36 @@
    "titles": [
     "양도끼의 우상 운전면혀 1트 합격 제갈금자 등장"
    ],
-   "checked": "2026-12-07 15:20:25"
+   "checked": "2026-12-07 15:50:37"
   }
  },
  "items": [
+  {
+   "id": "214651217",
+   "type": "CATCH",
+   "title": "[캐치]운전면허 필기 준비하는 양도끼 발언에 기겁하는 하로하",
+   "streamer_id": "nmoonone07",
+   "streamer_nick": "찬란한이달빛",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261207/983/5b316ebf-3688-4bb2-92e0-1d789c7e8d61/22242983_r.jpg",
+   "date": "2026-12-07 15:42:45",
+   "views": "1",
+   "duration": "0:12",
+   "url": "https://vod.afreecatv.com/player/214651217",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "dlsn9911"
+   ],
+   "origin_nick": "제갈금자",
+   "org_title_no": "",
+   "org_timestamp": "1796625765",
+   "broad_no": "299137809",
+   "b_title": "[캐치]운전면허 필기 준비하는 양도끼 발언에 기겁하는 하로하",
+   "title_history": [],
+   "broad_title": "양도끼의 우상 운전면혀 1트 합격 제갈금자 등장",
+   "unedited": false
+  },
   {
    "id": "214650293",
    "type": "CATCH",
@@ -1141,7 +1167,7 @@
    "streamer_nick": "제갈뿡뿡띠",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/771/4fbffcb0-af71-4bfa-a975-780d8492ae34/45135771_r.jpg",
    "date": "2026-12-07 15:18:49",
-   "views": "54",
+   "views": "58",
    "duration": "2:18",
    "url": "https://vod.afreecatv.com/player/214650101",
    "keywords": [
@@ -1245,7 +1271,7 @@
    "streamer_nick": "라안서카리스",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/635/fbb04454-c0f9-4ed7-b8a5-7e90e905195d/22242635_r.jpg",
    "date": "2026-12-07 15:02:54",
-   "views": "3",
+   "views": "4",
    "duration": "0:34",
    "url": "https://vod.afreecatv.com/player/214649317",
    "keywords": [
@@ -1609,7 +1635,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/319/a372c89b-13d7-477e-94cb-d64f0738ec8f/45129319_r.jpg",
    "date": "2026-12-07 01:09:25",
-   "views": "56",
+   "views": "57",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/214616715",
    "keywords": [
@@ -1687,7 +1713,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/211/26bb70f4-a88c-43bf-8718-d3e32c5861d9/45129211_r.jpg",
    "date": "2026-12-07 01:04:09",
-   "views": "29",
+   "views": "30",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/214616213",
    "keywords": [
@@ -1791,7 +1817,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261207_133_04424db2-4013-4989-9d1f-138491c5ce09_45129133_r&column=2&t=1796572966",
    "date": "2026-12-07 01:01:38",
-   "views": "381",
+   "views": "384",
    "duration": "2:14",
    "url": "https://vod.afreecatv.com/player/214615921",
    "keywords": [
@@ -2129,7 +2155,7 @@
    "streamer_nick": "하이라잇생구",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1206/20/thumb/1796555121981370_R_7.jpg",
    "date": "2026-12-06 20:00:11",
-   "views": "350",
+   "views": "352",
    "duration": "0:49",
    "url": "https://vod.afreecatv.com/player/214582653",
    "keywords": [
@@ -4136,7 +4162,7 @@
    "streamer_nick": "주장._.",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/741/6fc81c29-d84f-481a-a26f-1b1c0cd04eb9/22193741_r.jpg",
    "date": "2026-12-04 21:15:52",
-   "views": "1172",
+   "views": "1175",
    "duration": "0:48",
    "url": "https://vod.afreecatv.com/player/214400285",
    "keywords": [
