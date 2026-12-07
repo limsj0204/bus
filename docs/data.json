@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08 07:25",
+ "updated_at": "2026-12-08 07:30",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-08 06:38:27",
+   "newest": "2026-12-08 07:29:05",
    "backfill_days": 7,
    "last_rescan": "2026-12-08 06:00:41"
   },
@@ -1141,7 +1141,7 @@
     "타요가 선물해준 검강화게임 시작합니다",
     "검강화하는게임 forgetax "
    ],
-   "checked": "2026-12-08 02:55:19"
+   "checked": "2026-12-08 07:30:35"
   },
   "299146327": {
    "titles": [
@@ -1190,6 +1190,58 @@
  },
  "items": [
   {
+   "id": "214720233",
+   "type": "CLIP",
+   "title": "[클립][민결희] 방송 키자마자 도끼 면허 시험 이야기하는 타요 / 민결희 반응",
+   "streamer_id": "wkdwn427",
+   "streamer_nick": "주장._.",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261208_45153707_1_r",
+   "date": "2026-12-08 07:29:05",
+   "views": "0",
+   "duration": "1:24",
+   "url": "https://vod.afreecatv.com/player/214720233",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "mingyeolhee"
+   ],
+   "origin_nick": "민결희",
+   "org_title_no": "214705307",
+   "org_timestamp": "1796682545",
+   "broad_no": "299146213",
+   "b_title": "[클립][민결희] 방송 키자마자 도끼 면허 시험 이야기하는 타요 / 민결희 반응",
+   "title_history": [],
+   "broad_title": "검강화하는게임 forgetax ",
+   "unedited": false
+  },
+  {
+   "id": "214720187",
+   "type": "CLIP",
+   "title": "[클립][민결희] 필기 시험 불합격 후 타요와의 카톡 내용 공개하는 도끼 / 민결희 반응",
+   "streamer_id": "wkdwn427",
+   "streamer_nick": "주장._.",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261208_45153701_1_r",
+   "date": "2026-12-08 07:27:41",
+   "views": "0",
+   "duration": "2:27",
+   "url": "https://vod.afreecatv.com/player/214720187",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "mingyeolhee"
+   ],
+   "origin_nick": "민결희",
+   "org_title_no": "214705307",
+   "org_timestamp": "1796682461",
+   "broad_no": "299146213",
+   "b_title": "[클립][민결희] 필기 시험 불합격 후 타요와의 카톡 내용 공개하는 도끼 / 민결희 반응",
+   "title_history": [],
+   "broad_title": "검강화하는게임 forgetax ",
+   "unedited": false
+  },
+  {
    "id": "214712231",
    "type": "CLIP",
    "title": "[클립]타요 AI게임 콕맨 보스 양도끼",
@@ -1197,7 +1249,7 @@
    "streamer_nick": "감각_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261208/633/d999323c-2c21-4bfe-8e47-6d9174eb68b3/45152633_r.jpg",
    "date": "2026-12-08 03:16:32",
-   "views": "39",
+   "views": "41",
    "duration": "1:16",
    "url": "https://vod.afreecatv.com/player/214712231",
    "keywords": [
@@ -1223,7 +1275,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261208_45151599_1_r",
    "date": "2026-12-08 02:03:00",
-   "views": "75",
+   "views": "78",
    "duration": "1:17",
    "url": "https://vod.afreecatv.com/player/214707535",
    "keywords": [
@@ -1249,7 +1301,7 @@
    "streamer_nick": "먹물오징어_5",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261208/595/44866b8b-2e57-4a34-9d24-3167163da7e2/45150595_r.jpg",
    "date": "2026-12-08 01:16:25",
-   "views": "52",
+   "views": "53",
    "duration": "1:47",
    "url": "https://vod.afreecatv.com/player/214703541",
    "keywords": [
@@ -1275,7 +1327,7 @@
    "streamer_nick": "어디있다옴",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261208/593/e141d380-46dc-4431-9753-8989e632b7ca/45150593_r.jpg",
    "date": "2026-12-08 01:16:21",
-   "views": "75",
+   "views": "78",
    "duration": "1:03",
    "url": "https://vod.afreecatv.com/player/214703537",
    "keywords": [
@@ -1379,7 +1431,7 @@
    "streamer_nick": "척화비",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/675/50936a3a-be3a-4111-a957-a2da2f6a6b1c/45143675_r.jpg",
    "date": "2026-12-07 21:45:50",
-   "views": "52",
+   "views": "53",
    "duration": "1:54",
    "url": "https://vod.afreecatv.com/player/214679951",
    "keywords": [
@@ -1483,7 +1535,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/921/17fbfbe7-c1d9-42ce-806b-4b5a04473218/45142921_r.jpg",
    "date": "2026-12-07 21:21:24",
-   "views": "323",
+   "views": "325",
    "duration": "1:49",
    "url": "https://vod.afreecatv.com/player/214677339",
    "keywords": [
@@ -1509,7 +1561,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/945/0d99c94f-5028-450c-a8c0-bee7a04f82b3/45141945_r.jpg",
    "date": "2026-12-07 20:52:04",
-   "views": "406",
+   "views": "408",
    "duration": "2:47",
    "url": "https://vod.afreecatv.com/player/214674213",
    "keywords": [
@@ -1535,7 +1587,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/737/7795c752-0f8d-4695-8c99-b8e06f0640f3/45141737_r.jpg",
    "date": "2026-12-07 20:44:33",
-   "views": "348",
+   "views": "349",
    "duration": "2:54",
    "url": "https://vod.afreecatv.com/player/214673491",
    "keywords": [
@@ -1561,7 +1613,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/643/4cda94ab-d09c-4539-9ae1-0336fc574fd0/45141643_r.jpg",
    "date": "2026-12-07 20:42:40",
-   "views": "233",
+   "views": "234",
    "duration": "2:14",
    "url": "https://vod.afreecatv.com/player/214673265",
    "keywords": [
@@ -1587,7 +1639,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/561/70ae8440-9bcd-4375-8126-0af1ae29b72e/45141561_r.jpg",
    "date": "2026-12-07 20:40:21",
-   "views": "145",
+   "views": "146",
    "duration": "4:11",
    "url": "https://vod.afreecatv.com/player/214673013",
    "keywords": [
@@ -1717,7 +1769,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/795/3274e7b8-b7ac-43e3-8996-d38f2933d192/22246795_r.jpg",
    "date": "2026-12-07 20:12:06",
-   "views": "218",
+   "views": "219",
    "duration": "0:27",
    "url": "https://vod.afreecatv.com/player/214670495",
    "keywords": [
@@ -2549,7 +2601,7 @@
    "streamer_nick": "라안서카리스",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/635/fbb04454-c0f9-4ed7-b8a5-7e90e905195d/22242635_r.jpg",
    "date": "2026-12-07 15:02:54",
-   "views": "95",
+   "views": "96",
    "duration": "0:34",
    "url": "https://vod.afreecatv.com/player/214649317",
    "keywords": [
