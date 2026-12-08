@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09 02:10",
+ "updated_at": "2026-12-09 02:15",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-09 02:09:31",
+   "newest": "2026-12-09 02:15:01",
    "backfill_days": 7,
    "last_rescan": "2026-12-09 00:00:49"
   },
@@ -1228,7 +1228,7 @@
    "titles": [
     "카페 보다가 20시 화양 미스테리"
    ],
-   "checked": "2026-12-09 02:10:25"
+   "checked": "2026-12-09 02:15:28"
   },
   "299166461": {
    "titles": [
@@ -1241,9 +1241,10 @@
     "음 맛있었다",
     "머독님이 추천한 벽뿌수기 게이;ㅁ",
     "!채팅 치면 게임에 참여 가능한게임",
-    "후열희"
+    "후열희",
+    "한끼통살 라이브 커머스 + 벽부시기 게임 punch the walls "
    ],
-   "checked": "2026-12-09 01:45:27"
+   "checked": "2026-12-09 02:15:28"
   },
   "299165015": {
    "titles": [
@@ -1262,10 +1263,62 @@
    "titles": [
     "노래뱅 겨울이이이야하 ☃️❄️"
    ],
-   "checked": "2026-12-09 01:45:27"
+   "checked": "2026-12-09 02:15:28"
   }
  },
  "items": [
+  {
+   "id": "214795569",
+   "type": "CLIP",
+   "title": "[민결희] 운전면허 필기시험 떨어진 양도끼 보는 왁굳님 / 민결희 반응",
+   "streamer_id": "wkdwn427",
+   "streamer_nick": "주장._.",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261209_45172871_1_r",
+   "date": "2026-12-09 02:15:01",
+   "views": "0",
+   "duration": "2:25",
+   "url": "https://vod.afreecatv.com/player/214795569",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "mingyeolhee"
+   ],
+   "origin_nick": "민결희",
+   "org_title_no": "214792893",
+   "org_timestamp": "1796750101",
+   "broad_no": "299165421",
+   "b_title": "[민결희] 운전면허 필기시험 떨어진 양도끼 보는 왁굳님 / 민결희 반응",
+   "title_history": [],
+   "broad_title": "한끼통살 라이브 커머스 + 벽부시기 게임 punch the walls ",
+   "unedited": false
+  },
+  {
+   "id": "214795133",
+   "type": "CLIP",
+   "title": "더빙게임 (바람) w.마로니, 양도끼, 윤이제, 탐랑 / 제갈금자 반응",
+   "streamer_id": "mingdwich",
+   "streamer_nick": "밍드위치",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261209_45172767_1_r",
+   "date": "2026-12-09 02:10:18",
+   "views": "0",
+   "duration": "1:59",
+   "url": "https://vod.afreecatv.com/player/214795133",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "dlsn9911"
+   ],
+   "origin_nick": "제갈금자",
+   "org_title_no": "214792885",
+   "org_timestamp": "1796749818",
+   "broad_no": "299164173",
+   "b_title": "더빙게임 (바람) w.마로니, 양도끼, 윤이제, 탐랑 / 제갈금자 반응",
+   "title_history": [],
+   "broad_title": "카페 보다가 20시 화양 미스테리",
+   "unedited": false
+  },
   {
    "id": "214795073",
    "type": "CLIP",
@@ -1378,7 +1431,7 @@
    "streamer_nick": "그냥블기단",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261208_45165021_1_r",
    "date": "2026-12-08 21:33:45",
-   "views": "39",
+   "views": "40",
    "duration": "1:43",
    "url": "https://vod.afreecatv.com/player/214765131",
    "keywords": [
@@ -1430,7 +1483,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261208/977/811df994-1e1c-4be9-bcac-9ee2d762f8ea/22262977_r.jpg",
    "date": "2026-12-08 20:44:59",
-   "views": "118",
+   "views": "121",
    "duration": "0:35",
    "url": "https://vod.afreecatv.com/player/214760325",
    "keywords": [
@@ -1445,7 +1498,7 @@
    "broad_no": "299165421",
    "b_title": "제갈금자 덕에 운전면허 필기시험 합격했다는 양도끼 공지를 보는 민결희",
    "title_history": [],
-   "broad_title": "후열희",
+   "broad_title": "한끼통살 라이브 커머스 + 벽부시기 게임 punch the walls ",
    "unedited": false
   },
   {
@@ -1471,7 +1524,7 @@
    "broad_no": "299165421",
    "b_title": "[민결희 반응] 운전면허 필기시험 떨어진 양도끼를 봐버린 우왁굳",
    "title_history": [],
-   "broad_title": "후열희",
+   "broad_title": "한끼통살 라이브 커머스 + 벽부시기 게임 punch the walls ",
    "unedited": false
   },
   {
@@ -1482,7 +1535,7 @@
    "streamer_nick": "자연스러워따",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261208/125/bd4433ea-7d6a-445d-a0ca-98a567c6dbf9/45161125_r.jpg",
    "date": "2026-12-08 19:31:32",
-   "views": "140",
+   "views": "141",
    "duration": "2:37",
    "url": "https://vod.afreecatv.com/player/214752969",
    "keywords": [
@@ -1508,7 +1561,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261208/109/edc24f8f-5d63-49fa-a614-3a1fe7080fef/45161109_r.jpg",
    "date": "2026-12-08 19:31:07",
-   "views": "100",
+   "views": "102",
    "duration": "0:53",
    "url": "https://vod.afreecatv.com/player/214752915",
    "keywords": [
@@ -1560,7 +1613,7 @@
    "streamer_nick": "자연스러워따",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261208/137/e78cf1dc-2e68-409d-8ba3-1317c0105643/22261137_r.jpg",
    "date": "2026-12-08 19:30:10",
-   "views": "65",
+   "views": "67",
    "duration": "0:30",
    "url": "https://vod.afreecatv.com/player/214752819",
    "keywords": [
@@ -1587,7 +1640,7 @@
    "streamer_nick": "자연스러워따",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261208_027_d867146f-e38a-41a1-b845-989d3c82c364_45161027_r&column=2&t=1796725720",
    "date": "2026-12-08 19:28:06",
-   "views": "148",
+   "views": "149",
    "duration": "3:48",
    "url": "https://vod.afreecatv.com/player/214752659",
    "keywords": [
@@ -1951,7 +2004,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1208/18/thumb/1796721137761508_R_7.jpg",
    "date": "2026-12-08 17:18:47",
-   "views": "198",
+   "views": "199",
    "duration": "0:32",
    "url": "https://vod.afreecatv.com/player/214742083",
    "keywords": [
@@ -3381,7 +3434,7 @@
    "streamer_nick": "찬란한이달빛",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/983/5b316ebf-3688-4bb2-92e0-1d789c7e8d61/22242983_r.jpg",
    "date": "2026-12-07 15:42:45",
-   "views": "288",
+   "views": "289",
    "duration": "0:12",
    "url": "https://vod.afreecatv.com/player/214651217",
    "keywords": [
