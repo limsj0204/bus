@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09 19:01",
+ "updated_at": "2026-12-09 19:05",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-09 18:38:50",
+   "newest": "2026-12-09 19:01:18",
    "backfill_days": 7,
    "last_rescan": "2026-12-09 18:00:43"
   },
@@ -1111,7 +1111,7 @@
     "블루점프와 천양의 더빙게임",
     "블루점프의 계급 전쟁 피라미드 쌓기"
    ],
-   "checked": "2026-12-09 18:35:22"
+   "checked": "2026-12-09 19:05:22"
   },
   "299138699": {
    "titles": [
@@ -1289,9 +1289,41 @@
     "후열"
    ],
    "checked": "2026-12-09 18:40:26"
+  },
+  "299181385": {
+   "titles": [
+    "오늘은 브산동"
+   ],
+   "checked": "2026-12-09 19:05:22"
   }
  },
  "items": [
+  {
+   "id": "214840615",
+   "type": "CLIP",
+   "title": "운전 면허 시험 필기 점수 공개하는 양도끼 + 택시 기사에게 차 추천 받은 양도끼 / 마왕 반응",
+   "streamer_id": "kid147147",
+   "streamer_nick": "boraJoa●",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261209/603/3c8b9172-21c5-4d66-b4d5-93261a312b44/45182603_r.jpg",
+   "date": "2026-12-09 19:01:18",
+   "views": "2",
+   "duration": "2:51",
+   "url": "https://vod.afreecatv.com/player/214840615",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "mawang0216"
+   ],
+   "origin_nick": "마왕0216",
+   "org_title_no": "",
+   "org_timestamp": "1796810478",
+   "broad_no": "299181385",
+   "b_title": "운전 면허 시험 필기 점수 공개하는 양도끼 + 택시 기사에게 차 추천 받은 양도끼 / 마왕 반응",
+   "title_history": [],
+   "broad_title": "오늘은 브산동",
+   "unedited": false
+  },
   {
    "id": "214835199",
    "type": "CLIP",
@@ -1326,7 +1358,7 @@
    "streamer_nick": "찌닝♬",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261209_45179677_1_r",
    "date": "2026-12-09 16:46:50",
-   "views": "5",
+   "views": "6",
    "duration": "2:28",
    "url": "https://vod.afreecatv.com/player/214830323",
    "keywords": [
@@ -1482,7 +1514,7 @@
    "streamer_nick": "주장._.",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261209_45172871_1_r",
    "date": "2026-12-09 02:15:01",
-   "views": "266",
+   "views": "267",
    "duration": "2:25",
    "url": "https://vod.afreecatv.com/player/214795569",
    "keywords": [
@@ -1586,7 +1618,7 @@
    "streamer_nick": "한날",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261209/035/e7b4ba1b-18b2-4bf8-90eb-9464c3bdb192/45170035_r.jpg",
    "date": "2026-12-09 00:20:45",
-   "views": "152",
+   "views": "153",
    "duration": "0:36",
    "url": "https://vod.afreecatv.com/player/214784007",
    "keywords": [
@@ -1690,7 +1722,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261208/977/811df994-1e1c-4be9-bcac-9ee2d762f8ea/22262977_r.jpg",
    "date": "2026-12-08 20:44:59",
-   "views": "486",
+   "views": "488",
    "duration": "0:35",
    "url": "https://vod.afreecatv.com/player/214760325",
    "keywords": [
@@ -1873,7 +1905,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261208/019/ee530bfd-d87d-4d0d-af7e-f180116ff628/22261019_r.jpg",
    "date": "2026-12-08 19:22:06",
-   "views": "365",
+   "views": "366",
    "duration": "0:26",
    "url": "https://vod.afreecatv.com/player/214752157",
    "keywords": [
@@ -1899,7 +1931,7 @@
    "streamer_nick": "자연스러워따",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261208/787/c6c346d5-cc0f-4ad8-a48f-f96c19f8e77b/45160787_r.jpg",
    "date": "2026-12-08 19:19:04",
-   "views": "295",
+   "views": "296",
    "duration": "3:43",
    "url": "https://vod.afreecatv.com/player/214751881",
    "keywords": [
@@ -1925,7 +1957,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261208/743/befbb579-9800-466e-ba24-d87f7741fa3d/45160743_r.jpg",
    "date": "2026-12-08 19:17:31",
-   "views": "65",
+   "views": "67",
    "duration": "4:46",
    "url": "https://vod.afreecatv.com/player/214751735",
    "keywords": [
