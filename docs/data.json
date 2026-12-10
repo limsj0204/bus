@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10 21:05",
+ "updated_at": "2026-12-10 21:10",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-10 17:32:25",
+   "newest": "2026-12-10 21:06:39",
    "backfill_days": 7,
    "last_rescan": "2026-12-10 21:00:43"
   },
@@ -1371,9 +1371,41 @@
     "왁굿님 오닉시아 레이드 비약으로 응원하자~! / 와우동 UP 눌러주세요!!! [이브닛]"
    ],
    "checked": "2026-12-10 20:55:21"
+  },
+  "299217311": {
+   "titles": [
+    "따린 끠끼 결희 지구에 떨어지는 운석을 파괴해라"
+   ],
+   "checked": "2026-12-10 21:10:28"
   }
  },
  "items": [
+  {
+   "id": "214941829",
+   "type": "CLIP",
+   "title": "[민결희 반응] 타요의 멘헤라버스(타요, 민결희, 양도끼, 릴파) AI 오프닝(원피스)을 보는 릴파",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261210/879/a98f9e27-f4f8-455d-a80e-37921c1dfd24/45209879_r.jpg",
+   "date": "2026-12-10 21:06:39",
+   "views": "5",
+   "duration": "2:00",
+   "url": "https://vod.afreecatv.com/player/214941829",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "mingyeolhee"
+   ],
+   "origin_nick": "민결희",
+   "org_title_no": "",
+   "org_timestamp": "1796904399",
+   "broad_no": "299217311",
+   "b_title": "[민결희 반응] 타요의 멘헤라버스(타요, 민결희, 양도끼, 릴파) AI 오프닝(원피스)을 보는 릴파",
+   "title_history": [],
+   "broad_title": "따린 끠끼 결희 지구에 떨어지는 운석을 파괴해라",
+   "unedited": false
+  },
   {
    "id": "214922719",
    "type": "CLIP",
@@ -1408,7 +1440,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261210/861/7e970b24-0463-4320-920d-003c9599800d/45203861_r.jpg",
    "date": "2026-12-10 17:01:36",
-   "views": "79",
+   "views": "82",
    "duration": "2:12",
    "url": "https://vod.afreecatv.com/player/214920797",
    "keywords": [
@@ -1486,7 +1518,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261210/799/4e322f24-c424-4245-8fba-4d91b9fd0083/45203799_r.jpg",
    "date": "2026-12-10 16:57:26",
-   "views": "70",
+   "views": "71",
    "duration": "0:47",
    "url": "https://vod.afreecatv.com/player/214920557",
    "keywords": [
@@ -1496,7 +1528,7 @@
     "dlsn9911"
    ],
    "origin_nick": "제갈금자",
-   "org_title_no": "",
+   "org_title_no": "214941549",
    "org_timestamp": "1796889446",
    "broad_no": "299207323",
    "b_title": "눙지의 거북목을 발견한 도끼 금자 반응",
@@ -1512,7 +1544,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261210/783/15528dbd-5a66-4066-ab9c-ab580d996dcc/45203783_r.jpg",
    "date": "2026-12-10 16:56:41",
-   "views": "69",
+   "views": "70",
    "duration": "1:20",
    "url": "https://vod.afreecatv.com/player/214920509",
    "keywords": [
@@ -1522,7 +1554,7 @@
     "dlsn9911"
    ],
    "origin_nick": "제갈금자",
-   "org_title_no": "",
+   "org_title_no": "214941549",
    "org_timestamp": "1796889401",
    "broad_no": "299207323",
    "b_title": "반드시 합격해 금자를 태운다는 도끼 금자 반응",
@@ -1538,7 +1570,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261210/767/8a925c18-f2d2-48f2-95be-35e4b9c685d7/45203767_r.jpg",
    "date": "2026-12-10 16:55:16",
-   "views": "74",
+   "views": "75",
    "duration": "1:13",
    "url": "https://vod.afreecatv.com/player/214920421",
    "keywords": [
@@ -1548,7 +1580,7 @@
     "dlsn9911"
    ],
    "origin_nick": "제갈금자",
-   "org_title_no": "",
+   "org_title_no": "214941549",
    "org_timestamp": "1796889316",
    "broad_no": "299207323",
    "b_title": "구구에게 벽을 느낀 도끼 금자 반응",
@@ -1616,7 +1648,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261210/293/654624b5-7ada-48a0-b244-66b1a1d0fefa/45203293_r.jpg",
    "date": "2026-12-10 16:13:43",
-   "views": "78",
+   "views": "79",
    "duration": "0:56",
    "url": "https://vod.afreecatv.com/player/214918161",
    "keywords": [
@@ -1626,7 +1658,7 @@
     "dlsn9911"
    ],
    "origin_nick": "제갈금자",
-   "org_title_no": "",
+   "org_title_no": "214941549",
    "org_timestamp": "1796886823",
    "broad_no": "299207323",
    "b_title": "[제갈금자 반응]로이세끼 마을에도 소문난 양도끼 필기 불합격 소식",
@@ -1746,7 +1778,7 @@
    "streamer_nick": "하이라잇생구",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261210_177_2f5f0169-16a9-46d6-87f1-5683d0a90f61_45203177_r&column=2&t=1796886535",
    "date": "2026-12-10 16:06:29",
-   "views": "178",
+   "views": "180",
    "duration": "1:24",
    "url": "https://vod.afreecatv.com/player/214917751",
    "keywords": [
@@ -1772,7 +1804,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261210/161/72c0b75c-c23c-45f0-bc9a-58874e11d195/45203161_r.jpg",
    "date": "2026-12-10 16:05:43",
-   "views": "211",
+   "views": "213",
    "duration": "1:49",
    "url": "https://vod.afreecatv.com/player/214917703",
    "keywords": [
@@ -1782,7 +1814,7 @@
     "dlsn9911"
    ],
    "origin_nick": "제갈금자",
-   "org_title_no": "",
+   "org_title_no": "214941549",
    "org_timestamp": "1796886343",
    "broad_no": "299207323",
    "b_title": "[제갈금자 반응]양도끼 운전면허 시험 48점에 한마디하는 타요",
@@ -1824,7 +1856,7 @@
    "streamer_nick": "빙코크요",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261210/887/716260f5-5059-4166-83ce-b6a4491cca92/22291887_r.jpg",
    "date": "2026-12-10 15:53:52",
-   "views": "55",
+   "views": "56",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/214916901",
    "keywords": [
@@ -1850,7 +1882,7 @@
    "streamer_nick": "하이라잇생구",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261210_953_200347ca-570c-4ed0-9c8d-ebd6b350c15c_45202953_r&column=2&t=1796885788",
    "date": "2026-12-10 15:52:49",
-   "views": "61",
+   "views": "62",
    "duration": "2:00",
    "url": "https://vod.afreecatv.com/player/214916821",
    "keywords": [
@@ -1876,7 +1908,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261210_45201263_1_r&column=2&t=1796875610",
    "date": "2026-12-10 13:05:37",
-   "views": "310",
+   "views": "311",
    "duration": "1:44",
    "url": "https://vod.afreecatv.com/player/214909445",
    "keywords": [
@@ -1902,7 +1934,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261210_45201241_1_r&column=2&t=1796875425",
    "date": "2026-12-10 13:01:19",
-   "views": "300",
+   "views": "301",
    "duration": "1:30",
    "url": "https://vod.afreecatv.com/player/214909293",
    "keywords": [
