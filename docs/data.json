@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10 15:50",
+ "updated_at": "2026-12-10 15:55",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,12 +8,12 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-10 14:28:15",
+   "newest": "2026-12-10 15:52:49",
    "backfill_days": 7,
    "last_rescan": "2026-12-10 15:00:50"
   },
   "도끼|CATCH": {
-   "newest": "2026-12-09 23:59:07",
+   "newest": "2026-12-10 15:53:52",
    "backfill_days": 7,
    "last_rescan": "2026-12-10 15:00:50"
   },
@@ -1337,9 +1337,67 @@
     "용사가 던전 클리어 못하게 막는 게임"
    ],
    "checked": "2026-12-10 15:50:29"
+  },
+  "299207059": {
+   "titles": [
+    "카페 털어보자삐"
+   ],
+   "checked": "2026-12-10 15:55:25"
   }
  },
  "items": [
+  {
+   "id": "214916901",
+   "type": "CATCH",
+   "title": "양도끼의 유학 쇼츠 보는 힌콕 반응",
+   "streamer_id": "suuma121212",
+   "streamer_nick": "빙코크요",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261210/887/716260f5-5059-4166-83ce-b6a4491cca92/22291887_r.jpg",
+   "date": "2026-12-10 15:53:52",
+   "views": "0",
+   "duration": "1:00",
+   "url": "https://vod.afreecatv.com/player/214916901",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "hinqocorv"
+   ],
+   "origin_nick": "힌콕",
+   "org_title_no": "",
+   "org_timestamp": "1796885632",
+   "broad_no": "299207059",
+   "b_title": "양도끼의 유학 쇼츠 보는 힌콕 반응",
+   "title_history": [],
+   "broad_title": "카페 털어보자삐",
+   "unedited": false
+  },
+  {
+   "id": "214916821",
+   "type": "CLIP",
+   "title": "도끼 : 영국은 영어써요? / 콕 : 어? 도끼가... 이런 느낌인가?",
+   "streamer_id": "oneteps9",
+   "streamer_nick": "하이라잇생구",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261210/953/200347ca-570c-4ed0-9c8d-ebd6b350c15c/45202953_r.jpg",
+   "date": "2026-12-10 15:52:49",
+   "views": "2",
+   "duration": "2:00",
+   "url": "https://vod.afreecatv.com/player/214916821",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "hinqocorv"
+   ],
+   "origin_nick": "힌콕",
+   "org_title_no": "",
+   "org_timestamp": "1796885569",
+   "broad_no": "299207059",
+   "b_title": "도끼 : 영국은 영어써요? / 콕 : 어? 도끼가... 이런 느낌인가?",
+   "title_history": [],
+   "broad_title": "카페 털어보자삐",
+   "unedited": false
+  },
   {
    "id": "214909445",
    "type": "CLIP",
@@ -1348,7 +1406,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261210_45201263_1_r&column=2&t=1796875610",
    "date": "2026-12-10 13:05:37",
-   "views": "174",
+   "views": "178",
    "duration": "1:44",
    "url": "https://vod.afreecatv.com/player/214909445",
    "keywords": [
@@ -1374,7 +1432,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261210_45201241_1_r&column=2&t=1796875425",
    "date": "2026-12-10 13:01:19",
-   "views": "150",
+   "views": "160",
    "duration": "1:30",
    "url": "https://vod.afreecatv.com/player/214909293",
    "keywords": [
