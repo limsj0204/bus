@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11 18:30",
+ "updated_at": "2026-12-11 18:35",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,12 +8,12 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-11 18:30:01",
+   "newest": "2026-12-11 18:32:10",
    "backfill_days": 7,
    "last_rescan": "2026-12-11 18:00:59"
   },
   "도끼|CATCH": {
-   "newest": "2026-12-11 18:19:16",
+   "newest": "2026-12-11 18:32:23",
    "backfill_days": 7,
    "last_rescan": "2026-12-11 18:00:59"
   },
@@ -23,7 +23,7 @@
    "last_rescan": "2026-12-11 18:00:59"
   },
   "단코한끼|CATCH": {
-   "newest": "2026-12-11 18:19:16",
+   "newest": "2026-12-11 18:32:23",
    "backfill_days": 7,
    "last_rescan": "2026-12-11 18:00:59"
   },
@@ -1400,6 +1400,32 @@
  },
  "items": [
   {
+   "id": "215016401",
+   "type": "CLIP",
+   "title": "[마로니] VS 양도끼 - 소 젖 짜기 윷놀이 3번째 판 하이라이트",
+   "streamer_id": "kty724",
+   "streamer_nick": "소세지빵사와",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261211_265_e38881f4-d7d5-4a18-9dcb-0e3944594a83_45227265_r&column=2&t=1796981660",
+   "date": "2026-12-11 18:32:10",
+   "views": "1",
+   "duration": "3:25",
+   "url": "https://vod.afreecatv.com/player/215016401",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "marronie"
+   ],
+   "origin_nick": "마로니!",
+   "org_title_no": "",
+   "org_timestamp": "1796981530",
+   "broad_no": "299232709",
+   "b_title": "[마로니] VS 양도끼 - 소 젖 짜기 윷놀이 3번째 판 하이라이트",
+   "title_history": [],
+   "broad_title": "마로니x양도끼 소젖짜기 대결",
+   "unedited": false
+  },
+  {
    "id": "215010103",
    "type": "CLIP",
    "title": "운전면허 필기 턱걸이 합격한 양도끼 천양 반응",
@@ -1407,7 +1433,7 @@
    "streamer_nick": "라트",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261211_913_2a691b31-2b3f-4351-bc8d-c09ad95f6d76_45225913_r&column=2&t=1796976682",
    "date": "2026-12-11 17:05:34",
-   "views": "22",
+   "views": "23",
    "duration": "0:37",
    "url": "https://vod.afreecatv.com/player/215010103",
    "keywords": [
@@ -1433,7 +1459,7 @@
    "streamer_nick": "찌닝♬",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261211_22306229_1_r&column=2&t=1796948437",
    "date": "2026-12-11 09:19:27",
-   "views": "35",
+   "views": "38",
    "duration": "0:35",
    "url": "https://vod.afreecatv.com/player/214991445",
    "keywords": [
@@ -1459,7 +1485,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261211_45221197_1_r&column=2&t=1796943281",
    "date": "2026-12-11 07:54:12",
-   "views": "39",
+   "views": "40",
    "duration": "3:25",
    "url": "https://vod.afreecatv.com/player/214989161",
    "keywords": [
@@ -1485,7 +1511,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261211_45221195_1_r&column=2&t=1796943267",
    "date": "2026-12-11 07:53:41",
-   "views": "46",
+   "views": "47",
    "duration": "2:03",
    "url": "https://vod.afreecatv.com/player/214989153",
    "keywords": [
@@ -1667,7 +1693,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1210/17/thumb/1796891190216388_R_7.jpg",
    "date": "2026-12-10 17:01:28",
-   "views": "1302",
+   "views": "1315",
    "duration": "0:50",
    "url": "https://vod.afreecatv.com/player/214920795",
    "keywords": [
@@ -1979,7 +2005,7 @@
    "streamer_nick": "하이라잇생구",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261210_177_2f5f0169-16a9-46d6-87f1-5683d0a90f61_45203177_r&column=2&t=1796886535",
    "date": "2026-12-10 16:06:29",
-   "views": "330",
+   "views": "331",
    "duration": "1:24",
    "url": "https://vod.afreecatv.com/player/214917751",
    "keywords": [
