@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11 20:10",
+ "updated_at": "2026-12-11 20:15",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-11 20:09:52",
+   "newest": "2026-12-11 20:13:58",
    "backfill_days": 7,
    "last_rescan": "2026-12-11 18:00:59"
   },
@@ -18,7 +18,7 @@
    "last_rescan": "2026-12-11 18:00:59"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-11 20:09:52",
+   "newest": "2026-12-11 20:13:58",
    "backfill_days": 7,
    "last_rescan": "2026-12-11 18:00:59"
   },
@@ -1408,7 +1408,7 @@
    "streamer_nick": "소세지빵사와",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261211_265_e38881f4-d7d5-4a18-9dcb-0e3944594a83_45227265_r&column=2&t=1796981660",
    "date": "2026-12-11 18:32:10",
-   "views": "8",
+   "views": "10",
    "duration": "3:25",
    "url": "https://vod.afreecatv.com/player/215016401",
    "keywords": [
@@ -1616,7 +1616,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261210/879/a98f9e27-f4f8-455d-a80e-37921c1dfd24/45209879_r.jpg",
    "date": "2026-12-10 21:06:39",
-   "views": "372",
+   "views": "374",
    "duration": "2:00",
    "url": "https://vod.afreecatv.com/player/214941829",
    "keywords": [
@@ -1694,7 +1694,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1210/17/thumb/1796891190216388_R_7.jpg",
    "date": "2026-12-10 17:01:28",
-   "views": "1433",
+   "views": "1434",
    "duration": "0:50",
    "url": "https://vod.afreecatv.com/player/214920795",
    "keywords": [
@@ -1746,7 +1746,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261210/799/4e322f24-c424-4245-8fba-4d91b9fd0083/45203799_r.jpg",
    "date": "2026-12-10 16:57:26",
-   "views": "150",
+   "views": "151",
    "duration": "0:47",
    "url": "https://vod.afreecatv.com/player/214920557",
    "keywords": [
