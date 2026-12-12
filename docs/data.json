@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12 18:50",
+ "updated_at": "2026-12-12 18:55",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,22 +8,22 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-12 18:49:43",
+   "newest": "2026-12-12 18:54:47",
    "backfill_days": 7,
    "last_rescan": "2026-12-12 18:00:40"
   },
   "도끼|CATCH": {
-   "newest": "2026-12-11 22:02:11",
+   "newest": "2026-12-12 18:52:30",
    "backfill_days": 7,
    "last_rescan": "2026-12-12 18:00:40"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-12 18:49:43",
+   "newest": "2026-12-12 18:54:47",
    "backfill_days": 7,
    "last_rescan": "2026-12-12 18:00:40"
   },
   "단코한끼|CATCH": {
-   "newest": "2026-12-12 15:49:41",
+   "newest": "2026-12-12 18:52:42",
    "backfill_days": 7,
    "last_rescan": "2026-12-12 18:00:40"
   },
@@ -1433,9 +1433,41 @@
     "요즘 유행하는 동의게임 후속 로딩게임 🔥"
    ],
    "checked": "2026-12-12 18:30:33"
+  },
+  "299262043": {
+   "titles": [
+    "와우동 첫 20인 레이드 가는 작고 귀여운 냉기법사 한마리 !surfshark [이브닛]"
+   ],
+   "checked": "2026-12-12 18:55:19"
   }
  },
  "items": [
+  {
+   "id": "215115965",
+   "type": "CLIP",
+   "title": "코렛트는 억와를 즐기고 있다는 도끼 / 한결 반응 ㅋㅋㅋㅋㅋ",
+   "streamer_id": "oneteps9",
+   "streamer_nick": "하이라잇생구",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261212_619_d2edcf0e-fed9-46db-b6cb-07c9ee504170_45253619_r&column=2&t=1797069281",
+   "date": "2026-12-12 18:52:51",
+   "views": "4",
+   "duration": "1:34",
+   "url": "https://vod.afreecatv.com/player/215115965",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "kaksjak0730"
+   ],
+   "origin_nick": "한결___",
+   "org_title_no": "",
+   "org_timestamp": "1797069171",
+   "broad_no": "299262043",
+   "b_title": "코렛트는 억와를 즐기고 있다는 도끼 / 한결 반응 ㅋㅋㅋㅋㅋ",
+   "title_history": [],
+   "broad_title": "와우동 첫 20인 레이드 가는 작고 귀여운 냉기법사 한마리 !surfshark [이브닛]",
+   "unedited": false
+  },
   {
    "id": "215113555",
    "type": "CLIP",
@@ -1444,7 +1476,7 @@
    "streamer_nick": "찌닝♬",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261212/913/7faaeb55-5cbc-4628-8021-09bcf62d8bfe/45252913_r.jpg",
    "date": "2026-12-12 18:27:13",
-   "views": "6",
+   "views": "8",
    "duration": "0:46",
    "url": "https://vod.afreecatv.com/player/215113555",
    "keywords": [
@@ -1470,7 +1502,7 @@
    "streamer_nick": "찌닝♬",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261212/655/c227e9ec-a8c4-4d30-a33e-e293b2b98009/45252655_r.jpg",
    "date": "2026-12-12 18:14:59",
-   "views": "10",
+   "views": "12",
    "duration": "0:50",
    "url": "https://vod.afreecatv.com/player/215112573",
    "keywords": [
@@ -1496,7 +1528,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261212/163/f0a5735d-2776-4542-bdc6-70409d75fa1f/45251163_r.jpg",
    "date": "2026-12-12 17:05:07",
-   "views": "56",
+   "views": "59",
    "duration": "1:46",
    "url": "https://vod.afreecatv.com/player/215107037",
    "keywords": [
@@ -1522,7 +1554,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261212/807/d4d51495-4553-4936-9383-34849a2280bf/45250807_r.jpg",
    "date": "2026-12-12 16:50:26",
-   "views": "64",
+   "views": "67",
    "duration": "0:40",
    "url": "https://vod.afreecatv.com/player/215105885",
    "keywords": [
@@ -1990,7 +2022,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1210/17/thumb/1796891190216388_R_7.jpg",
    "date": "2026-12-10 17:01:28",
-   "views": "2775",
+   "views": "2779",
    "duration": "0:50",
    "url": "https://vod.afreecatv.com/player/214920795",
    "keywords": [
