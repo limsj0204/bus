@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12 21:45",
+ "updated_at": "2026-12-12 21:50",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-12 21:40:29",
+   "newest": "2026-12-12 21:46:54",
    "backfill_days": 7,
    "last_rescan": "2026-12-12 21:00:44"
   },
@@ -1434,7 +1434,7 @@
    "titles": [
     "요즘 유행하는 동의게임 후속 로딩게임 🔥"
    ],
-   "checked": "2026-12-12 21:15:27"
+   "checked": "2026-12-12 21:50:26"
   },
   "299262043": {
    "titles": [
@@ -1448,9 +1448,41 @@
     "[머독] 착하게 살기 2일차"
    ],
    "checked": "2026-12-12 21:45:24"
+  },
+  "299262639": {
+   "titles": [
+    "배가 아프다"
+   ],
+   "checked": "2026-12-12 21:50:26"
   }
  },
  "items": [
+  {
+   "id": "215134977",
+   "type": "CLIP",
+   "title": "양도끼 : 영국도 영어 쓰나요? / 뢴트님 반응",
+   "streamer_id": "kifeel3077",
+   "streamer_nick": "먹물오징어_5",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261212/807/405d293d-1d75-4795-b9fe-dcf671fc1bd8/45259807_r.jpg",
+   "date": "2026-12-12 21:46:54",
+   "views": "2",
+   "duration": "1:02",
+   "url": "https://vod.afreecatv.com/player/215134977",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "jey422"
+   ],
+   "origin_nick": "뢴트게늄",
+   "org_title_no": "215135303",
+   "org_timestamp": "1797079614",
+   "broad_no": "299262639",
+   "b_title": "양도끼 : 영국도 영어 쓰나요? / 뢴트님 반응",
+   "title_history": [],
+   "broad_title": "배가 아프다",
+   "unedited": false
+  },
   {
    "id": "215134635",
    "type": "CATCH",
@@ -1459,7 +1491,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261212/915/8722706d-ff92-45fa-9b66-8c064ab6a3ed/22334915_r.jpg",
    "date": "2026-12-12 21:43:56",
-   "views": "0",
+   "views": "4",
    "duration": "0:15",
    "url": "https://vod.afreecatv.com/player/215134635",
    "keywords": [
@@ -1745,7 +1777,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1212/04/thumb/1797016142834986_R_7.jpg",
    "date": "2026-12-11 22:02:11",
-   "views": "249",
+   "views": "252",
    "duration": "0:32",
    "url": "https://vod.afreecatv.com/player/215036325",
    "keywords": [
@@ -2057,7 +2089,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1210/17/thumb/1796891190216388_R_7.jpg",
    "date": "2026-12-10 17:01:28",
-   "views": "2821",
+   "views": "2823",
    "duration": "0:50",
    "url": "https://vod.afreecatv.com/player/214920795",
    "keywords": [
