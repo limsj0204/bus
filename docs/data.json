@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12 18:10",
+ "updated_at": "2026-12-12 18:15",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-12 17:34:18",
+   "newest": "2026-12-12 18:14:59",
    "backfill_days": 7,
    "last_rescan": "2026-12-12 18:00:40"
   },
@@ -1412,7 +1412,7 @@
     "루이봤보고 동의게임신작 로딩게임하기",
     "동의게임 제작사의 신작 로딩게임?!?!?!?"
    ],
-   "checked": "2026-12-12 17:40:24"
+   "checked": "2026-12-12 18:15:29"
   },
   "299256369": {
    "titles": [
@@ -1426,10 +1426,42 @@
     "천미인 뽀린걸 공개날",
     "8시) 와우동 첫 하이잘 20인 레이드 출격"
    ],
-   "checked": "2026-12-12 17:45:22"
+   "checked": "2026-12-12 18:15:29"
+  },
+  "299258887": {
+   "titles": [
+    "요즘 유행하는 동의게임 후속 로딩게임 🔥"
+   ],
+   "checked": "2026-12-12 18:15:29"
   }
  },
  "items": [
+  {
+   "id": "215112573",
+   "type": "CLIP",
+   "title": "🍀 운전면허 필기 합격하고 점수 공개하는 양도끼 / 구슬요 반응",
+   "streamer_id": "hwj3282",
+   "streamer_nick": "찌닝♬",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261212/655/c227e9ec-a8c4-4d30-a33e-e293b2b98009/45252655_r.jpg",
+   "date": "2026-12-12 18:14:59",
+   "views": "0",
+   "duration": "0:50",
+   "url": "https://vod.afreecatv.com/player/215112573",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "beadyo97"
+   ],
+   "origin_nick": "구슬요",
+   "org_title_no": "",
+   "org_timestamp": "1797066899",
+   "broad_no": "299258887",
+   "b_title": "🍀 운전면허 필기 합격하고 점수 공개하는 양도끼 / 구슬요 반응",
+   "title_history": [],
+   "broad_title": "요즘 유행하는 동의게임 후속 로딩게임 🔥",
+   "unedited": false
+  },
   {
    "id": "215107037",
    "type": "CLIP",
@@ -1438,7 +1470,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261212/163/f0a5735d-2776-4542-bdc6-70409d75fa1f/45251163_r.jpg",
    "date": "2026-12-12 17:05:07",
-   "views": "36",
+   "views": "38",
    "duration": "1:46",
    "url": "https://vod.afreecatv.com/player/215107037",
    "keywords": [
@@ -1464,7 +1496,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261212/807/d4d51495-4553-4936-9383-34849a2280bf/45250807_r.jpg",
    "date": "2026-12-12 16:50:26",
-   "views": "40",
+   "views": "41",
    "duration": "0:40",
    "url": "https://vod.afreecatv.com/player/215105885",
    "keywords": [
@@ -1490,7 +1522,7 @@
    "streamer_nick": "주장._.",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261212/527/9a34cdfb-2d05-4ad0-bc05-716a8b296bdc/45249527_r.jpg",
    "date": "2026-12-12 15:52:22",
-   "views": "32",
+   "views": "33",
    "duration": "2:16",
    "url": "https://vod.afreecatv.com/player/215101549",
    "keywords": [
@@ -1932,7 +1964,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1210/17/thumb/1796891190216388_R_7.jpg",
    "date": "2026-12-10 17:01:28",
-   "views": "2760",
+   "views": "2763",
    "duration": "0:50",
    "url": "https://vod.afreecatv.com/player/214920795",
    "keywords": [
@@ -2634,7 +2666,7 @@
    "streamer_nick": "드높이denope",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261209_22278143_1_r",
    "date": "2026-12-09 19:25:36",
-   "views": "190",
+   "views": "191",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/214842895",
    "keywords": [
@@ -2660,7 +2692,7 @@
    "streamer_nick": "드높이denope",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261209_22278137_1_r",
    "date": "2026-12-09 19:24:37",
-   "views": "282",
+   "views": "283",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/214842807",
    "keywords": [
