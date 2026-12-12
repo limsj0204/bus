@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12 21:40",
+ "updated_at": "2026-12-12 21:45",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,17 +8,17 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-12 21:22:28",
+   "newest": "2026-12-12 21:40:29",
    "backfill_days": 7,
    "last_rescan": "2026-12-12 21:00:44"
   },
   "도끼|CATCH": {
-   "newest": "2026-12-12 20:46:07",
+   "newest": "2026-12-12 21:43:56",
    "backfill_days": 7,
    "last_rescan": "2026-12-12 21:00:44"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-12 21:22:28",
+   "newest": "2026-12-12 21:40:29",
    "backfill_days": 7,
    "last_rescan": "2026-12-12 21:00:44"
   },
@@ -1442,9 +1442,41 @@
     "와케스 와우동 첫 20인 레이드 가는 작고 귀여운 냉기법사 한마리 !surfshark [이브닛]"
    ],
    "checked": "2026-12-12 21:35:20"
+  },
+  "299266143": {
+   "titles": [
+    "[머독] 착하게 살기 2일차"
+   ],
+   "checked": "2026-12-12 21:45:24"
   }
  },
  "items": [
+  {
+   "id": "215134635",
+   "type": "CATCH",
+   "title": "미르가 검 강화게임(Forge tax) 잘 하는지 궁금한 머독(.w양도끼)",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261212/915/8722706d-ff92-45fa-9b66-8c064ab6a3ed/22334915_r.jpg",
+   "date": "2026-12-12 21:43:56",
+   "views": "0",
+   "duration": "0:15",
+   "url": "https://vod.afreecatv.com/player/215134635",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "spbabobj"
+   ],
+   "origin_nick": "머독",
+   "org_title_no": "",
+   "org_timestamp": "1797079436",
+   "broad_no": "299266143",
+   "b_title": "미르가 검 강화게임(Forge tax) 잘 하는지 궁금한 머독(.w양도끼)",
+   "title_history": [],
+   "broad_title": "[머독] 착하게 살기 2일차",
+   "unedited": false
+  },
   {
    "id": "215115965",
    "type": "CLIP",
@@ -2025,7 +2057,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1210/17/thumb/1796891190216388_R_7.jpg",
    "date": "2026-12-10 17:01:28",
-   "views": "2818",
+   "views": "2821",
    "duration": "0:50",
    "url": "https://vod.afreecatv.com/player/214920795",
    "keywords": [
