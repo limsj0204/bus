@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12 20:45",
+ "updated_at": "2026-12-12 20:50",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,22 +8,22 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-12 20:45:04",
+   "newest": "2026-12-12 20:49:10",
    "backfill_days": 7,
    "last_rescan": "2026-12-12 18:00:40"
   },
   "도끼|CATCH": {
-   "newest": "2026-12-12 20:39:57",
+   "newest": "2026-12-12 20:46:07",
    "backfill_days": 7,
    "last_rescan": "2026-12-12 18:00:40"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-12 20:45:04",
+   "newest": "2026-12-12 20:49:10",
    "backfill_days": 7,
    "last_rescan": "2026-12-12 18:00:40"
   },
   "단코한끼|CATCH": {
-   "newest": "2026-12-12 20:40:39",
+   "newest": "2026-12-12 20:46:07",
    "backfill_days": 7,
    "last_rescan": "2026-12-12 18:00:40"
   },
@@ -1418,9 +1418,10 @@
    "titles": [
     "4시 메이플쇼케이스 보고 직업정하쟈",
     "메이플쇼케이스 제대로본적 처음 ;ㅅ; 보고 직업정하쟈",
-    "쇼케보고 다른직업체험하기"
+    "쇼케보고 다른직업체험하기",
+    "쇼케보고 테섭에서 다른직업체험하기"
    ],
-   "checked": "2026-12-12 20:15:33"
+   "checked": "2026-12-12 20:50:25"
   },
   "299257801": {
    "titles": [
@@ -1597,7 +1598,7 @@
    "broad_no": "299256369",
    "b_title": "[민결희] 택시기사님한테 차 추천 받은 양도끼 / 민결희 반응",
    "title_history": [],
-   "broad_title": "쇼케보고 다른직업체험하기",
+   "broad_title": "쇼케보고 테섭에서 다른직업체험하기",
    "unedited": false
   },
   {
@@ -1790,7 +1791,7 @@
    "streamer_nick": "찌닝♬",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261211_22306229_1_r&column=2&t=1796948437",
    "date": "2026-12-11 09:19:27",
-   "views": "289",
+   "views": "290",
    "duration": "0:35",
    "url": "https://vod.afreecatv.com/player/214991445",
    "keywords": [
@@ -2024,7 +2025,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1210/17/thumb/1796891190216388_R_7.jpg",
    "date": "2026-12-10 17:01:28",
-   "views": "2799",
+   "views": "2801",
    "duration": "0:50",
    "url": "https://vod.afreecatv.com/player/214920795",
    "keywords": [
