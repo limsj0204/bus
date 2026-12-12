@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12 17:05",
+ "updated_at": "2026-12-12 17:10",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-12 16:50:26",
+   "newest": "2026-12-12 17:05:07",
    "backfill_days": 7,
    "last_rescan": "2026-12-12 15:00:39"
   },
@@ -1425,10 +1425,36 @@
    "titles": [
     "천미인 뽀린걸 공개날"
    ],
-   "checked": "2026-12-12 16:55:28"
+   "checked": "2026-12-12 17:10:27"
   }
  },
  "items": [
+  {
+   "id": "215107037",
+   "type": "CLIP",
+   "title": "양도끼 밥 먹는거도 느릴거같다는 천양 보는 양도끼 / 천양 반응",
+   "streamer_id": "crew124",
+   "streamer_nick": "펠레르",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261212/163/f0a5735d-2776-4542-bdc6-70409d75fa1f/45251163_r.jpg",
+   "date": "2026-12-12 17:05:07",
+   "views": "2",
+   "duration": "1:46",
+   "url": "https://vod.afreecatv.com/player/215107037",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "243000"
+   ],
+   "origin_nick": "천양",
+   "org_title_no": "",
+   "org_timestamp": "1797062707",
+   "broad_no": "299257801",
+   "b_title": "양도끼 밥 먹는거도 느릴거같다는 천양 보는 양도끼 / 천양 반응",
+   "title_history": [],
+   "broad_title": "천미인 뽀린걸 공개날",
+   "unedited": false
+  },
   {
    "id": "215105885",
    "type": "CLIP",
@@ -1437,7 +1463,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261212/807/d4d51495-4553-4936-9383-34849a2280bf/45250807_r.jpg",
    "date": "2026-12-12 16:50:26",
-   "views": "5",
+   "views": "8",
    "duration": "0:40",
    "url": "https://vod.afreecatv.com/player/215105885",
    "keywords": [
@@ -1463,7 +1489,7 @@
    "streamer_nick": "주장._.",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261212/527/9a34cdfb-2d05-4ad0-bc05-716a8b296bdc/45249527_r.jpg",
    "date": "2026-12-12 15:52:22",
-   "views": "18",
+   "views": "19",
    "duration": "2:16",
    "url": "https://vod.afreecatv.com/player/215101549",
    "keywords": [
@@ -1567,7 +1593,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261212_45244927_1_r&column=2&t=1797037367",
    "date": "2026-12-12 10:01:13",
-   "views": "183",
+   "views": "184",
    "duration": "1:26",
    "url": "https://vod.afreecatv.com/player/215084051",
    "keywords": [
@@ -1593,7 +1619,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1212/04/thumb/1797016142834986_R_7.jpg",
    "date": "2026-12-11 22:02:11",
-   "views": "221",
+   "views": "222",
    "duration": "0:32",
    "url": "https://vod.afreecatv.com/player/215036325",
    "keywords": [
@@ -1671,7 +1697,7 @@
    "streamer_nick": "찌닝♬",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261211_22306229_1_r&column=2&t=1796948437",
    "date": "2026-12-11 09:19:27",
-   "views": "276",
+   "views": "278",
    "duration": "0:35",
    "url": "https://vod.afreecatv.com/player/214991445",
    "keywords": [
@@ -1905,7 +1931,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1210/17/thumb/1796891190216388_R_7.jpg",
    "date": "2026-12-10 17:01:28",
-   "views": "2721",
+   "views": "2725",
    "duration": "0:50",
    "url": "https://vod.afreecatv.com/player/214920795",
    "keywords": [
