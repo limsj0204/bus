@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12 15:30",
+ "updated_at": "2026-12-12 15:35",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-12 15:01:41",
+   "newest": "2026-12-12 15:34:51",
    "backfill_days": 7,
    "last_rescan": "2026-12-12 15:00:39"
   },
@@ -1411,10 +1411,36 @@
    "titles": [
     "루이봤보고 동의게임신작 로딩게임하기"
    ],
-   "checked": "2026-12-12 15:05:18"
+   "checked": "2026-12-12 15:35:20"
   }
  },
  "items": [
+  {
+   "id": "215100227",
+   "type": "CLIP",
+   "title": "면허 필기시험 불합격한 양도끼 / 해루석 반응",
+   "streamer_id": "nmoonjw0820",
+   "streamer_nick": "척화비",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261212/107/75383b40-cce9-4481-a539-a903596d5afd/45249107_r.jpg",
+   "date": "2026-12-12 15:34:51",
+   "views": "0",
+   "duration": "1:27",
+   "url": "https://vod.afreecatv.com/player/215100227",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "sangsoak"
+   ],
+   "origin_nick": "루석_",
+   "org_title_no": "",
+   "org_timestamp": "1797057291",
+   "broad_no": "299257759",
+   "b_title": "면허 필기시험 불합격한 양도끼 / 해루석 반응",
+   "title_history": [],
+   "broad_title": "루이봤보고 동의게임신작 로딩게임하기",
+   "unedited": false
+  },
   {
    "id": "215097983",
    "type": "CLIP",
@@ -1423,7 +1449,7 @@
    "streamer_nick": "척화비",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261212/559/becb9e50-b110-4d2c-9fee-348da23d5564/45248559_r.jpg",
    "date": "2026-12-12 15:01:41",
-   "views": "5",
+   "views": "6",
    "duration": "1:40",
    "url": "https://vod.afreecatv.com/player/215097983",
    "keywords": [
@@ -1501,7 +1527,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1212/04/thumb/1797016142834986_R_7.jpg",
    "date": "2026-12-11 22:02:11",
-   "views": "203",
+   "views": "204",
    "duration": "0:32",
    "url": "https://vod.afreecatv.com/player/215036325",
    "keywords": [
@@ -1579,7 +1605,7 @@
    "streamer_nick": "찌닝♬",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261211_22306229_1_r&column=2&t=1796948437",
    "date": "2026-12-11 09:19:27",
-   "views": "250",
+   "views": "252",
    "duration": "0:35",
    "url": "https://vod.afreecatv.com/player/214991445",
    "keywords": [
@@ -1709,7 +1735,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261211_45220593_1_r",
    "date": "2026-12-11 05:59:26",
-   "views": "66",
+   "views": "67",
    "duration": "1:29",
    "url": "https://vod.afreecatv.com/player/214985821",
    "keywords": [
@@ -1813,7 +1839,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1210/17/thumb/1796891190216388_R_7.jpg",
    "date": "2026-12-10 17:01:28",
-   "views": "2664",
+   "views": "2666",
    "duration": "0:50",
    "url": "https://vod.afreecatv.com/player/214920795",
    "keywords": [
