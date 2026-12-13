@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13 23:25",
+ "updated_at": "2026-12-13 23:30",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-13 23:17:01",
+   "newest": "2026-12-13 23:30:03",
    "backfill_days": 7,
    "last_rescan": "2026-12-13 21:00:40"
   },
@@ -18,7 +18,7 @@
    "last_rescan": "2026-12-13 21:00:40"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-13 23:17:01",
+   "newest": "2026-12-13 23:29:12",
    "backfill_days": 7,
    "last_rescan": "2026-12-13 21:00:40"
   },
@@ -1500,9 +1500,41 @@
     "결창서버 1등 50 2등 30 3등 20만원 파트너지원금"
    ],
    "checked": "2026-12-13 21:55:22"
+  },
+  "299287577": {
+   "titles": [
+    "(뉴걸) 쇼케이스 후기  한정굿즈 많은관심부탁드립니다!"
+   ],
+   "checked": "2026-12-13 23:30:33"
   }
  },
  "items": [
+  {
+   "id": "215241553",
+   "type": "CLIP",
+   "title": "타요랑 인터뷰하는 뽀린걸 뉴아바타 쇼케이스 구경하고 가는 양도끼 / 뽀린걸 반응",
+   "streamer_id": "crew124",
+   "streamer_nick": "펠레르",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261213/445/7f57a79c-49dd-440c-ade5-deb3edd5ac2e/45290445_r.jpg",
+   "date": "2026-12-13 23:30:03",
+   "views": "0",
+   "duration": "2:10",
+   "url": "https://vod.afreecatv.com/player/215241553",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "bboringirl"
+   ],
+   "origin_nick": "뽀린걸",
+   "org_title_no": "",
+   "org_timestamp": "1797172203",
+   "broad_no": "299287577",
+   "b_title": "타요랑 인터뷰하는 뽀린걸 뉴아바타 쇼케이스 구경하고 가는 양도끼 / 뽀린걸 반응",
+   "title_history": [],
+   "broad_title": "(뉴걸) 쇼케이스 후기  한정굿즈 많은관심부탁드립니다!",
+   "unedited": false
+  },
   {
    "id": "215201277",
    "type": "CLIP",
@@ -1511,7 +1543,7 @@
    "streamer_nick": "헤켄",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261213/033/a401c0a2-a0ef-4991-bb03-bab79cdaefe8/45278033_r.jpg",
    "date": "2026-12-13 16:11:38",
-   "views": "151",
+   "views": "152",
    "duration": "0:54",
    "url": "https://vod.afreecatv.com/player/215201277",
    "keywords": [
@@ -1615,7 +1647,7 @@
    "streamer_nick": "소세지빵._.",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1213/16/thumb/1797145411247187_R_7.jpg",
    "date": "2026-12-13 16:00:10",
-   "views": "381",
+   "views": "387",
    "duration": "0:45",
    "url": "https://vod.afreecatv.com/player/215200521",
    "keywords": [
@@ -1641,7 +1673,7 @@
    "streamer_nick": "메론사이다",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261213/649/848fe693-378a-4970-b046-ed7e2f2545e0/45277649_r.jpg",
    "date": "2026-12-13 15:48:25",
-   "views": "47",
+   "views": "49",
    "duration": "3:11",
    "url": "https://vod.afreecatv.com/player/215199731",
    "keywords": [
@@ -1719,7 +1751,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261213_571_549354c9-b79e-45ee-a5e1-47afd54b3ee7_45277571_r&column=2&t=1797144350",
    "date": "2026-12-13 15:45:10",
-   "views": "120",
+   "views": "121",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/215199503",
    "keywords": [
@@ -1875,7 +1907,7 @@
    "streamer_nick": "자연스러워따",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261213_45272913_1_r",
    "date": "2026-12-13 08:04:39",
-   "views": "341",
+   "views": "342",
    "duration": "1:28",
    "url": "https://vod.afreecatv.com/player/215180495",
    "keywords": [
@@ -1979,7 +2011,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261212/915/8722706d-ff92-45fa-9b66-8c064ab6a3ed/22334915_r.jpg",
    "date": "2026-12-12 21:43:56",
-   "views": "171",
+   "views": "173",
    "duration": "0:15",
    "url": "https://vod.afreecatv.com/player/215134635",
    "keywords": [
