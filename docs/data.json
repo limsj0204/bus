@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13 15:40",
+ "updated_at": "2026-12-13 15:45",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-13 15:32:45",
+   "newest": "2026-12-13 15:43:42",
    "backfill_days": 7,
    "last_rescan": "2026-12-13 15:00:49"
   },
@@ -1461,7 +1461,7 @@
    "titles": [
     "20261210 갓오브워 4일차 엔딩까지"
    ],
-   "checked": "2026-12-13 15:15:25"
+   "checked": "2026-12-13 15:45:25"
   },
   "299281751": {
    "titles": [
@@ -1474,9 +1474,41 @@
     "[아이딜] 내일 월요일"
    ],
    "checked": "2026-12-13 15:35:19"
+  },
+  "299280067": {
+   "titles": [
+    "16시) 하이퍼드섭 오픈런"
+   ],
+   "checked": "2026-12-13 15:45:25"
   }
  },
  "items": [
+  {
+   "id": "215199411",
+   "type": "CLIP",
+   "title": "금자에게 바지 통제 당한 로니와 목격한 도끼 관련해서 썰 푸는 제갈금자 1",
+   "streamer_id": "donkis",
+   "streamer_nick": "메론사이다",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261213/549/93356093-b9f5-4d56-b5c9-10c1ab519ad9/45277549_r.jpg",
+   "date": "2026-12-13 15:43:42",
+   "views": "1",
+   "duration": "3:07",
+   "url": "https://vod.afreecatv.com/player/215199411",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "dlsn9911"
+   ],
+   "origin_nick": "제갈금자",
+   "org_title_no": "",
+   "org_timestamp": "1797144222",
+   "broad_no": "299280067",
+   "b_title": "금자에게 바지 통제 당한 로니와 목격한 도끼 관련해서 썰 푸는 제갈금자 1",
+   "title_history": [],
+   "broad_title": "16시) 하이퍼드섭 오픈런",
+   "unedited": false
+  },
   {
    "id": "215198693",
    "type": "CLIP",
@@ -1485,7 +1517,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261213/365/0c8b55aa-aa55-4463-983e-7cd33df20014/45277365_r.jpg",
    "date": "2026-12-13 15:32:45",
-   "views": "5",
+   "views": "6",
    "duration": "0:41",
    "url": "https://vod.afreecatv.com/player/215198693",
    "keywords": [
@@ -1511,7 +1543,7 @@
    "streamer_nick": "보늬모자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261213/319/6329ae1a-f1ee-4c4d-8c23-4d7e090e941c/45277319_r.jpg",
    "date": "2026-12-13 15:30:41",
-   "views": "1",
+   "views": "2",
    "duration": "2:22",
    "url": "https://vod.afreecatv.com/player/215198533",
    "keywords": [
@@ -1615,7 +1647,7 @@
    "streamer_nick": "해피356",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261213_22341783_1_r",
    "date": "2026-12-13 02:16:41",
-   "views": "356",
+   "views": "360",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/215164459",
    "keywords": [
@@ -1641,7 +1673,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261212/837/f76e04b7-cd3a-4db2-9431-800ed18db40d/45261837_r.jpg",
    "date": "2026-12-12 22:39:29",
-   "views": "1015",
+   "views": "1016",
    "duration": "1:24",
    "url": "https://vod.afreecatv.com/player/215140921",
    "keywords": [
@@ -2057,7 +2089,7 @@
    "streamer_nick": "찌닝♬",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261211_22306229_1_r&column=2&t=1796948437",
    "date": "2026-12-11 09:19:27",
-   "views": "318",
+   "views": "319",
    "duration": "0:35",
    "url": "https://vod.afreecatv.com/player/214991445",
    "keywords": [
@@ -2681,7 +2713,7 @@
    "streamer_nick": "빙코크요",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261210/887/716260f5-5059-4166-83ce-b6a4491cca92/22291887_r.jpg",
    "date": "2026-12-10 15:53:52",
-   "views": "485",
+   "views": "486",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/214916901",
    "keywords": [
