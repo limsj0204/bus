@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14 22:05",
+ "updated_at": "2026-12-14 22:10",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-14 20:29:37",
+   "newest": "2026-12-14 22:10:00",
    "backfill_days": 7,
    "last_rescan": "2026-12-14 21:00:43"
   },
@@ -1530,9 +1530,41 @@
     "마이곰이 해루석 커버곡 살짝 스포합니다"
    ],
    "checked": "2026-12-14 21:50:29"
+  },
+  "299312749": {
+   "titles": [
+    "카페글 10페이지를 보려면 시간이 얼마나 걸릴까?"
+   ],
+   "checked": "2026-12-14 22:10:25"
   }
  },
  "items": [
+  {
+   "id": "215318765",
+   "type": "CLIP",
+   "title": "양도끼님 거짓말탐지기 결과 / 해파린님 반응",
+   "streamer_id": "raplide",
+   "streamer_nick": "래플리",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261214/125/4e457003-0d9e-4a63-849e-52b9b75e5247/45309125_r.jpg",
+   "date": "2026-12-14 22:10:00",
+   "views": "0",
+   "duration": "2:48",
+   "url": "https://vod.afreecatv.com/player/215318765",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "haepalin"
+   ],
+   "origin_nick": "해파린~",
+   "org_title_no": "",
+   "org_timestamp": "1797253800",
+   "broad_no": "299312749",
+   "b_title": "양도끼님 거짓말탐지기 결과 / 해파린님 반응",
+   "title_history": [],
+   "broad_title": "카페글 10페이지를 보려면 시간이 얼마나 걸릴까?",
+   "unedited": false
+  },
   {
    "id": "215301845",
    "type": "CATCH",
@@ -1541,7 +1573,7 @@
    "streamer_nick": "지샌달",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261214/087/5e035538-761c-452d-aebd-8384623cd847/22369087_r.jpg",
    "date": "2026-12-14 19:07:34",
-   "views": "262",
+   "views": "265",
    "duration": "0:55",
    "url": "https://vod.afreecatv.com/player/215301845",
    "keywords": [
@@ -1619,7 +1651,7 @@
    "streamer_nick": "주장._.",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261214_45298331_1_r",
    "date": "2026-12-14 08:52:03",
-   "views": "209",
+   "views": "210",
    "duration": "0:41",
    "url": "https://vod.afreecatv.com/player/215273559",
    "keywords": [
@@ -1697,7 +1729,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261213_445_7f57a79c-49dd-440c-ade5-deb3edd5ac2e_45290445_r&column=2&t=1797172300",
    "date": "2026-12-13 23:30:03",
-   "views": "158",
+   "views": "159",
    "duration": "2:10",
    "url": "https://vod.afreecatv.com/player/215241553",
    "keywords": [
@@ -1827,7 +1859,7 @@
    "streamer_nick": "소세지빵._.",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1213/16/thumb/1797145411247187_R_7.jpg",
    "date": "2026-12-13 16:00:10",
-   "views": "3277",
+   "views": "3293",
    "duration": "0:45",
    "url": "https://vod.afreecatv.com/player/215200521",
    "keywords": [
