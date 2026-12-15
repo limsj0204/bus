@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15 16:01",
+ "updated_at": "2026-12-15 16:05",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-15 05:56:48",
+   "newest": "2026-12-15 16:04:57",
    "backfill_days": 7,
    "last_rescan": "2026-12-15 15:00:39"
   },
@@ -1557,9 +1557,67 @@
     "2시 버추얼 갈통고사 종합편 w.단즈,빅토리,제갈금자,뽀린걸,한결 [이브닛]"
    ],
    "checked": "2026-12-15 15:45:29"
+  },
+  "299324407": {
+   "titles": [
+    "17시 블루점프 신점 봅니다"
+   ],
+   "checked": "2026-12-15 16:05:28"
   }
  },
  "items": [
+  {
+   "id": "215372943",
+   "type": "CLIP",
+   "title": "로니랑 로니아버지랑 같이 먼저 운전면수하고 금자 태우겠다는 도끼 금자 반응",
+   "streamer_id": "wnsdud4206",
+   "streamer_nick": "개랑놀은자",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261215/813/cc862431-f404-4255-ac38-dac525bdadeb/45321813_r.jpg",
+   "date": "2026-12-15 16:04:57",
+   "views": "0",
+   "duration": "2:18",
+   "url": "https://vod.afreecatv.com/player/215372943",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "dlsn9911"
+   ],
+   "origin_nick": "제갈금자",
+   "org_title_no": "",
+   "org_timestamp": "1797318297",
+   "broad_no": "299324407",
+   "b_title": "로니랑 로니아버지랑 같이 먼저 운전면수하고 금자 태우겠다는 도끼 금자 반응",
+   "title_history": [],
+   "broad_title": "17시 블루점프 신점 봅니다",
+   "unedited": false
+  },
+  {
+   "id": "215372833",
+   "type": "CLIP",
+   "title": "금자에게 드라이브 데이트하자는 도끼 금자 반응",
+   "streamer_id": "wnsdud4206",
+   "streamer_nick": "개랑놀은자",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261215/783/850e3312-d8c4-4ace-b638-89c00e588c08/45321783_r.jpg",
+   "date": "2026-12-15 16:02:49",
+   "views": "1",
+   "duration": "2:17",
+   "url": "https://vod.afreecatv.com/player/215372833",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "dlsn9911"
+   ],
+   "origin_nick": "제갈금자",
+   "org_title_no": "",
+   "org_timestamp": "1797318169",
+   "broad_no": "299324407",
+   "b_title": "금자에게 드라이브 데이트하자는 도끼 금자 반응",
+   "title_history": [],
+   "broad_title": "17시 블루점프 신점 봅니다",
+   "unedited": false
+  },
   {
    "id": "215365705",
    "type": "CATCH",
@@ -1594,7 +1652,7 @@
    "streamer_nick": "하이라잇생구",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261215_22377965_1_r&column=2&t=1797275479",
    "date": "2026-12-15 03:56:27",
-   "views": "943",
+   "views": "969",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/215347961",
    "keywords": [
@@ -1698,7 +1756,7 @@
    "streamer_nick": "지샌달",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261214/087/5e035538-761c-452d-aebd-8384623cd847/22369087_r.jpg",
    "date": "2026-12-14 19:07:34",
-   "views": "2134",
+   "views": "2147",
    "duration": "0:55",
    "url": "https://vod.afreecatv.com/player/215301845",
    "keywords": [
@@ -1724,7 +1782,7 @@
    "streamer_nick": "미챈넘워치",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261214/007/53a588f6-4bfe-47d6-acbf-4128dc0ae10b/45303007_r.jpg",
    "date": "2026-12-14 17:35:43",
-   "views": "78",
+   "views": "79",
    "duration": "3:30",
    "url": "https://vod.afreecatv.com/player/215294921",
    "keywords": [
@@ -1776,7 +1834,7 @@
    "streamer_nick": "주장._.",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261214_45298331_1_r",
    "date": "2026-12-14 08:52:03",
-   "views": "397",
+   "views": "400",
    "duration": "0:41",
    "url": "https://vod.afreecatv.com/player/215273559",
    "keywords": [
@@ -1828,7 +1886,7 @@
    "streamer_nick": "참새였던둘기",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261213/311/9928f963-45e5-4e33-87d2-ec09c7eaa8d5/22358311_r.jpg",
    "date": "2026-12-13 23:32:34",
-   "views": "882",
+   "views": "884",
    "duration": "0:42",
    "url": "https://vod.afreecatv.com/player/215241857",
    "keywords": [
@@ -1984,7 +2042,7 @@
    "streamer_nick": "소세지빵._.",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1213/16/thumb/1797145411247187_R_7.jpg",
    "date": "2026-12-13 16:00:10",
-   "views": "4813",
+   "views": "4820",
    "duration": "0:45",
    "url": "https://vod.afreecatv.com/player/215200521",
    "keywords": [
