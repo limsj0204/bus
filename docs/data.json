@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15 16:10",
+ "updated_at": "2026-12-15 16:15",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-15 16:04:57",
+   "newest": "2026-12-15 16:13:56",
    "backfill_days": 7,
    "last_rescan": "2026-12-15 15:00:39"
   },
@@ -1554,18 +1554,71 @@
   "299324195": {
    "titles": [
     "멘헤라와 함께하는 라스트 카니발 신청자 둘러보기 [이브닛]",
-    "2시 버추얼 갈통고사 종합편 w.단즈,빅토리,제갈금자,뽀린걸,한결 [이브닛]"
+    "2시 버추얼 갈통고사 종합편 w.단즈,빅토리,제갈금자,뽀린걸,한결 [이브닛]",
+    "후열카페 [이브닛]"
    ],
-   "checked": "2026-12-15 15:45:29"
+   "checked": "2026-12-15 16:15:27"
   },
   "299324407": {
    "titles": [
     "17시 블루점프 신점 봅니다"
    ],
-   "checked": "2026-12-15 16:05:28"
+   "checked": "2026-12-15 16:15:27"
   }
  },
  "items": [
+  {
+   "id": "215373507",
+   "type": "CLIP",
+   "title": "양도끼 거짓말탐지기 결과 보고 승리감에 도취된 한결 보는 여르미 반응",
+   "streamer_id": "msneerm",
+   "streamer_nick": "밤별사",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261215/961/a60fa284-e500-436f-b805-d04b468cee48/45321961_r.jpg",
+   "date": "2026-12-15 16:13:56",
+   "views": "1",
+   "duration": "3:10",
+   "url": "https://vod.afreecatv.com/player/215373507",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "yeorumi030"
+   ],
+   "origin_nick": "여르미_",
+   "org_title_no": "",
+   "org_timestamp": "1797318836",
+   "broad_no": "299324195",
+   "b_title": "양도끼 거짓말탐지기 결과 보고 승리감에 도취된 한결 보는 여르미 반응",
+   "title_history": [],
+   "broad_title": "후열카페 [이브닛]",
+   "unedited": false
+  },
+  {
+   "id": "215373357",
+   "type": "CLIP",
+   "title": "드라이브 데이트 제안하는 양도끼 보는 제갈금자 반응",
+   "streamer_id": "msneerm",
+   "streamer_nick": "밤별사",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261215/927/33515fea-d323-4948-9426-69ab262e755c/45321927_r.jpg",
+   "date": "2026-12-15 16:11:13",
+   "views": "1",
+   "duration": "4:40",
+   "url": "https://vod.afreecatv.com/player/215373357",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "dlsn9911"
+   ],
+   "origin_nick": "제갈금자",
+   "org_title_no": "",
+   "org_timestamp": "1797318673",
+   "broad_no": "299324407",
+   "b_title": "드라이브 데이트 제안하는 양도끼 보는 제갈금자 반응",
+   "title_history": [],
+   "broad_title": "17시 블루점프 신점 봅니다",
+   "unedited": false
+  },
   {
    "id": "215372943",
    "type": "CLIP",
@@ -1641,7 +1694,7 @@
    "broad_no": "299324195",
    "b_title": "단코한끼 왔으면 프리패스죠",
    "title_history": [],
-   "broad_title": "2시 버추얼 갈통고사 종합편 w.단즈,빅토리,제갈금자,뽀린걸,한결 [이브닛]",
+   "broad_title": "후열카페 [이브닛]",
    "unedited": false
   },
   {
@@ -1652,7 +1705,7 @@
    "streamer_nick": "하이라잇생구",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261215_22377965_1_r&column=2&t=1797275479",
    "date": "2026-12-15 03:56:27",
-   "views": "990",
+   "views": "1015",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/215347961",
    "keywords": [
@@ -1756,7 +1809,7 @@
    "streamer_nick": "지샌달",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261214/087/5e035538-761c-452d-aebd-8384623cd847/22369087_r.jpg",
    "date": "2026-12-14 19:07:34",
-   "views": "2160",
+   "views": "2175",
    "duration": "0:55",
    "url": "https://vod.afreecatv.com/player/215301845",
    "keywords": [
@@ -1834,7 +1887,7 @@
    "streamer_nick": "주장._.",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261214_45298331_1_r",
    "date": "2026-12-14 08:52:03",
-   "views": "401",
+   "views": "402",
    "duration": "0:41",
    "url": "https://vod.afreecatv.com/player/215273559",
    "keywords": [
@@ -1886,7 +1939,7 @@
    "streamer_nick": "참새였던둘기",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261213/311/9928f963-45e5-4e33-87d2-ec09c7eaa8d5/22358311_r.jpg",
    "date": "2026-12-13 23:32:34",
-   "views": "884",
+   "views": "886",
    "duration": "0:42",
    "url": "https://vod.afreecatv.com/player/215241857",
    "keywords": [
@@ -2042,7 +2095,7 @@
    "streamer_nick": "소세지빵._.",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1213/16/thumb/1797145411247187_R_7.jpg",
    "date": "2026-12-13 16:00:10",
-   "views": "4827",
+   "views": "4833",
    "duration": "0:45",
    "url": "https://vod.afreecatv.com/player/215200521",
    "keywords": [
