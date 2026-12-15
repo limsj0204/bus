@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15 13:30",
+ "updated_at": "2026-12-15 13:35",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -23,7 +23,7 @@
    "last_rescan": "2026-12-15 12:00:43"
   },
   "단코한끼|CATCH": {
-   "newest": "2026-12-15 13:05:55",
+   "newest": "2026-12-15 13:31:21",
    "backfill_days": 7,
    "last_rescan": "2026-12-15 12:00:43"
   },
@@ -1550,9 +1550,41 @@
     "6공수 ㅅㅅ ♥ 도끼 ♥ 열매 ♥ 88 ♥ 드멘 ♥ 비지 ♥"
    ],
    "checked": "2026-12-15 05:55:21"
+  },
+  "299324195": {
+   "titles": [
+    "멘헤라와 함께하는 라스트 카니발 신청자 둘러보기 [이브닛]"
+   ],
+   "checked": "2026-12-15 13:35:22"
   }
  },
  "items": [
+  {
+   "id": "215365705",
+   "type": "CATCH",
+   "title": "단코한끼 왔으면 프리패스죠",
+   "streamer_id": "tulip0509",
+   "streamer_nick": "자연스러워따",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261215/105/5aa4de27-b6e0-4714-ab9b-af83cc27c316/22381105_r.jpg",
+   "date": "2026-12-15 13:31:21",
+   "views": "2",
+   "duration": "0:30",
+   "url": "https://vod.afreecatv.com/player/215365705",
+   "keywords": [
+    "단코한끼"
+   ],
+   "origin_ids": [
+    "yeorumi030"
+   ],
+   "origin_nick": "여르미_",
+   "org_title_no": "",
+   "org_timestamp": "1797309081",
+   "broad_no": "299324195",
+   "b_title": "단코한끼 왔으면 프리패스죠",
+   "title_history": [],
+   "broad_title": "멘헤라와 함께하는 라스트 카니발 신청자 둘러보기 [이브닛]",
+   "unedited": false
+  },
   {
    "id": "215347961",
    "type": "CATCH",
@@ -1561,7 +1593,7 @@
    "streamer_nick": "하이라잇생구",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261215_22377965_1_r&column=2&t=1797275479",
    "date": "2026-12-15 03:56:27",
-   "views": "572",
+   "views": "580",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/215347961",
    "keywords": [
@@ -1665,7 +1697,7 @@
    "streamer_nick": "지샌달",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261214/087/5e035538-761c-452d-aebd-8384623cd847/22369087_r.jpg",
    "date": "2026-12-14 19:07:34",
-   "views": "1754",
+   "views": "1772",
    "duration": "0:55",
    "url": "https://vod.afreecatv.com/player/215301845",
    "keywords": [
@@ -1743,7 +1775,7 @@
    "streamer_nick": "주장._.",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261214_45298331_1_r",
    "date": "2026-12-14 08:52:03",
-   "views": "370",
+   "views": "371",
    "duration": "0:41",
    "url": "https://vod.afreecatv.com/player/215273559",
    "keywords": [
@@ -1951,7 +1983,7 @@
    "streamer_nick": "소세지빵._.",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1213/16/thumb/1797145411247187_R_7.jpg",
    "date": "2026-12-13 16:00:10",
-   "views": "4614",
+   "views": "4620",
    "duration": "0:45",
    "url": "https://vod.afreecatv.com/player/215200521",
    "keywords": [
