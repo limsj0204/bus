@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16 15:40",
+ "updated_at": "2026-12-16 15:45",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-16 15:28:49",
+   "newest": "2026-12-16 15:44:25",
    "backfill_days": 7,
    "last_rescan": "2026-12-16 15:00:38"
   },
@@ -1619,9 +1619,41 @@
     "메아가를 아껴주세요"
    ],
    "checked": "2026-12-16 15:30:30"
+  },
+  "299349007": {
+   "titles": [
+    "좋은^^아침입니다"
+   ],
+   "checked": "2026-12-16 15:45:20"
   }
  },
  "items": [
+  {
+   "id": "215460583",
+   "type": "CLIP",
+   "title": "[하로하 반응]도끼 운전면허 시험 48점 받은 거 보고 한마디 거드는 우왁굳",
+   "streamer_id": "wnsdud4206",
+   "streamer_nick": "개랑놀은자",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261216/143/88486443-c939-4fbe-bbd4-b78382a9e34a/45344143_r.jpg",
+   "date": "2026-12-16 15:44:25",
+   "views": "0",
+   "duration": "2:07",
+   "url": "https://vod.afreecatv.com/player/215460583",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "haroha"
+   ],
+   "origin_nick": "하로하!",
+   "org_title_no": "",
+   "org_timestamp": "1797403465",
+   "broad_no": "299349007",
+   "b_title": "[하로하 반응]도끼 운전면허 시험 48점 받은 거 보고 한마디 거드는 우왁굳",
+   "title_history": [],
+   "broad_title": "좋은^^아침입니다",
+   "unedited": false
+  },
   {
    "id": "215459781",
    "type": "CLIP",
@@ -1630,7 +1662,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261216_951_dfe720a3-2a88-4cf0-9d45-19da7c4b3a61_45343951_r&column=2&t=1797402558",
    "date": "2026-12-16 15:28:49",
-   "views": "5",
+   "views": "8",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/215459781",
    "keywords": [
@@ -1656,7 +1688,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261216_947_d4dfccbb-5414-469e-8c49-35ca02348ea6_45343947_r&column=2&t=1797402542",
    "date": "2026-12-16 15:28:20",
-   "views": "4",
+   "views": "7",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/215459735",
    "keywords": [
@@ -1682,7 +1714,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261216/775/4a1b7901-e718-472d-a6f8-3ed0f3488e8d/45343775_r.jpg",
    "date": "2026-12-16 15:15:48",
-   "views": "10",
+   "views": "11",
    "duration": "0:43",
    "url": "https://vod.afreecatv.com/player/215459107",
    "keywords": [
@@ -1734,7 +1766,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261216_45341589_1_r",
    "date": "2026-12-16 10:57:04",
-   "views": "174",
+   "views": "175",
    "duration": "0:54",
    "url": "https://vod.afreecatv.com/player/215448945",
    "keywords": [
@@ -1812,7 +1844,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1215/23/thumb/1797343968751474_R_7.jpg",
    "date": "2026-12-15 23:09:27",
-   "views": "487",
+   "views": "490",
    "duration": "0:58",
    "url": "https://vod.afreecatv.com/player/215410127",
    "keywords": [
@@ -1864,7 +1896,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261215_45331077_1_r",
    "date": "2026-12-15 22:13:02",
-   "views": "211",
+   "views": "212",
    "duration": "2:25",
    "url": "https://vod.afreecatv.com/player/215403607",
    "keywords": [
@@ -1916,7 +1948,7 @@
    "streamer_nick": "스밀로돈_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261215/309/15fbd1ec-1dca-43c7-a8e7-fe39f6920886/45324309_r.jpg",
    "date": "2026-12-15 18:44:16",
-   "views": "246",
+   "views": "247",
    "duration": "0:33",
    "url": "https://vod.afreecatv.com/player/215382973",
    "keywords": [
@@ -2072,7 +2104,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1215/16/thumb/1797321583968802_R_7.jpg",
    "date": "2026-12-15 16:53:57",
-   "views": "300",
+   "views": "303",
    "duration": "0:52",
    "url": "https://vod.afreecatv.com/player/215375727",
    "keywords": [
@@ -2150,7 +2182,7 @@
    "streamer_nick": "헤켄",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261215/175/8b2ce873-400b-493d-9e57-c45ff18e8fb3/45322175_r.jpg",
    "date": "2026-12-15 16:28:20",
-   "views": "384",
+   "views": "385",
    "duration": "2:33",
    "url": "https://vod.afreecatv.com/player/215374317",
    "keywords": [
@@ -2332,7 +2364,7 @@
    "streamer_nick": "하이라잇생구",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261215_22377965_1_r&column=2&t=1797275479",
    "date": "2026-12-15 03:56:27",
-   "views": "4070",
+   "views": "4076",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/215347961",
    "keywords": [
