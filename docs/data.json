@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16 22:35",
+ "updated_at": "2026-12-16 22:40",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -13,7 +13,7 @@
    "last_rescan": "2026-12-16 21:00:32"
   },
   "도끼|CATCH": {
-   "newest": "2026-12-16 22:23:45",
+   "newest": "2026-12-16 22:35:44",
    "backfill_days": 7,
    "last_rescan": "2026-12-16 21:00:32"
   },
@@ -1565,7 +1565,7 @@
    "titles": [
     "17시 블루점프 신점 봅니다"
    ],
-   "checked": "2026-12-16 22:05:24"
+   "checked": "2026-12-16 22:40:30"
   },
   "299326869": {
    "titles": [
@@ -1618,9 +1618,10 @@
   "299348005": {
    "titles": [
     "메아가를 아껴주세요",
-    "블루점프 기수전쟁;; 2기의 품격 보여드립닏ㄷ다"
+    "블루점프 기수전쟁;; 2기의 품격 보여드립닏ㄷ다",
+    "메린이입니다 메이플 배웁니다 - 선생 양도끼"
    ],
-   "checked": "2026-12-16 21:25:49"
+   "checked": "2026-12-16 22:40:30"
   },
   "299349007": {
    "titles": [
@@ -1651,6 +1652,32 @@
  },
  "items": [
   {
+   "id": "215492725",
+   "type": "CATCH",
+   "title": "✌️제갈금자 메이플닉 현황 ㅋㅋㅋ십 🕹 메린이입니다 메이플 배웁니다 - 선생 양도끼",
+   "streamer_id": "atom8285",
+   "streamer_nick": "뿌꾸면상좋창",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261216/349/f658a6ba-7c7c-4279-b3cd-da72a92ffbbb/22405349_r.jpg",
+   "date": "2026-12-16 22:35:44",
+   "views": "3",
+   "duration": "0:36",
+   "url": "https://vod.afreecatv.com/player/215492725",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "dlsn9911"
+   ],
+   "origin_nick": "제갈금자",
+   "org_title_no": "",
+   "org_timestamp": "1797428144",
+   "broad_no": "299348005",
+   "b_title": "✌️제갈금자 메이플닉 현황 ㅋㅋㅋ십 🕹 메린이입니다 메이플 배웁니다 - 선생 양도끼",
+   "title_history": [],
+   "broad_title": "메린이입니다 메이플 배웁니다 - 선생 양도끼",
+   "unedited": false
+  },
+  {
    "id": "215483585",
    "type": "CATCH",
    "title": "게임가챠운을 물어보는 도끼누나ㅋㅋㅋㅋㅋ",
@@ -1658,7 +1685,7 @@
    "streamer_nick": "방송인지",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261216_22403437_1_r",
    "date": "2026-12-16 20:54:57",
-   "views": "3",
+   "views": "4",
    "duration": "0:47",
    "url": "https://vod.afreecatv.com/player/215483585",
    "keywords": [
@@ -1684,7 +1711,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261216_45348673_1_r",
    "date": "2026-12-16 19:55:17",
-   "views": "81",
+   "views": "83",
    "duration": "0:40",
    "url": "https://vod.afreecatv.com/player/215478267",
    "keywords": [
@@ -1710,7 +1737,7 @@
    "streamer_nick": "지존보",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261216/891/4c833bb8-907c-43a8-aa17-3dc7713c2302/22401891_r.jpg",
    "date": "2026-12-16 19:14:17",
-   "views": "9",
+   "views": "10",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/215474813",
    "keywords": [
@@ -1762,7 +1789,7 @@
    "streamer_nick": "SINACHANDETH",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261216/979/7e782e23-5bbb-44bb-9be8-88e404489f69/22399979_r.jpg",
    "date": "2026-12-16 17:30:48",
-   "views": "18",
+   "views": "19",
    "duration": "0:42",
    "url": "https://vod.afreecatv.com/player/215466775",
    "keywords": [
@@ -1772,7 +1799,7 @@
     "marronie"
    ],
    "origin_nick": "마로니!",
-   "org_title_no": "",
+   "org_title_no": "215491919",
    "org_timestamp": "1797409848",
    "broad_no": "299348741",
    "b_title": "서로채찍질 마로니 양도끼 크렉",
