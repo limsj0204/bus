@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16 10:55",
+ "updated_at": "2026-12-16 11:00",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-16 05:31:23",
+   "newest": "2026-12-16 10:57:04",
    "backfill_days": 7,
    "last_rescan": "2026-12-16 09:00:28"
   },
@@ -1580,7 +1580,7 @@
     "하이퍼드 부따머양 2일차",
     "와우동 20인 하이잘 레이드 2일차"
    ],
-   "checked": "2026-12-16 00:10:34"
+   "checked": "2026-12-16 11:00:28"
   },
   "299325375": {
    "titles": [
@@ -1610,6 +1610,32 @@
   }
  },
  "items": [
+  {
+   "id": "215448945",
+   "type": "CLIP",
+   "title": "타요피셜 VR대회에서 뽑으면 안되는 매물이 되어버린 양도끼 (w.박재박) / 천양 반응",
+   "streamer_id": "crew124",
+   "streamer_nick": "펠레르",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261216_45341589_1_r",
+   "date": "2026-12-16 10:57:04",
+   "views": "4",
+   "duration": "0:54",
+   "url": "https://vod.afreecatv.com/player/215448945",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "243000"
+   ],
+   "origin_nick": "천양",
+   "org_title_no": "215438155",
+   "org_timestamp": "1797386224",
+   "broad_no": "299326453",
+   "b_title": "타요피셜 VR대회에서 뽑으면 안되는 매물이 되어버린 양도끼 (w.박재박) / 천양 반응",
+   "title_history": [],
+   "broad_title": "와우동 20인 하이잘 레이드 2일차",
+   "unedited": false
+  },
   {
    "id": "215420237",
    "type": "CLIP",
@@ -1670,7 +1696,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1215/23/thumb/1797343968751474_R_7.jpg",
    "date": "2026-12-15 23:09:27",
-   "views": "261",
+   "views": "268",
    "duration": "0:58",
    "url": "https://vod.afreecatv.com/player/215410127",
    "keywords": [
@@ -1722,7 +1748,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261215_45331077_1_r",
    "date": "2026-12-15 22:13:02",
-   "views": "158",
+   "views": "159",
    "duration": "2:25",
    "url": "https://vod.afreecatv.com/player/215403607",
    "keywords": [
@@ -1930,7 +1956,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1215/16/thumb/1797321583968802_R_7.jpg",
    "date": "2026-12-15 16:53:57",
-   "views": "227",
+   "views": "229",
    "duration": "0:52",
    "url": "https://vod.afreecatv.com/player/215375727",
    "keywords": [
@@ -1956,7 +1982,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261215/481/90f8bc68-1abd-413e-8933-bdcf0e9dc44f/45322481_r.jpg",
    "date": "2026-12-15 16:52:08",
-   "views": "101",
+   "views": "102",
    "duration": "0:57",
    "url": "https://vod.afreecatv.com/player/215375619",
    "keywords": [
@@ -2008,7 +2034,7 @@
    "streamer_nick": "헤켄",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261215/175/8b2ce873-400b-493d-9e57-c45ff18e8fb3/45322175_r.jpg",
    "date": "2026-12-15 16:28:20",
-   "views": "338",
+   "views": "340",
    "duration": "2:33",
    "url": "https://vod.afreecatv.com/player/215374317",
    "keywords": [
@@ -2190,7 +2216,7 @@
    "streamer_nick": "하이라잇생구",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261215_22377965_1_r&column=2&t=1797275479",
    "date": "2026-12-15 03:56:27",
-   "views": "3587",
+   "views": "3596",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/215347961",
    "keywords": [
