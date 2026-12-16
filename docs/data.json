@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17 03:02",
+ "updated_at": "2026-12-17 03:05",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-17 01:37:08",
+   "newest": "2026-12-17 03:04:46",
    "backfill_days": 7,
    "last_rescan": "2026-12-17 03:00:40"
   },
@@ -1649,9 +1649,137 @@
     "일본인) 강덕구랑 몽골 -30도 개크루과생존 6일차!! 훅한기훈련시키기"
    ],
    "checked": "2026-12-17 00:55:25"
+  },
+  "299356391": {
+   "titles": [
+    "[LAC] 10시 미스테리 (징버거,천양,머독,따린)"
+   ],
+   "checked": "2026-12-17 03:05:19"
+  },
+  "299359521": {
+   "titles": [
+    "부따머양 미스테리 보러왔읍니다"
+   ],
+   "checked": "2026-12-17 03:05:19"
+  },
+  "299360349": {
+   "titles": [
+    "10시 슈퍼겁쟁이가 화양님의 미스테리 보러가요 ㄷㄷ (w. 머독, 천양, 따린)"
+   ],
+   "checked": "2026-12-17 03:05:19"
+  },
+  "299358305": {
+   "titles": [
+    "[머독] 화양 미스터리 (징버거 천양 따린)"
+   ],
+   "checked": "2026-12-17 03:05:19"
   }
  },
  "items": [
+  {
+   "id": "215516783",
+   "type": "CLIP",
+   "title": "[화양 미스테리] 형독 썰 푸는 머독에게 일본 여행용 공포 스팟 추천해주는 화양과 레드윙즈 MT 마려운 머독 / 따린 : (민결희, 양도끼, 따린) 오사카 도톤보리 갔다올게",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261217/451/3476c126-98d2-4b4a-ac01-356e832c5503/45358451_r.jpg",
+   "date": "2026-12-17 03:04:46",
+   "views": "0",
+   "duration": "2:40",
+   "url": "https://vod.afreecatv.com/player/215516783",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "hwayang3"
+   ],
+   "origin_nick": "화양씨",
+   "org_title_no": "",
+   "org_timestamp": "1797444286",
+   "broad_no": "299356391",
+   "b_title": "[화양 미스테리] 형독 썰 푸는 머독에게 일본 여행용 공포 스팟 추천해주는 화양과 레드윙즈 MT 마려운 머독 / 따린 : (민결희, 양도끼, 따린) 오사카 도톤보리 갔다올게",
+   "title_history": [],
+   "broad_title": "[LAC] 10시 미스테리 (징버거,천양,머독,따린)",
+   "unedited": false
+  },
+  {
+   "id": "215516767",
+   "type": "CLIP",
+   "title": "[화양 미스테리] 형독 썰 푸는 머독에게 일본 여행용 공포 스팟 추천해주는 화양과 레드윙즈 MT 마려운 머독 / 따린 : (민결희, 양도끼, 따린) 오사카 도톤보리 갔다올게",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261217/445/e4e95263-5562-451e-acc8-01fa5f9998f6/45358445_r.jpg",
+   "date": "2026-12-17 03:04:33",
+   "views": "1",
+   "duration": "2:40",
+   "url": "https://vod.afreecatv.com/player/215516767",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "insome0319"
+   ],
+   "origin_nick": "따린",
+   "org_title_no": "",
+   "org_timestamp": "1797444273",
+   "broad_no": "299359521",
+   "b_title": "[화양 미스테리] 형독 썰 푸는 머독에게 일본 여행용 공포 스팟 추천해주는 화양과 레드윙즈 MT 마려운 머독 / 따린 : (민결희, 양도끼, 따린) 오사카 도톤보리 갔다올게",
+   "title_history": [],
+   "broad_title": "부따머양 미스테리 보러왔읍니다",
+   "unedited": false
+  },
+  {
+   "id": "215516755",
+   "type": "CLIP",
+   "title": "[화양 미스테리] 형독 썰 푸는 머독에게 일본 여행용 공포 스팟 추천해주는 화양과 레드윙즈 MT 마려운 머독 / 따린 : (민결희, 양도끼, 따린) 오사카 도톤보리 갔다올게",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261217/441/da7903fd-f777-4997-a553-8e3955b12bb7/45358441_r.jpg",
+   "date": "2026-12-17 03:04:21",
+   "views": "0",
+   "duration": "2:40",
+   "url": "https://vod.afreecatv.com/player/215516755",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "jingburger1"
+   ],
+   "origin_nick": "징버거☆",
+   "org_title_no": "",
+   "org_timestamp": "1797444261",
+   "broad_no": "299360349",
+   "b_title": "[화양 미스테리] 형독 썰 푸는 머독에게 일본 여행용 공포 스팟 추천해주는 화양과 레드윙즈 MT 마려운 머독 / 따린 : (민결희, 양도끼, 따린) 오사카 도톤보리 갔다올게",
+   "title_history": [],
+   "broad_title": "10시 슈퍼겁쟁이가 화양님의 미스테리 보러가요 ㄷㄷ (w. 머독, 천양, 따린)",
+   "unedited": false
+  },
+  {
+   "id": "215516739",
+   "type": "CLIP",
+   "title": "[화양 미스테리] 형독 썰 푸는 머독에게 일본 여행용 공포 스팟 추천해주는 화양과 레드윙즈 MT 마려운 머독 / 따린 : (민결희, 양도끼, 따린) 오사카 도톤보리 갔다올게",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261217/435/662773db-f1ba-4df7-8ab6-8b3e172d7b49/45358435_r.jpg",
+   "date": "2026-12-17 03:04:11",
+   "views": "0",
+   "duration": "2:40",
+   "url": "https://vod.afreecatv.com/player/215516739",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "spbabobj"
+   ],
+   "origin_nick": "머독",
+   "org_title_no": "",
+   "org_timestamp": "1797444251",
+   "broad_no": "299358305",
+   "b_title": "[화양 미스테리] 형독 썰 푸는 머독에게 일본 여행용 공포 스팟 추천해주는 화양과 레드윙즈 MT 마려운 머독 / 따린 : (민결희, 양도끼, 따린) 오사카 도톤보리 갔다올게",
+   "title_history": [],
+   "broad_title": "[머독] 화양 미스터리 (징버거 천양 따린)",
+   "unedited": false
+  },
   {
    "id": "215492725",
    "type": "CATCH",
@@ -1712,7 +1840,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261216_45348673_1_r",
    "date": "2026-12-16 19:55:17",
-   "views": "134",
+   "views": "135",
    "duration": "0:40",
    "url": "https://vod.afreecatv.com/player/215478267",
    "keywords": [
@@ -1790,7 +1918,7 @@
    "streamer_nick": "SINACHANDETH",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261216/979/7e782e23-5bbb-44bb-9be8-88e404489f69/22399979_r.jpg",
    "date": "2026-12-16 17:30:48",
-   "views": "76",
+   "views": "78",
    "duration": "0:42",
    "url": "https://vod.afreecatv.com/player/215466775",
    "keywords": [
