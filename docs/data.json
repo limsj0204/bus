@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16 19:20",
+ "updated_at": "2026-12-16 19:25",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -13,7 +13,7 @@
    "last_rescan": "2026-12-16 18:00:31"
   },
   "도끼|CATCH": {
-   "newest": "2026-12-16 17:40:51",
+   "newest": "2026-12-16 19:14:17",
    "backfill_days": 7,
    "last_rescan": "2026-12-16 18:00:31"
   },
@@ -1633,16 +1633,48 @@
     "8시) 천타버스 또오냥 사주 보기",
     "6시) 천타버스 긴급 드릴"
    ],
-   "checked": "2026-12-16 18:50:24"
+   "checked": "2026-12-16 19:25:19"
   },
   "299348741": {
    "titles": [
     "블루점프 기수전쟁 CK"
    ],
-   "checked": "2026-12-16 18:50:24"
+   "checked": "2026-12-16 19:25:19"
+  },
+  "299345713": {
+   "titles": [
+    "일본인) 강덕구랑 몽골 -30도 개크루과생존 6일차!! 훅한기훈련시키기"
+   ],
+   "checked": "2026-12-16 19:25:19"
   }
  },
  "items": [
+  {
+   "id": "215474813",
+   "type": "CATCH",
+   "title": "일본인)유이뿅-만능 도끼~~(강덕구랑 몽골-30도 개크루과생존 6일차)",
+   "streamer_id": "bsy854",
+   "streamer_nick": "지존보",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261216/891/4c833bb8-907c-43a8-aa17-3dc7713c2302/22401891_r.jpg",
+   "date": "2026-12-16 19:14:17",
+   "views": "0",
+   "duration": "1:00",
+   "url": "https://vod.afreecatv.com/player/215474813",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "yus1031"
+   ],
+   "origin_nick": "유이뿅♥",
+   "org_title_no": "",
+   "org_timestamp": "1797416057",
+   "broad_no": "299345713",
+   "b_title": "일본인)유이뿅-만능 도끼~~(강덕구랑 몽골-30도 개크루과생존 6일차)",
+   "title_history": [],
+   "broad_title": "일본인) 강덕구랑 몽골 -30도 개크루과생존 6일차!! 훅한기훈련시키기",
+   "unedited": false
+  },
   {
    "id": "215467453",
    "type": "CATCH",
@@ -1729,7 +1761,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261216/447/dd05c0d8-965a-4aa1-8da0-2de07da38d79/45344447_r.jpg",
    "date": "2026-12-16 16:05:37",
-   "views": "120",
+   "views": "122",
    "duration": "0:48",
    "url": "https://vod.afreecatv.com/player/215461837",
    "keywords": [
@@ -1859,7 +1891,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261216/775/4a1b7901-e718-472d-a6f8-3ed0f3488e8d/45343775_r.jpg",
    "date": "2026-12-16 15:15:48",
-   "views": "41",
+   "views": "44",
    "duration": "0:43",
    "url": "https://vod.afreecatv.com/player/215459107",
    "keywords": [
@@ -1989,7 +2021,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1215/23/thumb/1797343968751474_R_7.jpg",
    "date": "2026-12-15 23:09:27",
-   "views": "632",
+   "views": "633",
    "duration": "0:58",
    "url": "https://vod.afreecatv.com/player/215410127",
    "keywords": [
@@ -2145,7 +2177,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261215_45323661_1_r&column=2&t=1797326103",
    "date": "2026-12-15 18:13:24",
-   "views": "241",
+   "views": "242",
    "duration": "2:28",
    "url": "https://vod.afreecatv.com/player/215380751",
    "keywords": [
@@ -2171,7 +2203,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261215_45322973_1_r",
    "date": "2026-12-15 17:30:21",
-   "views": "133",
+   "views": "134",
    "duration": "2:58",
    "url": "https://vod.afreecatv.com/player/215377765",
    "keywords": [
