@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18 07:20",
+ "updated_at": "2026-12-18 07:25",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-18 04:32:23",
+   "newest": "2026-12-18 07:20:59",
    "backfill_days": 7,
    "last_rescan": "2026-12-18 06:00:34"
   },
@@ -1705,9 +1705,10 @@
    "titles": [
     "강만식 2026년 돌아보기",
     "강만식 하이퍼드 레이드 보기",
-    "강만식 롤공장 첫 경험"
+    "강만식 롤공장 첫 경험",
+    "강만식 드릴일정 X 롤 공장 체험 X 요요랑 발로 데이트 2연승 각방 8000개"
    ],
-   "checked": "2026-12-18 00:20:22"
+   "checked": "2026-12-18 07:25:18"
   },
   "299387445": {
    "titles": [
@@ -1724,6 +1725,32 @@
   }
  },
  "items": [
+  {
+   "id": "215609923",
+   "type": "CLIP",
+   "title": "[만이봤] 날 잡고 실팰 토크한다는 양도끼를 보는 강만식",
+   "streamer_id": "denope",
+   "streamer_nick": "드높이denope",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261218_45381599_1_r",
+   "date": "2026-12-18 07:20:59",
+   "views": "0",
+   "duration": "3:19",
+   "url": "https://vod.afreecatv.com/player/215609923",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "rkdakstlr911"
+   ],
+   "origin_nick": "강만식",
+   "org_title_no": "215609273",
+   "org_timestamp": "1797546059",
+   "broad_no": "299376289",
+   "b_title": "[만이봤] 날 잡고 실팰 토크한다는 양도끼를 보는 강만식",
+   "title_history": [],
+   "broad_title": "강만식 드릴일정 X 롤 공장 체험 X 요요랑 발로 데이트 2연승 각방 8000개",
+   "unedited": false
+  },
   {
    "id": "215605455",
    "type": "CLIP",
@@ -1888,7 +1915,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261217_22412445_1_r",
    "date": "2026-12-17 11:29:28",
-   "views": "607",
+   "views": "611",
    "duration": "0:27",
    "url": "https://vod.afreecatv.com/player/215531797",
    "keywords": [
@@ -2044,7 +2071,7 @@
    "streamer_nick": "뿌꾸면상좋창",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1216/22/thumb/1797428464934640_R_7.jpg",
    "date": "2026-12-16 22:35:44",
-   "views": "1610",
+   "views": "1613",
    "duration": "0:36",
    "url": "https://vod.afreecatv.com/player/215492725",
    "keywords": [
