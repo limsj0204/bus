@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17 18:45",
+ "updated_at": "2026-12-17 18:50",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-17 18:33:49",
+   "newest": "2026-12-17 18:49:46",
    "backfill_days": 7,
    "last_rescan": "2026-12-17 18:00:29"
   },
@@ -1700,9 +1700,41 @@
     "소통짧방!"
    ],
    "checked": "2026-12-17 18:45:23"
+  },
+  "299376289": {
+   "titles": [
+    "강만식 2026년 돌아보기"
+   ],
+   "checked": "2026-12-17 18:50:20"
   }
  },
  "items": [
+  {
+   "id": "215552399",
+   "type": "CLIP",
+   "title": "도끼님이랑 실버팰리스 토크하면서 더 친해졌다는 강만식",
+   "streamer_id": "denope",
+   "streamer_nick": "드높이denope",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261217/909/8a07ca9c-164c-4536-af0e-a1ff6202f13c/45365909_r.jpg",
+   "date": "2026-12-17 18:49:46",
+   "views": "0",
+   "duration": "0:58",
+   "url": "https://vod.afreecatv.com/player/215552399",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "rkdakstlr911"
+   ],
+   "origin_nick": "강만식",
+   "org_title_no": "",
+   "org_timestamp": "1797500986",
+   "broad_no": "299376289",
+   "b_title": "도끼님이랑 실버팰리스 토크하면서 더 친해졌다는 강만식",
+   "title_history": [],
+   "broad_title": "강만식 2026년 돌아보기",
+   "unedited": false
+  },
   {
    "id": "215549465",
    "type": "CLIP",
@@ -1763,7 +1795,7 @@
    "streamer_nick": "미코.",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261217/483/bf10413b-824d-4939-9ec4-b59f16741a67/22412483_r.jpg",
    "date": "2026-12-17 11:32:37",
-   "views": "38",
+   "views": "39",
    "duration": "0:57",
    "url": "https://vod.afreecatv.com/player/215531923",
    "keywords": [
@@ -1789,7 +1821,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261217_22412445_1_r",
    "date": "2026-12-17 11:29:28",
-   "views": "178",
+   "views": "179",
    "duration": "0:27",
    "url": "https://vod.afreecatv.com/player/215531797",
    "keywords": [
@@ -1945,7 +1977,7 @@
    "streamer_nick": "뿌꾸면상좋창",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1216/22/thumb/1797428464934640_R_7.jpg",
    "date": "2026-12-16 22:35:44",
-   "views": "756",
+   "views": "757",
    "duration": "0:36",
    "url": "https://vod.afreecatv.com/player/215492725",
    "keywords": [
@@ -1971,7 +2003,7 @@
    "streamer_nick": "방송인지",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261216_22403437_1_r",
    "date": "2026-12-16 20:54:57",
-   "views": "84",
+   "views": "86",
    "duration": "0:47",
    "url": "https://vod.afreecatv.com/player/215483585",
    "keywords": [
@@ -2205,7 +2237,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261216_951_dfe720a3-2a88-4cf0-9d45-19da7c4b3a61_45343951_r&column=2&t=1797402558",
    "date": "2026-12-16 15:28:49",
-   "views": "111",
+   "views": "112",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/215459781",
    "keywords": [
@@ -2257,7 +2289,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261216/775/4a1b7901-e718-472d-a6f8-3ed0f3488e8d/45343775_r.jpg",
    "date": "2026-12-16 15:15:48",
-   "views": "102",
+   "views": "103",
    "duration": "0:43",
    "url": "https://vod.afreecatv.com/player/215459107",
    "keywords": [
