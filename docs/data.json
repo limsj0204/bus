@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17 18:05",
+ "updated_at": "2026-12-17 18:10",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-17 13:14:01",
+   "newest": "2026-12-17 18:09:10",
    "backfill_days": 7,
    "last_rescan": "2026-12-17 18:00:29"
   },
@@ -23,7 +23,7 @@
    "last_rescan": "2026-12-17 18:00:29"
   },
   "단코한끼|CATCH": {
-   "newest": "2026-12-17 18:03:06",
+   "newest": "2026-12-17 18:04:28",
    "backfill_days": 7,
    "last_rescan": "2026-12-17 18:00:29"
   },
@@ -1694,9 +1694,67 @@
     "[악마]머더 방대방 하실분 티어측정 OR 재측정 제대로 해드립니다!!"
    ],
    "checked": "2026-12-17 17:30:31"
+  },
+  "299375363": {
+   "titles": [
+    "소통짧방!"
+   ],
+   "checked": "2026-12-17 18:10:24"
   }
  },
  "items": [
+  {
+   "id": "215549465",
+   "type": "CLIP",
+   "title": "도끼x로니 패션 통제하는 금자 눙지 반응 2",
+   "streamer_id": "wnsdud4206",
+   "streamer_nick": "개랑놀은자",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261217/131/d799b0b6-804c-4d20-bb66-590a4914a5b0/45365131_r.jpg",
+   "date": "2026-12-17 18:09:10",
+   "views": "0",
+   "duration": "3:22",
+   "url": "https://vod.afreecatv.com/player/215549465",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "kgoyangyeeee"
+   ],
+   "origin_nick": "누눙지",
+   "org_title_no": "",
+   "org_timestamp": "1797498550",
+   "broad_no": "299375363",
+   "b_title": "도끼x로니 패션 통제하는 금자 눙지 반응 2",
+   "title_history": [],
+   "broad_title": "소통짧방!",
+   "unedited": false
+  },
+  {
+   "id": "215549409",
+   "type": "CLIP",
+   "title": "도끼x로니 패션 통제하는 금자 눙지 반응 1",
+   "streamer_id": "wnsdud4206",
+   "streamer_nick": "개랑놀은자",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261217/125/81eb9ffa-231a-486a-a419-1f0f38d46c37/45365125_r.jpg",
+   "date": "2026-12-17 18:08:31",
+   "views": "1",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/215549409",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "kgoyangyeeee"
+   ],
+   "origin_nick": "누눙지",
+   "org_title_no": "",
+   "org_timestamp": "1797498511",
+   "broad_no": "299375363",
+   "b_title": "도끼x로니 패션 통제하는 금자 눙지 반응 1",
+   "title_history": [],
+   "broad_title": "소통짧방!",
+   "unedited": false
+  },
   {
    "id": "215531923",
    "type": "CATCH",
@@ -1705,7 +1763,7 @@
    "streamer_nick": "미코.",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261217/483/bf10413b-824d-4939-9ec4-b59f16741a67/22412483_r.jpg",
    "date": "2026-12-17 11:32:37",
-   "views": "25",
+   "views": "28",
    "duration": "0:57",
    "url": "https://vod.afreecatv.com/player/215531923",
    "keywords": [
@@ -1809,7 +1867,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261217/445/e4e95263-5562-451e-acc8-01fa5f9998f6/45358445_r.jpg",
    "date": "2026-12-17 03:04:33",
-   "views": "71",
+   "views": "72",
    "duration": "2:40",
    "url": "https://vod.afreecatv.com/player/215516767",
    "keywords": [
@@ -1861,7 +1919,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261217/435/662773db-f1ba-4df7-8ab6-8b3e172d7b49/45358435_r.jpg",
    "date": "2026-12-17 03:04:11",
-   "views": "58",
+   "views": "59",
    "duration": "2:40",
    "url": "https://vod.afreecatv.com/player/215516739",
    "keywords": [
@@ -1913,7 +1971,7 @@
    "streamer_nick": "방송인지",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261216_22403437_1_r",
    "date": "2026-12-16 20:54:57",
-   "views": "82",
+   "views": "83",
    "duration": "0:47",
    "url": "https://vod.afreecatv.com/player/215483585",
    "keywords": [
@@ -1991,7 +2049,7 @@
    "streamer_nick": "스미스선생",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261216/179/feecc2f0-f748-482d-900c-8b8ab8eb3713/22400179_r.jpg",
    "date": "2026-12-16 17:40:51",
-   "views": "100",
+   "views": "102",
    "duration": "1:03",
    "url": "https://vod.afreecatv.com/player/215467453",
    "keywords": [
@@ -2017,7 +2075,7 @@
    "streamer_nick": "SINACHANDETH",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261216/979/7e782e23-5bbb-44bb-9be8-88e404489f69/22399979_r.jpg",
    "date": "2026-12-16 17:30:48",
-   "views": "143",
+   "views": "144",
    "duration": "0:42",
    "url": "https://vod.afreecatv.com/player/215466775",
    "keywords": [
@@ -2069,7 +2127,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261216/447/dd05c0d8-965a-4aa1-8da0-2de07da38d79/45344447_r.jpg",
    "date": "2026-12-16 16:05:37",
-   "views": "382",
+   "views": "383",
    "duration": "0:48",
    "url": "https://vod.afreecatv.com/player/215461837",
    "keywords": [
@@ -5527,7 +5585,7 @@
    "streamer_nick": "자연스러워따",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261208/137/e78cf1dc-2e68-409d-8ba3-1317c0105643/22261137_r.jpg",
    "date": "2026-12-08 19:30:10",
-   "views": "313",
+   "views": "314",
    "duration": "0:30",
    "url": "https://vod.afreecatv.com/player/214752819",
    "keywords": [
