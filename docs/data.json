@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17 11:25",
+ "updated_at": "2026-12-17 11:30",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -13,7 +13,7 @@
    "last_rescan": "2026-12-17 09:00:28"
   },
   "도끼|CATCH": {
-   "newest": "2026-12-17 04:37:04",
+   "newest": "2026-12-17 11:29:28",
    "backfill_days": 7,
    "last_rescan": "2026-12-17 09:00:28"
   },
@@ -1621,7 +1621,7 @@
     "블루점프 기수전쟁;; 2기의 품격 보여드립닏ㄷ다",
     "메린이입니다 메이플 배웁니다 - 선생 양도끼"
    ],
-   "checked": "2026-12-17 04:35:26"
+   "checked": "2026-12-17 11:30:29"
   },
   "299349007": {
    "titles": [
@@ -1684,6 +1684,32 @@
   }
  },
  "items": [
+  {
+   "id": "215531797",
+   "type": "CATCH",
+   "title": "도끼 리액션 표절하는 금자와 로니",
+   "streamer_id": "wnsdud4206",
+   "streamer_nick": "개랑놀은자",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261217_22412445_1_r",
+   "date": "2026-12-17 11:29:28",
+   "views": "0",
+   "duration": "0:27",
+   "url": "https://vod.afreecatv.com/player/215531797",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "dlsn9911"
+   ],
+   "origin_nick": "제갈금자",
+   "org_title_no": "215472615",
+   "org_timestamp": "1797474568",
+   "broad_no": "299348005",
+   "b_title": "도끼 리액션 표절하는 금자와 로니",
+   "title_history": [],
+   "broad_title": "메린이입니다 메이플 배웁니다 - 선생 양도끼",
+   "unedited": false
+  },
   {
    "id": "215520851",
    "type": "CATCH",
@@ -1822,7 +1848,7 @@
    "streamer_nick": "뿌꾸면상좋창",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1216/22/thumb/1797428464934640_R_7.jpg",
    "date": "2026-12-16 22:35:44",
-   "views": "324",
+   "views": "327",
    "duration": "0:36",
    "url": "https://vod.afreecatv.com/player/215492725",
    "keywords": [
@@ -1848,7 +1874,7 @@
    "streamer_nick": "방송인지",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261216_22403437_1_r",
    "date": "2026-12-16 20:54:57",
-   "views": "46",
+   "views": "47",
    "duration": "0:47",
    "url": "https://vod.afreecatv.com/player/215483585",
    "keywords": [
@@ -2186,7 +2212,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261216_45341589_1_r",
    "date": "2026-12-16 10:57:04",
-   "views": "259",
+   "views": "260",
    "duration": "0:54",
    "url": "https://vod.afreecatv.com/player/215448945",
    "keywords": [
