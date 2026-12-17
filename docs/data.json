@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18 02:45",
+ "updated_at": "2026-12-18 02:50",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-18 02:34:25",
+   "newest": "2026-12-18 02:48:17",
    "backfill_days": 7,
    "last_rescan": "2026-12-18 00:00:54"
   },
@@ -18,7 +18,7 @@
    "last_rescan": "2026-12-18 00:00:54"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-18 02:34:25",
+   "newest": "2026-12-18 02:48:17",
    "backfill_days": 7,
    "last_rescan": "2026-12-18 00:00:54"
   },
@@ -1708,9 +1708,41 @@
     "강만식 롤공장 첫 경험"
    ],
    "checked": "2026-12-18 00:20:22"
+  },
+  "299387445": {
+   "titles": [
+    "조용하니까 게임좀 해볼게여 (킬미션해줘,,)"
+   ],
+   "checked": "2026-12-18 02:50:28"
   }
  },
  "items": [
+  {
+   "id": "215600259",
+   "type": "CLIP",
+   "title": "모니터에서 도끼튀어나온 성은이",
+   "streamer_id": "kyolan",
+   "streamer_nick": "성앤은",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261218/797/f6cd41cd-5e00-4460-85ba-0fab4a28b472/45379797_r.jpg",
+   "date": "2026-12-18 02:48:14",
+   "views": "0",
+   "duration": "0:20",
+   "url": "https://vod.afreecatv.com/player/215600259",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "ahahah1123"
+   ],
+   "origin_nick": "성은",
+   "org_title_no": "",
+   "org_timestamp": "1797529694",
+   "broad_no": "299387445",
+   "b_title": "모니터에서 도끼튀어나온 성은이",
+   "title_history": [],
+   "broad_title": "조용하니까 게임좀 해볼게여 (킬미션해줘,,)",
+   "unedited": false
+  },
   {
    "id": "215552399",
    "type": "CLIP",
@@ -1719,7 +1751,7 @@
    "streamer_nick": "드높이denope",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261217/909/8a07ca9c-164c-4536-af0e-a1ff6202f13c/45365909_r.jpg",
    "date": "2026-12-17 18:49:46",
-   "views": "24",
+   "views": "25",
    "duration": "0:58",
    "url": "https://vod.afreecatv.com/player/215552399",
    "keywords": [
@@ -1823,7 +1855,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261217_22412445_1_r",
    "date": "2026-12-17 11:29:28",
-   "views": "459",
+   "views": "471",
    "duration": "0:27",
    "url": "https://vod.afreecatv.com/player/215531797",
    "keywords": [
@@ -1979,7 +2011,7 @@
    "streamer_nick": "뿌꾸면상좋창",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1216/22/thumb/1797428464934640_R_7.jpg",
    "date": "2026-12-16 22:35:44",
-   "views": "1435",
+   "views": "1443",
    "duration": "0:36",
    "url": "https://vod.afreecatv.com/player/215492725",
    "keywords": [
