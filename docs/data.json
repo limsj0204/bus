@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18 04:31",
+ "updated_at": "2026-12-18 04:35",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-18 03:21:59",
+   "newest": "2026-12-18 04:32:23",
    "backfill_days": 7,
    "last_rescan": "2026-12-18 03:00:30"
   },
@@ -1715,9 +1715,41 @@
     "자자 소통반 친구들"
    ],
    "checked": "2026-12-18 04:30:49"
+  },
+  "279404876": {
+   "titles": [
+    "분좋카 / 나무심기 / 버츄얼라이브 월드컵 / 송어 랩배틀"
+   ],
+   "checked": "2026-12-18 04:35:26"
   }
  },
  "items": [
+  {
+   "id": "215605455",
+   "type": "CLIP",
+   "title": "빕어 랩 따라하는 심사 중 신난 단츄&양도끼 (송밤vs빕어 랩배틀 / 연결고리)",
+   "streamer_id": "dkdkeru",
+   "streamer_nick": "비온뒤또비.",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261218_45380861_1_r",
+   "date": "2026-12-18 04:32:23",
+   "views": "0",
+   "duration": "1:53",
+   "url": "https://vod.afreecatv.com/player/215605455",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "danchu17"
+   ],
+   "origin_nick": "단츄♪",
+   "org_title_no": "144646993",
+   "org_timestamp": "1797535943",
+   "broad_no": "279404876",
+   "b_title": "빕어 랩 따라하는 심사 중 신난 단츄&양도끼 (송밤vs빕어 랩배틀 / 연결고리)",
+   "title_history": [],
+   "broad_title": "분좋카 / 나무심기 / 버츄얼라이브 월드컵 / 송어 랩배틀",
+   "unedited": false
+  },
   {
    "id": "215600259",
    "type": "CLIP",
@@ -1804,7 +1836,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261217_125_81eb9ffa-231a-486a-a419-1f0f38d46c37_45365125_r&column=2&t=1797498638",
    "date": "2026-12-17 18:08:31",
-   "views": "70",
+   "views": "71",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/215549409",
    "keywords": [
@@ -1856,7 +1888,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261217_22412445_1_r",
    "date": "2026-12-17 11:29:28",
-   "views": "534",
+   "views": "538",
    "duration": "0:27",
    "url": "https://vod.afreecatv.com/player/215531797",
    "keywords": [
@@ -2012,7 +2044,7 @@
    "streamer_nick": "뿌꾸면상좋창",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1216/22/thumb/1797428464934640_R_7.jpg",
    "date": "2026-12-16 22:35:44",
-   "views": "1516",
+   "views": "1518",
    "duration": "0:36",
    "url": "https://vod.afreecatv.com/player/215492725",
    "keywords": [
@@ -2298,7 +2330,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261216_947_d4dfccbb-5414-469e-8c49-35ca02348ea6_45343947_r&column=2&t=1797402542",
    "date": "2026-12-16 15:28:20",
-   "views": "62",
+   "views": "63",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/215459735",
    "keywords": [
