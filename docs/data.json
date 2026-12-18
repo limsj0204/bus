@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18 18:35",
+ "updated_at": "2026-12-18 18:40",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-18 07:20:59",
+   "newest": "2026-12-18 18:30:21",
    "backfill_days": 7,
    "last_rescan": "2026-12-18 18:00:33"
   },
@@ -1723,9 +1723,41 @@
     "분좋카 / 나무심기 / 버츄얼라이브 월드컵 / 송어 랩배틀"
    ],
    "checked": "2026-12-18 10:25:23"
+  },
+  "299399381": {
+   "titles": [
+    "강만식 안녕하세요~~! 오늘은 노래 클립들 주행갑니다"
+   ],
+   "checked": "2026-12-18 18:40:18"
   }
  },
  "items": [
+  {
+   "id": "215637969",
+   "type": "CLIP",
+   "title": "[소통 만식] 조만간 실버팰리스 컨텐츠할 것 같다는 강만식(feat. 어둠우주기사님, 양도끼님)",
+   "streamer_id": "denope",
+   "streamer_nick": "드높이denope",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261218/457/34b85089-e188-403d-a64e-e1f7e0236598/45388457_r.jpg",
+   "date": "2026-12-18 18:30:21",
+   "views": "1",
+   "duration": "1:06",
+   "url": "https://vod.afreecatv.com/player/215637969",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "rkdakstlr911"
+   ],
+   "origin_nick": "강만식",
+   "org_title_no": "",
+   "org_timestamp": "1797586221",
+   "broad_no": "299399381",
+   "b_title": "[소통 만식] 조만간 실버팰리스 컨텐츠할 것 같다는 강만식(feat. 어둠우주기사님, 양도끼님)",
+   "title_history": [],
+   "broad_title": "강만식 안녕하세요~~! 오늘은 노래 클립들 주행갑니다",
+   "unedited": false
+  },
   {
    "id": "215613555",
    "type": "CATCH",
@@ -1942,7 +1974,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261217_22412445_1_r",
    "date": "2026-12-17 11:29:28",
-   "views": "980",
+   "views": "981",
    "duration": "0:27",
    "url": "https://vod.afreecatv.com/player/215531797",
    "keywords": [
@@ -2098,7 +2130,7 @@
    "streamer_nick": "뿌꾸면상좋창",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1216/22/thumb/1797428464934640_R_7.jpg",
    "date": "2026-12-16 22:35:44",
-   "views": "2622",
+   "views": "2635",
    "duration": "0:36",
    "url": "https://vod.afreecatv.com/player/215492725",
    "keywords": [
@@ -2410,7 +2442,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261216/775/4a1b7901-e718-472d-a6f8-3ed0f3488e8d/45343775_r.jpg",
    "date": "2026-12-16 15:15:48",
-   "views": "123",
+   "views": "124",
    "duration": "0:43",
    "url": "https://vod.afreecatv.com/player/215459107",
    "keywords": [
