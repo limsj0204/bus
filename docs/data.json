@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18 09:45",
+ "updated_at": "2026-12-18 09:50",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -13,7 +13,7 @@
    "last_rescan": "2026-12-18 09:00:35"
   },
   "도끼|CATCH": {
-   "newest": "2026-12-17 22:02:35",
+   "newest": "2026-12-18 09:45:48",
    "backfill_days": 7,
    "last_rescan": "2026-12-18 09:00:35"
   },
@@ -1708,7 +1708,7 @@
     "강만식 롤공장 첫 경험",
     "강만식 드릴일정 X 롤 공장 체험 X 요요랑 발로 데이트 2연승 각방 8000개"
    ],
-   "checked": "2026-12-18 09:40:26"
+   "checked": "2026-12-18 09:50:19"
   },
   "299387445": {
    "titles": [
@@ -1725,6 +1725,32 @@
   }
  },
  "items": [
+  {
+   "id": "215613555",
+   "type": "CATCH",
+   "title": "26.12.17 만식:도끼님은 대회 아니면 안한다고? 실버 팰리스 하면서 유대감 쌓여서 가볍게 하자면 할거 같은데? feat FC 본가",
+   "streamer_id": "wn0017",
+   "streamer_nick": "천사레이",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261218_22427773_1_r",
+   "date": "2026-12-18 09:45:48",
+   "views": "1",
+   "duration": "0:37",
+   "url": "https://vod.afreecatv.com/player/215613555",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "rkdakstlr911"
+   ],
+   "origin_nick": "강만식",
+   "org_title_no": "215609273",
+   "org_timestamp": "1797554748",
+   "broad_no": "299376289",
+   "b_title": "26.12.17 만식:도끼님은 대회 아니면 안한다고? 실버 팰리스 하면서 유대감 쌓여서 가볍게 하자면 할거 같은데? feat FC 본가",
+   "title_history": [],
+   "broad_title": "강만식 드릴일정 X 롤 공장 체험 X 요요랑 발로 데이트 2연승 각방 8000개",
+   "unedited": false
+  },
   {
    "id": "215609923",
    "type": "CLIP",
@@ -1915,7 +1941,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261217_22412445_1_r",
    "date": "2026-12-17 11:29:28",
-   "views": "704",
+   "views": "706",
    "duration": "0:27",
    "url": "https://vod.afreecatv.com/player/215531797",
    "keywords": [
@@ -2019,7 +2045,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261217/441/da7903fd-f777-4997-a553-8e3955b12bb7/45358441_r.jpg",
    "date": "2026-12-17 03:04:21",
-   "views": "74",
+   "views": "75",
    "duration": "2:40",
    "url": "https://vod.afreecatv.com/player/215516755",
    "keywords": [
@@ -2071,7 +2097,7 @@
    "streamer_nick": "뿌꾸면상좋창",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1216/22/thumb/1797428464934640_R_7.jpg",
    "date": "2026-12-16 22:35:44",
-   "views": "1754",
+   "views": "1758",
    "duration": "0:36",
    "url": "https://vod.afreecatv.com/player/215492725",
    "keywords": [
@@ -2097,7 +2123,7 @@
    "streamer_nick": "방송인지",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261216_22403437_1_r",
    "date": "2026-12-16 20:54:57",
-   "views": "119",
+   "views": "120",
    "duration": "0:47",
    "url": "https://vod.afreecatv.com/player/215483585",
    "keywords": [
