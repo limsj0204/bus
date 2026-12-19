@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19 17:35",
+ "updated_at": "2026-12-19 17:40",
  "authors": [
   "양도끼"
  ],
@@ -10,6 +10,23 @@
   "양도끼": 12.0
  },
  "items": [
+  {
+   "id": "215724401",
+   "type": "POST",
+   "title": "다시보기(vod) 영상이 구독플러스 공개로 전환되었습니다",
+   "content": "해당 공지는 개인정보유출 이슈로 인한 임시방편으로 어느정도 조치를 취한 후 괜찮다고 판단되면 다시 공개로 전환할 예정입니다!너른 양해 부탁드리겠습니다",
+   "date": "2026-12-19 17:37:52",
+   "url": "https://www.sooplive.com/station/yangdoki/post/215724401",
+   "author_id": "yangdoki",
+   "author_nick": "양도끼",
+   "station_id": "yangdoki",
+   "station_nick": "양도끼",
+   "thumbnail": null,
+   "photos": 0,
+   "views": 431,
+   "likes": 57,
+   "comments": 13
+  },
   {
    "id": "215648417",
    "type": "POST",
@@ -23,7 +40,7 @@
    "station_nick": "양도끼",
    "thumbnail": null,
    "photos": 0,
-   "views": 853,
+   "views": 855,
    "likes": 83,
    "comments": 17
   },
@@ -40,7 +57,7 @@
    "station_nick": "양도끼",
    "thumbnail": "https://stimg.sooplive.com/NORMAL_BBS/9/26435439/97301797593122380.png",
    "photos": 1,
-   "views": 664,
+   "views": 667,
    "likes": 79,
    "comments": 14
   },
@@ -57,7 +74,7 @@
    "station_nick": "양도끼",
    "thumbnail": null,
    "photos": 0,
-   "views": 1644,
+   "views": 1645,
    "likes": 162,
    "comments": 39
   },
@@ -108,7 +125,7 @@
    "station_nick": "양도끼",
    "thumbnail": "https://stimg.sooplive.com/NORMAL_BBS/9/26435439/59631797434954208.png",
    "photos": 1,
-   "views": 1709,
+   "views": 1710,
    "likes": 95,
    "comments": 12
   },
@@ -210,7 +227,7 @@
    "station_nick": "양도끼",
    "thumbnail": "https://stimg.sooplive.com/NORMAL_BBS/9/26435439/57271797157975170.png",
    "photos": 1,
-   "views": 3608,
+   "views": 3609,
    "likes": 94,
    "comments": 1
   },
