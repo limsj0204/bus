@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19 15:20",
+ "updated_at": "2026-12-19 15:25",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-19 10:55:22",
+   "newest": "2026-12-19 15:21:12",
    "backfill_days": 7,
    "last_rescan": "2026-12-19 15:00:45"
   },
@@ -1764,7 +1764,7 @@
    "titles": [
     "카페를 탈탈탈탈 털어보쟈링"
    ],
-   "checked": "2026-12-19 05:30:28"
+   "checked": "2026-12-19 15:25:21"
   },
   "299410301": {
    "titles": [
@@ -1780,6 +1780,32 @@
   }
  },
  "items": [
+  {
+   "id": "215715347",
+   "type": "CLIP",
+   "title": "양도끼: 영국은 영어 써요? (w.영국 유학 다녀온 대월향) / 빙밍 반응 (💚이제야 안 영어가 영국어인 이유)",
+   "streamer_id": "crew124",
+   "streamer_nick": "펠레르",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261219_45411347_1_r&column=2&t=1797661449",
+   "date": "2026-12-19 15:21:12",
+   "views": "7",
+   "duration": "2:12",
+   "url": "https://vod.afreecatv.com/player/215715347",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "tleod1818"
+   ],
+   "origin_nick": "빙밍_",
+   "org_title_no": "215679869",
+   "org_timestamp": "1797661272",
+   "broad_no": "299396473",
+   "b_title": "양도끼: 영국은 영어 써요? (w.영국 유학 다녀온 대월향) / 빙밍 반응 (💚이제야 안 영어가 영국어인 이유)",
+   "title_history": [],
+   "broad_title": "카페를 탈탈탈탈 털어보쟈링",
+   "unedited": false
+  },
   {
    "id": "215682717",
    "type": "CLIP",
@@ -1918,7 +1944,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261218/807/2b8ecb3c-47a2-47f7-b6d2-949b88db0814/45395807_r.jpg",
    "date": "2026-12-18 22:03:28",
-   "views": "145",
+   "views": "146",
    "duration": "2:51",
    "url": "https://vod.afreecatv.com/player/215658405",
    "keywords": [
@@ -2100,7 +2126,7 @@
    "streamer_nick": "비온뒤또비.",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261218_45380861_1_r",
    "date": "2026-12-18 04:32:23",
-   "views": "60",
+   "views": "61",
    "duration": "1:53",
    "url": "https://vod.afreecatv.com/player/215605455",
    "keywords": [
@@ -2256,7 +2282,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261217_22412445_1_r",
    "date": "2026-12-17 11:29:28",
-   "views": "1259",
+   "views": "1260",
    "duration": "0:27",
    "url": "https://vod.afreecatv.com/player/215531797",
    "keywords": [
@@ -2412,7 +2438,7 @@
    "streamer_nick": "뿌꾸면상좋창",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1216/22/thumb/1797428464934640_R_7.jpg",
    "date": "2026-12-16 22:35:44",
-   "views": "3650",
+   "views": "3654",
    "duration": "0:36",
    "url": "https://vod.afreecatv.com/player/215492725",
    "keywords": [
@@ -2542,7 +2568,7 @@
    "streamer_nick": "SINACHANDETH",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261216/979/7e782e23-5bbb-44bb-9be8-88e404489f69/22399979_r.jpg",
    "date": "2026-12-16 17:30:48",
-   "views": "229",
+   "views": "230",
    "duration": "0:42",
    "url": "https://vod.afreecatv.com/player/215466775",
    "keywords": [
