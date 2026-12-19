@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19 21:35",
+ "updated_at": "2026-12-19 21:40",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-19 20:23:14",
+   "newest": "2026-12-19 21:39:53",
    "backfill_days": 7,
    "last_rescan": "2026-12-19 21:00:54"
   },
@@ -18,12 +18,12 @@
    "last_rescan": "2026-12-19 21:00:54"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-19 20:04:09",
+   "newest": "2026-12-19 21:39:53",
    "backfill_days": 7,
    "last_rescan": "2026-12-19 21:00:54"
   },
   "단코한끼|CATCH": {
-   "newest": "2026-12-19 21:04:11",
+   "newest": "2026-12-19 21:36:26",
    "backfill_days": 7,
    "last_rescan": "2026-12-19 21:00:54"
   },
@@ -1795,7 +1795,7 @@
    "streamer_nick": "헤켄",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261219/941/f12a5aa8-a846-4ebe-b25d-85aea9c5107d/45417941_r.jpg",
    "date": "2026-12-19 20:23:14",
-   "views": "33",
+   "views": "34",
    "duration": "1:02",
    "url": "https://vod.afreecatv.com/player/215738303",
    "keywords": [
@@ -1821,7 +1821,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261219_45411347_1_r&column=2&t=1797661449",
    "date": "2026-12-19 15:21:12",
-   "views": "105",
+   "views": "108",
    "duration": "2:12",
    "url": "https://vod.afreecatv.com/player/215715347",
    "keywords": [
@@ -1977,7 +1977,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261218/807/2b8ecb3c-47a2-47f7-b6d2-949b88db0814/45395807_r.jpg",
    "date": "2026-12-18 22:03:28",
-   "views": "165",
+   "views": "166",
    "duration": "2:51",
    "url": "https://vod.afreecatv.com/player/215658405",
    "keywords": [
@@ -2471,7 +2471,7 @@
    "streamer_nick": "뿌꾸면상좋창",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1216/22/thumb/1797428464934640_R_7.jpg",
    "date": "2026-12-16 22:35:44",
-   "views": "3840",
+   "views": "3843",
    "duration": "0:36",
    "url": "https://vod.afreecatv.com/player/215492725",
    "keywords": [
