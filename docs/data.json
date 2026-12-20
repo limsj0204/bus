@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20 18:50",
+ "updated_at": "2026-12-20 18:55",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-20 17:47:18",
+   "newest": "2026-12-20 18:54:49",
    "backfill_days": 7,
    "last_rescan": "2026-12-20 18:00:36"
   },
@@ -1787,12 +1787,45 @@
   },
   "299445329": {
    "titles": [
-    "천타버스 한정 굿즈 마지막날입니다"
+    "천타버스 한정 굿즈 마지막날입니다",
+    "굿즈 완판 감사드립니다"
    ],
-   "checked": "2026-12-20 18:20:24"
+   "checked": "2026-12-20 18:55:23"
+  },
+  "299446547": {
+   "titles": [
+    "7시 소아온 보러온 나!! :3"
+   ],
+   "checked": "2026-12-20 18:55:23"
   }
  },
  "items": [
+  {
+   "id": "215818165",
+   "type": "CLIP",
+   "title": "페이커처럼 메이플 하는 도끼님 / 빙밍 반응",
+   "streamer_id": "tirtirmo",
+   "streamer_nick": "빙이닝",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261220/077/3682a765-a632-4c6c-b235-9160fd386794/45440077_r.jpg",
+   "date": "2026-12-20 18:54:49",
+   "views": "0",
+   "duration": "1:40",
+   "url": "https://vod.afreecatv.com/player/215818165",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "tleod1818"
+   ],
+   "origin_nick": "빙밍_",
+   "org_title_no": "",
+   "org_timestamp": "1797760489",
+   "broad_no": "299446547",
+   "b_title": "페이커처럼 메이플 하는 도끼님 / 빙밍 반응",
+   "title_history": [],
+   "broad_title": "7시 소아온 보러온 나!! :3",
+   "unedited": false
+  },
   {
    "id": "215813109",
    "type": "CLIP",
@@ -1816,7 +1849,7 @@
    "broad_no": "299445329",
    "b_title": "영국은 영어 쓰냐는 양도끼 보다가 영어가 영국어인걸 처음 안 빙밍 / 천양 반응",
    "title_history": [],
-   "broad_title": "천타버스 한정 굿즈 마지막날입니다",
+   "broad_title": "굿즈 완판 감사드립니다",
    "unedited": false
   },
   {
@@ -1827,7 +1860,7 @@
    "streamer_nick": "스밀로돈_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261220/689/98ed5942-6fa1-4756-b805-f296923a688b/45438689_r.jpg",
    "date": "2026-12-20 17:46:10",
-   "views": "13",
+   "views": "14",
    "duration": "2:03",
    "url": "https://vod.afreecatv.com/player/215813041",
    "keywords": [
@@ -1842,7 +1875,7 @@
    "broad_no": "299445329",
    "b_title": "양도끼 보고 한술 더 뜨는 빙밍 / 천양 반응",
    "title_history": [],
-   "broad_title": "천타버스 한정 굿즈 마지막날입니다",
+   "broad_title": "굿즈 완판 감사드립니다",
    "unedited": false
   },
   {
@@ -1853,7 +1886,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1220/18/thumb/1797757402917824_R_7.jpg",
    "date": "2026-12-20 17:44:36",
-   "views": "26",
+   "views": "31",
    "duration": "0:44",
    "url": "https://vod.afreecatv.com/player/215812945",
    "keywords": [
@@ -1868,7 +1901,7 @@
    "broad_no": "299445329",
    "b_title": "버터플라이 노래 끊겨도 시원하게 부르는 양도끼 / 천양 반응",
    "title_history": [],
-   "broad_title": "천타버스 한정 굿즈 마지막날입니다",
+   "broad_title": "굿즈 완판 감사드립니다",
    "unedited": false
   },
   {
