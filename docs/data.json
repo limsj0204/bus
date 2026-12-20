@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20 20:35",
+ "updated_at": "2026-12-20 20:40",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-20 20:02:47",
+   "newest": "2026-12-20 20:38:04",
    "backfill_days": 7,
    "last_rescan": "2026-12-20 18:00:36"
   },
@@ -1822,10 +1822,36 @@
    "titles": [
     "일요일의 햇비 ^ㅇ^"
    ],
-   "checked": "2026-12-20 20:30:40"
+   "checked": "2026-12-20 20:40:29"
   }
  },
  "items": [
+  {
+   "id": "215828047",
+   "type": "CLIP",
+   "title": "[햇비 반응] 지피티의 스파이더맨 코스프레에 경악한 제갈금자, 양도끼, 마이곰이",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261220/485/cd763a3f-8e80-4953-bca6-7bd36155b668/45443485_r.jpg",
+   "date": "2026-12-20 20:38:04",
+   "views": "6",
+   "duration": "0:35",
+   "url": "https://vod.afreecatv.com/player/215828047",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "htvv2i"
+   ],
+   "origin_nick": "햇비",
+   "org_title_no": "",
+   "org_timestamp": "1797766684",
+   "broad_no": "299446891",
+   "b_title": "[햇비 반응] 지피티의 스파이더맨 코스프레에 경악한 제갈금자, 양도끼, 마이곰이",
+   "title_history": [],
+   "broad_title": "일요일의 햇비 ^ㅇ^",
+   "unedited": false
+  },
   {
    "id": "215824595",
    "type": "CLIP",
@@ -1834,7 +1860,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261220/265/76995bf7-28a3-43da-bed5-c276cda1541f/45442265_r.jpg",
    "date": "2026-12-20 20:02:47",
-   "views": "17",
+   "views": "19",
    "duration": "2:30",
    "url": "https://vod.afreecatv.com/player/215824595",
    "keywords": [
@@ -1860,7 +1886,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261220/073/1791dae5-1d93-4919-84ff-21c9af6b10c3/45442073_r.jpg",
    "date": "2026-12-20 19:57:08",
-   "views": "23",
+   "views": "25",
    "duration": "2:31",
    "url": "https://vod.afreecatv.com/player/215823967",
    "keywords": [
@@ -1912,7 +1938,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261220/531/f17bfb2b-adef-4005-b0c7-67ea0e9e8753/45441531_r.jpg",
    "date": "2026-12-20 19:38:44",
-   "views": "40",
+   "views": "41",
    "duration": "4:06",
    "url": "https://vod.afreecatv.com/player/215822241",
    "keywords": [
@@ -1964,7 +1990,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261220/299/a67eb2f7-1099-4fe2-9792-ffc76528ad2d/45440299_r.jpg",
    "date": "2026-12-20 19:03:01",
-   "views": "20",
+   "views": "22",
    "duration": "2:27",
    "url": "https://vod.afreecatv.com/player/215818895",
    "keywords": [
@@ -2094,7 +2120,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1220/18/thumb/1797757402917824_R_7.jpg",
    "date": "2026-12-20 17:44:36",
-   "views": "69",
+   "views": "71",
    "duration": "0:44",
    "url": "https://vod.afreecatv.com/player/215812945",
    "keywords": [
@@ -2796,7 +2822,7 @@
    "streamer_nick": "뿌꾸면상좋창",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1216/22/thumb/1797428464934640_R_7.jpg",
    "date": "2026-12-16 22:35:44",
-   "views": "4108",
+   "views": "4110",
    "duration": "0:36",
    "url": "https://vod.afreecatv.com/player/215492725",
    "keywords": [
