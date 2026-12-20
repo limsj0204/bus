@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20 19:35",
+ "updated_at": "2026-12-20 19:40",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-20 19:03:01",
+   "newest": "2026-12-20 19:38:44",
    "backfill_days": 7,
    "last_rescan": "2026-12-20 18:00:36"
   },
@@ -1796,16 +1796,80 @@
    "titles": [
     "7시 소아온 보러온 나!! :3"
    ],
-   "checked": "2026-12-20 19:05:39"
+   "checked": "2026-12-20 19:40:25"
   },
   "299441265": {
    "titles": [
     "무서벙요 8ㅁ8"
    ],
-   "checked": "2026-12-20 19:05:39"
+   "checked": "2026-12-20 19:40:25"
+  },
+  "299448183": {
+   "titles": [
+    "따린 등장!ㅣN커넥트 응원 한번씩 부탁드립니당"
+   ],
+   "checked": "2026-12-20 19:40:25"
+  },
+  "299441565": {
+   "titles": [
+    "브산동 끼리 겜 좀 해보자"
+   ],
+   "checked": "2026-12-20 19:40:25"
   }
  },
  "items": [
+  {
+   "id": "215822241",
+   "type": "CLIP",
+   "title": "[따린 반응] 머잘알 민결희, 따린, 양도끼 보고 레드윙즈 송년회 스코프 쬐는 머독 (1/2)",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261220/531/f17bfb2b-adef-4005-b0c7-67ea0e9e8753/45441531_r.jpg",
+   "date": "2026-12-20 19:38:44",
+   "views": "1",
+   "duration": "4:06",
+   "url": "https://vod.afreecatv.com/player/215822241",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "insome0319"
+   ],
+   "origin_nick": "따린",
+   "org_title_no": "",
+   "org_timestamp": "1797763124",
+   "broad_no": "299448183",
+   "b_title": "[따린 반응] 머잘알 민결희, 따린, 양도끼 보고 레드윙즈 송년회 스코프 쬐는 머독 (1/2)",
+   "title_history": [],
+   "broad_title": "따린 등장!ㅣN커넥트 응원 한번씩 부탁드립니당",
+   "unedited": false
+  },
+  {
+   "id": "215822231",
+   "type": "CLIP",
+   "title": "페이커처럼 메이플 하는 양도끼 / 마왕 반응",
+   "streamer_id": "kid147147",
+   "streamer_nick": "boraJoa●",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261220/529/b3b470d6-554e-4ea8-a59f-f46e738debbf/45441529_r.jpg",
+   "date": "2026-12-20 19:38:40",
+   "views": "0",
+   "duration": "1:13",
+   "url": "https://vod.afreecatv.com/player/215822231",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "mawang0216"
+   ],
+   "origin_nick": "마왕0216",
+   "org_title_no": "",
+   "org_timestamp": "1797763120",
+   "broad_no": "299441565",
+   "b_title": "페이커처럼 메이플 하는 양도끼 / 마왕 반응",
+   "title_history": [],
+   "broad_title": "브산동 끼리 겜 좀 해보자",
+   "unedited": false
+  },
   {
    "id": "215818895",
    "type": "CLIP",
@@ -1814,7 +1878,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261220/299/a67eb2f7-1099-4fe2-9792-ffc76528ad2d/45440299_r.jpg",
    "date": "2026-12-20 19:03:01",
-   "views": "13",
+   "views": "14",
    "duration": "2:27",
    "url": "https://vod.afreecatv.com/player/215818895",
    "keywords": [
@@ -1892,7 +1956,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261220_701_ca98e7f8-942e-4be4-8b1c-8798e21f06d5_45438701_r&column=2&t=1797756529",
    "date": "2026-12-20 17:47:18",
-   "views": "40",
+   "views": "41",
    "duration": "1:58",
    "url": "https://vod.afreecatv.com/player/215813109",
    "keywords": [
