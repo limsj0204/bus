@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20 19:40",
+ "updated_at": "2026-12-20 19:45",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-20 19:38:44",
+   "newest": "2026-12-20 19:41:02",
    "backfill_days": 7,
    "last_rescan": "2026-12-20 18:00:36"
   },
@@ -1819,6 +1819,32 @@
  },
  "items": [
   {
+   "id": "215822441",
+   "type": "CLIP",
+   "title": "[따린 반응] 머잘알 민결희, 따린, 양도끼 보고 레드윙즈 송년회 스코프 쬐는 머독 (2/2)",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261220/597/30573641-bb80-4438-a552-7d5d6acaa541/45441597_r.jpg",
+   "date": "2026-12-20 19:41:02",
+   "views": "4",
+   "duration": "1:24",
+   "url": "https://vod.afreecatv.com/player/215822441",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "insome0319"
+   ],
+   "origin_nick": "따린",
+   "org_title_no": "",
+   "org_timestamp": "1797763262",
+   "broad_no": "299448183",
+   "b_title": "[따린 반응] 머잘알 민결희, 따린, 양도끼 보고 레드윙즈 송년회 스코프 쬐는 머독 (2/2)",
+   "title_history": [],
+   "broad_title": "따린 등장!ㅣN커넥트 응원 한번씩 부탁드립니당",
+   "unedited": false
+  },
+  {
    "id": "215822241",
    "type": "CLIP",
    "title": "[따린 반응] 머잘알 민결희, 따린, 양도끼 보고 레드윙즈 송년회 스코프 쬐는 머독 (1/2)",
@@ -1826,7 +1852,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261220/531/f17bfb2b-adef-4005-b0c7-67ea0e9e8753/45441531_r.jpg",
    "date": "2026-12-20 19:38:44",
-   "views": "1",
+   "views": "7",
    "duration": "4:06",
    "url": "https://vod.afreecatv.com/player/215822241",
    "keywords": [
@@ -1852,7 +1878,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261220/529/b3b470d6-554e-4ea8-a59f-f46e738debbf/45441529_r.jpg",
    "date": "2026-12-20 19:38:40",
-   "views": "0",
+   "views": "1",
    "duration": "1:13",
    "url": "https://vod.afreecatv.com/player/215822231",
    "keywords": [
@@ -1904,7 +1930,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261220/237/fdfd3af9-b403-4ac7-97ad-ce781e0f7fc1/45440237_r.jpg",
    "date": "2026-12-20 19:00:58",
-   "views": "6",
+   "views": "7",
    "duration": "1:30",
    "url": "https://vod.afreecatv.com/player/215818715",
    "keywords": [
@@ -1930,7 +1956,7 @@
    "streamer_nick": "빙이닝",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261220/077/3682a765-a632-4c6c-b235-9160fd386794/45440077_r.jpg",
    "date": "2026-12-20 18:54:49",
-   "views": "9",
+   "views": "10",
    "duration": "1:40",
    "url": "https://vod.afreecatv.com/player/215818165",
    "keywords": [
@@ -1956,7 +1982,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261220_701_ca98e7f8-942e-4be4-8b1c-8798e21f06d5_45438701_r&column=2&t=1797756529",
    "date": "2026-12-20 17:47:18",
-   "views": "41",
+   "views": "42",
    "duration": "1:58",
    "url": "https://vod.afreecatv.com/player/215813109",
    "keywords": [
@@ -2008,7 +2034,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1220/18/thumb/1797757402917824_R_7.jpg",
    "date": "2026-12-20 17:44:36",
-   "views": "47",
+   "views": "48",
    "duration": "0:44",
    "url": "https://vod.afreecatv.com/player/215812945",
    "keywords": [
@@ -2710,7 +2736,7 @@
    "streamer_nick": "뿌꾸면상좋창",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1216/22/thumb/1797428464934640_R_7.jpg",
    "date": "2026-12-16 22:35:44",
-   "views": "4095",
+   "views": "4096",
    "duration": "0:36",
    "url": "https://vod.afreecatv.com/player/215492725",
    "keywords": [
