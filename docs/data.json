@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20 17:45",
+ "updated_at": "2026-12-20 17:50",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-20 03:54:56",
+   "newest": "2026-12-20 17:47:18",
    "backfill_days": 7,
    "last_rescan": "2026-12-20 15:00:37"
   },
@@ -1789,10 +1789,62 @@
    "titles": [
     "천타버스 한정 굿즈 마지막날입니다"
    ],
-   "checked": "2026-12-20 17:45:24"
+   "checked": "2026-12-20 17:50:24"
   }
  },
  "items": [
+  {
+   "id": "215813109",
+   "type": "CLIP",
+   "title": "영국은 영어 쓰냐는 양도끼 보다가 영어가 영국어인걸 처음 안 빙밍 / 천양 반응",
+   "streamer_id": "crew124",
+   "streamer_nick": "펠레르",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261220_701_ca98e7f8-942e-4be4-8b1c-8798e21f06d5_45438701_r&column=2&t=1797756529",
+   "date": "2026-12-20 17:47:18",
+   "views": "5",
+   "duration": "1:58",
+   "url": "https://vod.afreecatv.com/player/215813109",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "243000"
+   ],
+   "origin_nick": "천양",
+   "org_title_no": "",
+   "org_timestamp": "1797756438",
+   "broad_no": "299445329",
+   "b_title": "영국은 영어 쓰냐는 양도끼 보다가 영어가 영국어인걸 처음 안 빙밍 / 천양 반응",
+   "title_history": [],
+   "broad_title": "천타버스 한정 굿즈 마지막날입니다",
+   "unedited": false
+  },
+  {
+   "id": "215813041",
+   "type": "CLIP",
+   "title": "양도끼 보고 한술 더 뜨는 빙밍 / 천양 반응",
+   "streamer_id": "smilodon17",
+   "streamer_nick": "스밀로돈_",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261220/689/98ed5942-6fa1-4756-b805-f296923a688b/45438689_r.jpg",
+   "date": "2026-12-20 17:46:10",
+   "views": "1",
+   "duration": "2:03",
+   "url": "https://vod.afreecatv.com/player/215813041",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "243000"
+   ],
+   "origin_nick": "천양",
+   "org_title_no": "",
+   "org_timestamp": "1797756370",
+   "broad_no": "299445329",
+   "b_title": "양도끼 보고 한술 더 뜨는 빙밍 / 천양 반응",
+   "title_history": [],
+   "broad_title": "천타버스 한정 굿즈 마지막날입니다",
+   "unedited": false
+  },
   {
    "id": "215812945",
    "type": "CATCH",
@@ -2503,7 +2555,7 @@
    "streamer_nick": "뿌꾸면상좋창",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1216/22/thumb/1797428464934640_R_7.jpg",
    "date": "2026-12-16 22:35:44",
-   "views": "4067",
+   "views": "4068",
    "duration": "0:36",
    "url": "https://vod.afreecatv.com/player/215492725",
    "keywords": [
