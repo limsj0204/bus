@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20 17:40",
+ "updated_at": "2026-12-20 17:45",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -13,7 +13,7 @@
    "last_rescan": "2026-12-20 15:00:37"
   },
   "도끼|CATCH": {
-   "newest": "2026-12-20 04:25:06",
+   "newest": "2026-12-20 17:44:36",
    "backfill_days": 7,
    "last_rescan": "2026-12-20 15:00:37"
   },
@@ -1784,9 +1784,41 @@
     "🧡포쌤있나요? 포켓몬 하이퍼드 강화의신이시여 도와주시옵서서"
    ],
    "checked": "2026-12-20 01:55:24"
+  },
+  "299445329": {
+   "titles": [
+    "천타버스 한정 굿즈 마지막날입니다"
+   ],
+   "checked": "2026-12-20 17:45:24"
   }
  },
  "items": [
+  {
+   "id": "215812945",
+   "type": "CATCH",
+   "title": "버터플라이 노래 끊겨도 시원하게 부르는 양도끼 / 천양 반응",
+   "streamer_id": "crew124",
+   "streamer_nick": "펠레르",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261220/529/19d6ff8e-82cb-40a1-9ab6-3690af027eef/22466529_r.jpg",
+   "date": "2026-12-20 17:44:36",
+   "views": "0",
+   "duration": "0:44",
+   "url": "https://vod.afreecatv.com/player/215812945",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "243000"
+   ],
+   "origin_nick": "천양",
+   "org_title_no": "",
+   "org_timestamp": "1797756276",
+   "broad_no": "299445329",
+   "b_title": "버터플라이 노래 끊겨도 시원하게 부르는 양도끼 / 천양 반응",
+   "title_history": [],
+   "broad_title": "천타버스 한정 굿즈 마지막날입니다",
+   "unedited": false
+  },
   {
    "id": "215738303",
    "type": "CLIP",
@@ -2107,7 +2139,7 @@
    "streamer_nick": "천사레이",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261218_22427773_1_r",
    "date": "2026-12-18 09:45:48",
-   "views": "239",
+   "views": "240",
    "duration": "0:37",
    "url": "https://vod.afreecatv.com/player/215613555",
    "keywords": [
@@ -2471,7 +2503,7 @@
    "streamer_nick": "뿌꾸면상좋창",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1216/22/thumb/1797428464934640_R_7.jpg",
    "date": "2026-12-16 22:35:44",
-   "views": "4064",
+   "views": "4067",
    "duration": "0:36",
    "url": "https://vod.afreecatv.com/player/215492725",
    "keywords": [
