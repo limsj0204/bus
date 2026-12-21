@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21 21:33",
+ "updated_at": "2026-12-21 21:35",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-21 20:53:47",
+   "newest": "2026-12-21 21:34:05",
    "backfill_days": 7,
    "last_rescan": "2026-12-21 21:00:35"
   },
@@ -23,12 +23,12 @@
    "last_rescan": "2026-12-21 21:00:35"
   },
   "단코한끼|CATCH": {
-   "newest": "2026-12-21 19:09:34",
+   "newest": "2026-12-21 21:34:01",
    "backfill_days": 7,
    "last_rescan": "2026-12-21 21:00:35"
   },
   "함장|CLIP": {
-   "newest": "2026-12-15 21:36:55",
+   "newest": "2026-12-21 21:34:05",
    "backfill_days": 7,
    "last_rescan": "2026-12-21 21:00:35"
   },
@@ -1871,10 +1871,62 @@
    "titles": [
     "카페 보기"
    ],
-   "checked": "2026-12-21 21:05:24"
+   "checked": "2026-12-21 21:35:25"
   }
  },
  "items": [
+  {
+   "id": "215914401",
+   "type": "CLIP",
+   "title": "도끼님이 은근히 바보라는 햇비님 ㅋㅋㅋㅋ",
+   "streamer_id": "nbazzi1245",
+   "streamer_nick": "귀찮은배찌",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261221/615/e08c4136-9b7f-4349-b709-d7bf0cce582c/45466615_r.jpg",
+   "date": "2026-12-21 21:34:05",
+   "views": "0",
+   "duration": "1:29",
+   "url": "https://vod.afreecatv.com/player/215914401",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "htvv2i"
+   ],
+   "origin_nick": "햇비",
+   "org_title_no": "",
+   "org_timestamp": "1797856445",
+   "broad_no": "299467845",
+   "b_title": "도끼님이 은근히 바보라는 햇비님 ㅋㅋㅋㅋ",
+   "title_history": [],
+   "broad_title": "카페 보기",
+   "unedited": false
+  },
+  {
+   "id": "215914393",
+   "type": "CLIP",
+   "title": "[햇비 반응] 양도끼 : 영국은 영어 써요?",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261221/609/74d711f7-65b3-4f2e-8914-3b0144401a34/45466609_r.jpg",
+   "date": "2026-12-21 21:34:02",
+   "views": "0",
+   "duration": "1:30",
+   "url": "https://vod.afreecatv.com/player/215914393",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "htvv2i"
+   ],
+   "origin_nick": "햇비",
+   "org_title_no": "",
+   "org_timestamp": "1797856442",
+   "broad_no": "299467845",
+   "b_title": "[햇비 반응] 양도끼 : 영국은 영어 써요?",
+   "title_history": [],
+   "broad_title": "카페 보기",
+   "unedited": false
+  },
   {
    "id": "215910329",
    "type": "CLIP",
@@ -1935,7 +1987,7 @@
    "streamer_nick": "라트",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261221_041_e48e850b-7d78-4a8c-af4f-52021249fe1b_45465041_r&column=2&t=1797855234",
    "date": "2026-12-21 20:52:49",
-   "views": "21",
+   "views": "22",
    "duration": "0:51",
    "url": "https://vod.afreecatv.com/player/215910199",
    "keywords": [
@@ -2039,7 +2091,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261221/613/b64ef99d-9588-4319-a994-2b6ef4c2bec1/45464613_r.jpg",
    "date": "2026-12-21 20:43:08",
-   "views": "204",
+   "views": "213",
    "duration": "1:54",
    "url": "https://vod.afreecatv.com/player/215909127",
    "keywords": [
@@ -2065,7 +2117,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261221_871_cd553d2b-8d23-4b0b-9b10-36433e6b5fff_45461871_r&column=2&t=1797847420",
    "date": "2026-12-21 18:58:03",
-   "views": "63",
+   "views": "66",
    "duration": "1:43",
    "url": "https://vod.afreecatv.com/player/215900657",
    "keywords": [
@@ -2507,7 +2559,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261220/299/a67eb2f7-1099-4fe2-9792-ffc76528ad2d/45440299_r.jpg",
    "date": "2026-12-20 19:03:01",
-   "views": "71",
+   "views": "72",
    "duration": "2:27",
    "url": "https://vod.afreecatv.com/player/215818895",
    "keywords": [
@@ -2585,7 +2637,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261220_701_ca98e7f8-942e-4be4-8b1c-8798e21f06d5_45438701_r&column=2&t=1797756529",
    "date": "2026-12-20 17:47:18",
-   "views": "229",
+   "views": "230",
    "duration": "1:58",
    "url": "https://vod.afreecatv.com/player/215813109",
    "keywords": [
@@ -2637,7 +2689,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1220/18/thumb/1797757402917824_R_7.jpg",
    "date": "2026-12-20 17:44:36",
-   "views": "776",
+   "views": "777",
    "duration": "0:44",
    "url": "https://vod.afreecatv.com/player/215812945",
    "keywords": [
