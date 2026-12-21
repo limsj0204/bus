@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22 03:40",
+ "updated_at": "2026-12-22 03:45",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-22 03:16:05",
+   "newest": "2026-12-22 03:40:59",
    "backfill_days": 7,
    "last_rescan": "2026-12-22 03:00:31"
   },
@@ -1876,7 +1876,7 @@
     "한국 고시원을 배경으로 한 공포게임",
     "재미가 있었다~"
    ],
-   "checked": "2026-12-22 03:40:24"
+   "checked": "2026-12-22 03:45:25"
   },
   "299473979": {
    "titles": [
@@ -1887,6 +1887,32 @@
   }
  },
  "items": [
+  {
+   "id": "215946561",
+   "type": "CLIP",
+   "title": "양도끼 : 영국은 영어 써요? / 햇비 반응",
+   "streamer_id": "fkdlsrmfls1",
+   "streamer_nick": "슈진",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261222_45475551_1_r",
+   "date": "2026-12-22 03:40:59",
+   "views": "0",
+   "duration": "1:10",
+   "url": "https://vod.afreecatv.com/player/215946561",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "htvv2i"
+   ],
+   "origin_nick": "햇비",
+   "org_title_no": "215934471",
+   "org_timestamp": "1797878459",
+   "broad_no": "299467845",
+   "b_title": "양도끼 : 영국은 영어 써요? / 햇비 반응",
+   "title_history": [],
+   "broad_title": "재미가 있었다~",
+   "unedited": false
+  },
   {
    "id": "215946493",
    "type": "CATCH",
@@ -1973,7 +1999,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261222_45475075_1_r",
    "date": "2026-12-22 02:59:23",
-   "views": "6",
+   "views": "7",
    "duration": "2:12",
    "url": "https://vod.afreecatv.com/player/215944435",
    "keywords": [
@@ -2051,7 +2077,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261221_859_da976695-1c73-41ac-a2d8-2110ef342d86_45467859_r&column=2&t=1797858493",
    "date": "2026-12-21 22:06:21",
-   "views": "134",
+   "views": "135",
    "duration": "1:02",
    "url": "https://vod.afreecatv.com/player/215917757",
    "keywords": [
@@ -2077,7 +2103,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1221/23/thumb/1797862533301960_R_7.jpg",
    "date": "2026-12-21 21:57:04",
-   "views": "55",
+   "views": "56",
    "duration": "0:39",
    "url": "https://vod.afreecatv.com/player/215916743",
    "keywords": [
@@ -2311,7 +2337,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261221/613/b64ef99d-9588-4319-a994-2b6ef4c2bec1/45464613_r.jpg",
    "date": "2026-12-21 20:43:08",
-   "views": "507",
+   "views": "508",
    "duration": "1:54",
    "url": "https://vod.afreecatv.com/player/215909127",
    "keywords": [
@@ -2337,7 +2363,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261221_871_cd553d2b-8d23-4b0b-9b10-36433e6b5fff_45461871_r&column=2&t=1797847420",
    "date": "2026-12-21 18:58:03",
-   "views": "144",
+   "views": "145",
    "duration": "1:43",
    "url": "https://vod.afreecatv.com/player/215900657",
    "keywords": [
@@ -2389,7 +2415,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261221_725_4938ee5c-cc48-428d-b8ce-41929e6e65a1_45461725_r&column=2&t=1797847361",
    "date": "2026-12-21 18:50:16",
-   "views": "110",
+   "views": "111",
    "duration": "3:28",
    "url": "https://vod.afreecatv.com/player/215900137",
    "keywords": [
@@ -2571,7 +2597,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261220/235/e7826613-0a6a-4f4d-90bb-9699c49fcef2/45446235_r.jpg",
    "date": "2026-12-20 22:01:31",
-   "views": "254",
+   "views": "255",
    "duration": "0:52",
    "url": "https://vod.afreecatv.com/player/215836677",
    "keywords": [
