@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21 21:55",
+ "updated_at": "2026-12-21 22:00",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -13,7 +13,7 @@
    "last_rescan": "2026-12-21 21:00:35"
   },
   "도끼|CATCH": {
-   "newest": "2026-12-21 20:53:00",
+   "newest": "2026-12-21 21:57:04",
    "backfill_days": 7,
    "last_rescan": "2026-12-21 21:00:35"
   },
@@ -1873,9 +1873,41 @@
     "카페 보기"
    ],
    "checked": "2026-12-21 21:35:25"
+  },
+  "299473979": {
+   "titles": [
+    "🌹짜히가와써🌹"
+   ],
+   "checked": "2026-12-21 22:00:33"
   }
  },
  "items": [
+  {
+   "id": "215916743",
+   "type": "CATCH",
+   "title": "마로니의 귀칼 더빙이 \"기분째진 무잔이다!!\"로 들려버린 양도끼 / 견자희 반응",
+   "streamer_id": "crew124",
+   "streamer_nick": "펠레르",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261221/599/e8f6e648-b5e0-4fda-bc8c-1fb100925d4e/22486599_r.jpg",
+   "date": "2026-12-21 21:57:04",
+   "views": "0",
+   "duration": "0:39",
+   "url": "https://vod.afreecatv.com/player/215916743",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "gyeonjahee"
+   ],
+   "origin_nick": "견자희",
+   "org_title_no": "",
+   "org_timestamp": "1797857824",
+   "broad_no": "299473979",
+   "b_title": "마로니의 귀칼 더빙이 \"기분째진 무잔이다!!\"로 들려버린 양도끼 / 견자희 반응",
+   "title_history": [],
+   "broad_title": "🌹짜히가와써🌹",
+   "unedited": false
+  },
   {
    "id": "215914401",
    "type": "CLIP",
@@ -1962,7 +1994,7 @@
    "streamer_nick": "움직이는바지",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261221/173/3da44744-0805-4868-9dd2-d5714bc60fd4/22485173_r.jpg",
    "date": "2026-12-21 20:53:00",
-   "views": "9",
+   "views": "11",
    "duration": "0:58",
    "url": "https://vod.afreecatv.com/player/215910211",
    "keywords": [
@@ -2092,7 +2124,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261221/613/b64ef99d-9588-4319-a994-2b6ef4c2bec1/45464613_r.jpg",
    "date": "2026-12-21 20:43:08",
-   "views": "263",
+   "views": "269",
    "duration": "1:54",
    "url": "https://vod.afreecatv.com/player/215909127",
    "keywords": [
@@ -2118,7 +2150,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261221_871_cd553d2b-8d23-4b0b-9b10-36433e6b5fff_45461871_r&column=2&t=1797847420",
    "date": "2026-12-21 18:58:03",
-   "views": "75",
+   "views": "76",
    "duration": "1:43",
    "url": "https://vod.afreecatv.com/player/215900657",
    "keywords": [
@@ -2248,7 +2280,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261221_517_24f39630-3e8e-4f98-8cf2-a641da2522d9_45461517_r&column=2&t=1797847312",
    "date": "2026-12-21 18:41:11",
-   "views": "66",
+   "views": "68",
    "duration": "1:39",
    "url": "https://vod.afreecatv.com/player/215899535",
    "keywords": [
@@ -2508,7 +2540,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261220/531/f17bfb2b-adef-4005-b0c7-67ea0e9e8753/45441531_r.jpg",
    "date": "2026-12-20 19:38:44",
-   "views": "128",
+   "views": "129",
    "duration": "4:06",
    "url": "https://vod.afreecatv.com/player/215822241",
    "keywords": [
@@ -2690,7 +2722,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1220/18/thumb/1797757402917824_R_7.jpg",
    "date": "2026-12-20 17:44:36",
-   "views": "787",
+   "views": "789",
    "duration": "0:44",
    "url": "https://vod.afreecatv.com/player/215812945",
    "keywords": [
