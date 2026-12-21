@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21 20:50",
+ "updated_at": "2026-12-21 20:55",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,12 +8,12 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-21 18:58:03",
+   "newest": "2026-12-21 20:53:47",
    "backfill_days": 7,
    "last_rescan": "2026-12-21 18:00:51"
   },
   "도끼|CATCH": {
-   "newest": "2026-12-20 18:11:12",
+   "newest": "2026-12-21 20:53:00",
    "backfill_days": 7,
    "last_rescan": "2026-12-21 18:00:51"
   },
@@ -1860,9 +1860,171 @@
     "원신!! 스토리 결말로 향하여"
    ],
    "checked": "2026-12-21 20:50:26"
+  },
+  "299472045": {
+   "titles": [
+    "9시) 신입 버튜버 데뷔 / 10시) 버멤 오디션"
+   ],
+   "checked": "2026-12-21 20:55:22"
   }
  },
  "items": [
+  {
+   "id": "215910329",
+   "type": "CLIP",
+   "title": "영어가 영국의 언어인 걸 모르는 양도끼 빙밍 천양 / 우왁굳 반응",
+   "streamer_id": "nmoonjw0820",
+   "streamer_nick": "척화비",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261221/085/3a972f39-19be-410f-b623-62ce542557e3/45465085_r.jpg",
+   "date": "2026-12-21 20:53:47",
+   "views": "0",
+   "duration": "1:24",
+   "url": "https://vod.afreecatv.com/player/215910329",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "ecvhao"
+   ],
+   "origin_nick": "우왁굳",
+   "org_title_no": "",
+   "org_timestamp": "1797854027",
+   "broad_no": "299472045",
+   "b_title": "영어가 영국의 언어인 걸 모르는 양도끼 빙밍 천양 / 우왁굳 반응",
+   "title_history": [],
+   "broad_title": "9시) 신입 버튜버 데뷔 / 10시) 버멤 오디션",
+   "unedited": false
+  },
+  {
+   "id": "215910211",
+   "type": "CATCH",
+   "title": "형 도끼님 개시원한 버터플라이 볼래? 우왁굳 반응",
+   "streamer_id": "foxrainy",
+   "streamer_nick": "움직이는바지",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261221/173/3da44744-0805-4868-9dd2-d5714bc60fd4/22485173_r.jpg",
+   "date": "2026-12-21 20:53:00",
+   "views": "2",
+   "duration": "0:58",
+   "url": "https://vod.afreecatv.com/player/215910211",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "ecvhao"
+   ],
+   "origin_nick": "우왁굳",
+   "org_title_no": "",
+   "org_timestamp": "1797853980",
+   "broad_no": "299472045",
+   "b_title": "형 도끼님 개시원한 버터플라이 볼래? 우왁굳 반응",
+   "title_history": [],
+   "broad_title": "9시) 신입 버튜버 데뷔 / 10시) 버멤 오디션",
+   "unedited": false
+  },
+  {
+   "id": "215910199",
+   "type": "CLIP",
+   "title": "양도끼 버터플라이 우왁굳 반응",
+   "streamer_id": "atrat0",
+   "streamer_nick": "라트",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261221/041/e48e850b-7d78-4a8c-af4f-52021249fe1b/45465041_r.jpg",
+   "date": "2026-12-21 20:52:49",
+   "views": "1",
+   "duration": "0:51",
+   "url": "https://vod.afreecatv.com/player/215910199",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "ecvhao"
+   ],
+   "origin_nick": "우왁굳",
+   "org_title_no": "",
+   "org_timestamp": "1797853969",
+   "broad_no": "299472045",
+   "b_title": "양도끼 버터플라이 우왁굳 반응",
+   "title_history": [],
+   "broad_title": "9시) 신입 버튜버 데뷔 / 10시) 버멤 오디션",
+   "unedited": false
+  },
+  {
+   "id": "215910195",
+   "type": "CLIP",
+   "title": "도끼님의 시원한 버터플라이 보는 왁굳형",
+   "streamer_id": "hita0930",
+   "streamer_nick": "Chan_찬",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261221/039/e61c89df-51f5-4492-9d73-077c4d06ef6d/45465039_r.jpg",
+   "date": "2026-12-21 20:52:47",
+   "views": "0",
+   "duration": "0:59",
+   "url": "https://vod.afreecatv.com/player/215910195",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "ecvhao"
+   ],
+   "origin_nick": "우왁굳",
+   "org_title_no": "",
+   "org_timestamp": "1797853967",
+   "broad_no": "299472045",
+   "b_title": "도끼님의 시원한 버터플라이 보는 왁굳형",
+   "title_history": [],
+   "broad_title": "9시) 신입 버튜버 데뷔 / 10시) 버멤 오디션",
+   "unedited": false
+  },
+  {
+   "id": "215910163",
+   "type": "CLIP",
+   "title": "양도끼 \"영국은 영어 써요?\"에 진짜 당황한 우왁굳",
+   "streamer_id": "ysk304",
+   "streamer_nick": "월룩이",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261221/019/5c196d6d-73c1-4700-a742-a562a817641b/45465019_r.jpg",
+   "date": "2026-12-21 20:52:31",
+   "views": "1",
+   "duration": "1:23",
+   "url": "https://vod.afreecatv.com/player/215910163",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "ecvhao"
+   ],
+   "origin_nick": "우왁굳",
+   "org_title_no": "",
+   "org_timestamp": "1797853951",
+   "broad_no": "299472045",
+   "b_title": "양도끼 \"영국은 영어 써요?\"에 진짜 당황한 우왁굳",
+   "title_history": [],
+   "broad_title": "9시) 신입 버튜버 데뷔 / 10시) 버멤 오디션",
+   "unedited": false
+  },
+  {
+   "id": "215910103",
+   "type": "CLIP",
+   "title": "영어가 영국의 언어인걸 모르는 양도끼 빙밍 천양 우왁굳 반응",
+   "streamer_id": "atrat0",
+   "streamer_nick": "라트",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261221/989/8e043ac8-3654-43cf-9813-716675dca9d0/45464989_r.jpg",
+   "date": "2026-12-21 20:52:01",
+   "views": "3",
+   "duration": "1:20",
+   "url": "https://vod.afreecatv.com/player/215910103",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "ecvhao"
+   ],
+   "origin_nick": "우왁굳",
+   "org_title_no": "",
+   "org_timestamp": "1797853921",
+   "broad_no": "299472045",
+   "b_title": "영어가 영국의 언어인걸 모르는 양도끼 빙밍 천양 우왁굳 반응",
+   "title_history": [],
+   "broad_title": "9시) 신입 버튜버 데뷔 / 10시) 버멤 오디션",
+   "unedited": false
+  },
   {
    "id": "215900657",
    "type": "CLIP",
@@ -1871,7 +2033,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261221_871_cd553d2b-8d23-4b0b-9b10-36433e6b5fff_45461871_r&column=2&t=1797847420",
    "date": "2026-12-21 18:58:03",
-   "views": "48",
+   "views": "49",
    "duration": "1:43",
    "url": "https://vod.afreecatv.com/player/215900657",
    "keywords": [
@@ -1897,7 +2059,7 @@
    "streamer_nick": "소세지빵사와",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261221_763_2de878e8-7664-45ba-83fc-5ed6d6f0315d_45461763_r&column=2&t=1797848777",
    "date": "2026-12-21 18:53:07",
-   "views": "23",
+   "views": "24",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/215900311",
    "keywords": [
@@ -1923,7 +2085,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261221_725_4938ee5c-cc48-428d-b8ce-41929e6e65a1_45461725_r&column=2&t=1797847361",
    "date": "2026-12-21 18:50:16",
-   "views": "38",
+   "views": "41",
    "duration": "3:28",
    "url": "https://vod.afreecatv.com/player/215900137",
    "keywords": [
@@ -2001,7 +2163,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261221_517_24f39630-3e8e-4f98-8cf2-a641da2522d9_45461517_r&column=2&t=1797847312",
    "date": "2026-12-21 18:41:11",
-   "views": "48",
+   "views": "51",
    "duration": "1:39",
    "url": "https://vod.afreecatv.com/player/215899535",
    "keywords": [
@@ -2157,7 +2319,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261220/485/cd763a3f-8e80-4953-bca6-7bd36155b668/45443485_r.jpg",
    "date": "2026-12-20 20:38:04",
-   "views": "266",
+   "views": "267",
    "duration": "0:35",
    "url": "https://vod.afreecatv.com/player/215828047",
    "keywords": [
@@ -2313,7 +2475,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261220/299/a67eb2f7-1099-4fe2-9792-ffc76528ad2d/45440299_r.jpg",
    "date": "2026-12-20 19:03:01",
-   "views": "69",
+   "views": "70",
    "duration": "2:27",
    "url": "https://vod.afreecatv.com/player/215818895",
    "keywords": [
@@ -2391,7 +2553,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261220_701_ca98e7f8-942e-4be4-8b1c-8798e21f06d5_45438701_r&column=2&t=1797756529",
    "date": "2026-12-20 17:47:18",
-   "views": "224",
+   "views": "225",
    "duration": "1:58",
    "url": "https://vod.afreecatv.com/player/215813109",
    "keywords": [
@@ -2443,7 +2605,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1220/18/thumb/1797757402917824_R_7.jpg",
    "date": "2026-12-20 17:44:36",
-   "views": "765",
+   "views": "769",
    "duration": "0:44",
    "url": "https://vod.afreecatv.com/player/215812945",
    "keywords": [
@@ -3145,7 +3307,7 @@
    "streamer_nick": "뿌꾸면상좋창",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1216/22/thumb/1797428464934640_R_7.jpg",
    "date": "2026-12-16 22:35:44",
-   "views": "4247",
+   "views": "4248",
    "duration": "0:36",
    "url": "https://vod.afreecatv.com/player/215492725",
    "keywords": [
