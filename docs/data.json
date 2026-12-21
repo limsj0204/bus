@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21 15:10",
+ "updated_at": "2026-12-21 15:15",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-21 14:34:33",
+   "newest": "2026-12-21 15:13:29",
    "backfill_days": 7,
    "last_rescan": "2026-12-21 15:00:44"
   },
@@ -1829,7 +1829,7 @@
     "검강화하기~~!",
     "와우동 모임~!?"
    ],
-   "checked": "2026-12-21 02:05:41"
+   "checked": "2026-12-21 15:15:27"
   },
   "299450879": {
    "titles": [
@@ -1849,6 +1849,32 @@
   }
  },
  "items": [
+  {
+   "id": "215887303",
+   "type": "CLIP",
+   "title": "페이커식 화면 전환으로 메이플이랑 실버 팰리스를 동시에 하는 양도끼 / 햇비 반응",
+   "streamer_id": "crew124",
+   "streamer_nick": "펠레르",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261221_45458379_1_r",
+   "date": "2026-12-21 15:13:29",
+   "views": "2",
+   "duration": "1:14",
+   "url": "https://vod.afreecatv.com/player/215887303",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "htvv2i"
+   ],
+   "origin_nick": "햇비",
+   "org_title_no": "215866791",
+   "org_timestamp": "1797833609",
+   "broad_no": "299446891",
+   "b_title": "페이커식 화면 전환으로 메이플이랑 실버 팰리스를 동시에 하는 양도끼 / 햇비 반응",
+   "title_history": [],
+   "broad_title": "와우동 모임~!?",
+   "unedited": false
+  },
   {
    "id": "215885839",
    "type": "CLIP",
@@ -1883,7 +1909,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261220/235/e7826613-0a6a-4f4d-90bb-9699c49fcef2/45446235_r.jpg",
    "date": "2026-12-20 22:01:31",
-   "views": "205",
+   "views": "206",
    "duration": "0:52",
    "url": "https://vod.afreecatv.com/player/215836677",
    "keywords": [
@@ -2065,7 +2091,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261220/529/b3b470d6-554e-4ea8-a59f-f46e738debbf/45441529_r.jpg",
    "date": "2026-12-20 19:38:40",
-   "views": "38",
+   "views": "39",
    "duration": "1:13",
    "url": "https://vod.afreecatv.com/player/215822231",
    "keywords": [
@@ -2117,7 +2143,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261220/237/fdfd3af9-b403-4ac7-97ad-ce781e0f7fc1/45440237_r.jpg",
    "date": "2026-12-20 19:00:58",
-   "views": "46",
+   "views": "47",
    "duration": "1:30",
    "url": "https://vod.afreecatv.com/player/215818715",
    "keywords": [
@@ -2221,7 +2247,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1220/18/thumb/1797757402917824_R_7.jpg",
    "date": "2026-12-20 17:44:36",
-   "views": "609",
+   "views": "611",
    "duration": "0:44",
    "url": "https://vod.afreecatv.com/player/215812945",
    "keywords": [
@@ -2923,7 +2949,7 @@
    "streamer_nick": "뿌꾸면상좋창",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1216/22/thumb/1797428464934640_R_7.jpg",
    "date": "2026-12-16 22:35:44",
-   "views": "4205",
+   "views": "4207",
    "duration": "0:36",
    "url": "https://vod.afreecatv.com/player/215492725",
    "keywords": [
