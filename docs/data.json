@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22 03:20",
+ "updated_at": "2026-12-22 03:25",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -13,7 +13,7 @@
    "last_rescan": "2026-12-22 03:00:31"
   },
   "도끼|CATCH": {
-   "newest": "2026-12-21 21:57:04",
+   "newest": "2026-12-22 03:21:13",
    "backfill_days": 7,
    "last_rescan": "2026-12-22 03:00:31"
   },
@@ -1868,7 +1868,7 @@
     "10시) 버멤 오디션",
     "버멤 오디션 1일차"
    ],
-   "checked": "2026-12-22 03:20:26"
+   "checked": "2026-12-22 03:25:28"
   },
   "299467845": {
    "titles": [
@@ -1888,6 +1888,32 @@
  },
  "items": [
   {
+   "id": "215945643",
+   "type": "CATCH",
+   "title": "버터플라이 노래 끊겨도 시원하게 부르는 양도끼 / 우왁굳 반응",
+   "streamer_id": "crew124",
+   "streamer_nick": "펠레르",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261222_22492131_1_r",
+   "date": "2026-12-22 03:21:13",
+   "views": "0",
+   "duration": "0:52",
+   "url": "https://vod.afreecatv.com/player/215945643",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "ecvhao"
+   ],
+   "origin_nick": "우왁굳",
+   "org_title_no": "215942279",
+   "org_timestamp": "1797877273",
+   "broad_no": "299472045",
+   "b_title": "버터플라이 노래 끊겨도 시원하게 부르는 양도끼 / 우왁굳 반응",
+   "title_history": [],
+   "broad_title": "버멤 오디션 1일차",
+   "unedited": false
+  },
+  {
    "id": "215945363",
    "type": "CLIP",
    "title": "영국이 영어 쓰냐는 양도끼 & 영어가 영국어인걸 처음 안 빙밍, 천양 / 우왁굳 반응 👃: 애초에 그럼 미국이 어떻게 만들어진지도 모르는거야?",
@@ -1895,7 +1921,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261222_45475247_1_r&column=2&t=1797877090",
    "date": "2026-12-22 03:16:05",
-   "views": "5",
+   "views": "8",
    "duration": "1:20",
    "url": "https://vod.afreecatv.com/player/215945363",
    "keywords": [
@@ -1921,7 +1947,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261222_45475075_1_r",
    "date": "2026-12-22 02:59:23",
-   "views": "3",
+   "views": "4",
    "duration": "2:12",
    "url": "https://vod.afreecatv.com/player/215944435",
    "keywords": [
@@ -1947,7 +1973,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261222_45474851_1_r",
    "date": "2026-12-22 02:29:24",
-   "views": "25",
+   "views": "27",
    "duration": "1:25",
    "url": "https://vod.afreecatv.com/player/215942551",
    "keywords": [
@@ -2077,7 +2103,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261221/609/74d711f7-65b3-4f2e-8914-3b0144401a34/45466609_r.jpg",
    "date": "2026-12-21 21:34:02",
-   "views": "40",
+   "views": "41",
    "duration": "1:30",
    "url": "https://vod.afreecatv.com/player/215914393",
    "keywords": [
@@ -2129,7 +2155,7 @@
    "streamer_nick": "움직이는바지",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261221/173/3da44744-0805-4868-9dd2-d5714bc60fd4/22485173_r.jpg",
    "date": "2026-12-21 20:53:00",
-   "views": "53",
+   "views": "55",
    "duration": "0:58",
    "url": "https://vod.afreecatv.com/player/215910211",
    "keywords": [
@@ -2285,7 +2311,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261221_871_cd553d2b-8d23-4b0b-9b10-36433e6b5fff_45461871_r&column=2&t=1797847420",
    "date": "2026-12-21 18:58:03",
-   "views": "142",
+   "views": "143",
    "duration": "1:43",
    "url": "https://vod.afreecatv.com/player/215900657",
    "keywords": [
@@ -2441,7 +2467,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261221/545/9c20796e-e393-45c8-9b90-1aabbed23d98/45459545_r.jpg",
    "date": "2026-12-21 16:38:06",
-   "views": "137",
+   "views": "138",
    "duration": "1:16",
    "url": "https://vod.afreecatv.com/player/215891875",
    "keywords": [
@@ -2857,7 +2883,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1220/18/thumb/1797757402917824_R_7.jpg",
    "date": "2026-12-20 17:44:36",
-   "views": "875",
+   "views": "877",
    "duration": "0:44",
    "url": "https://vod.afreecatv.com/player/215812945",
    "keywords": [
