@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22 05:10",
+ "updated_at": "2026-12-22 05:15",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -13,7 +13,7 @@
    "last_rescan": "2026-12-22 03:00:31"
   },
   "도끼|CATCH": {
-   "newest": "2026-12-22 03:39:24",
+   "newest": "2026-12-22 05:10:26",
    "backfill_days": 7,
    "last_rescan": "2026-12-22 03:00:31"
   },
@@ -1868,7 +1868,7 @@
     "10시) 버멤 오디션",
     "버멤 오디션 1일차"
    ],
-   "checked": "2026-12-22 05:00:36"
+   "checked": "2026-12-22 05:15:27"
   },
   "299467845": {
    "titles": [
@@ -1888,6 +1888,32 @@
  },
  "items": [
   {
+   "id": "215949881",
+   "type": "CATCH",
+   "title": "도끼 : 영국은 영어 써요?? /👃: 이 사람들 뭐야?",
+   "streamer_id": "oneteps9",
+   "streamer_nick": "하이라잇생구",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261222_22492595_1_r&column=2&t=1797884017",
+   "date": "2026-12-22 05:10:26",
+   "views": "2",
+   "duration": "1:00",
+   "url": "https://vod.afreecatv.com/player/215949881",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "ecvhao"
+   ],
+   "origin_nick": "우왁굳",
+   "org_title_no": "215942279",
+   "org_timestamp": "1797883826",
+   "broad_no": "299472045",
+   "b_title": "도끼 : 영국은 영어 써요?? /👃: 이 사람들 뭐야?",
+   "title_history": [],
+   "broad_title": "버멤 오디션 1일차",
+   "unedited": false
+  },
+  {
    "id": "215946561",
    "type": "CLIP",
    "title": "양도끼 : 영국은 영어 써요? / 햇비 반응",
@@ -1895,7 +1921,7 @@
    "streamer_nick": "슈진",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261222_45475551_1_r",
    "date": "2026-12-22 03:40:59",
-   "views": "8",
+   "views": "9",
    "duration": "1:10",
    "url": "https://vod.afreecatv.com/player/215946561",
    "keywords": [
@@ -1921,7 +1947,7 @@
    "streamer_nick": "슈진",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261222_22492233_1_r",
    "date": "2026-12-22 03:39:24",
-   "views": "8",
+   "views": "9",
    "duration": "0:15",
    "url": "https://vod.afreecatv.com/player/215946493",
    "keywords": [
@@ -1947,7 +1973,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261222_22492131_1_r",
    "date": "2026-12-22 03:21:13",
-   "views": "23",
+   "views": "24",
    "duration": "0:52",
    "url": "https://vod.afreecatv.com/player/215945643",
    "keywords": [
@@ -1973,7 +1999,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261222_45475247_1_r&column=2&t=1797877090",
    "date": "2026-12-22 03:16:05",
-   "views": "71",
+   "views": "74",
    "duration": "1:20",
    "url": "https://vod.afreecatv.com/player/215945363",
    "keywords": [
@@ -2025,7 +2051,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261222_45474851_1_r",
    "date": "2026-12-22 02:29:24",
-   "views": "35",
+   "views": "36",
    "duration": "1:25",
    "url": "https://vod.afreecatv.com/player/215942551",
    "keywords": [
@@ -2103,7 +2129,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1221/23/thumb/1797862533301960_R_7.jpg",
    "date": "2026-12-21 21:57:04",
-   "views": "71",
+   "views": "74",
    "duration": "0:39",
    "url": "https://vod.afreecatv.com/player/215916743",
    "keywords": [
@@ -2207,7 +2233,7 @@
    "streamer_nick": "움직이는바지",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261221/173/3da44744-0805-4868-9dd2-d5714bc60fd4/22485173_r.jpg",
    "date": "2026-12-21 20:53:00",
-   "views": "70",
+   "views": "72",
    "duration": "0:58",
    "url": "https://vod.afreecatv.com/player/215910211",
    "keywords": [
@@ -2467,7 +2493,7 @@
    "streamer_nick": "소세지빵사와",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261221_573_7395e9ea-5ad9-491a-9226-43f053b39c45_45461573_r&column=2&t=1797848731",
    "date": "2026-12-21 18:44:41",
-   "views": "61",
+   "views": "62",
    "duration": "1:57",
    "url": "https://vod.afreecatv.com/player/215899741",
    "keywords": [
@@ -2493,7 +2519,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261221_517_24f39630-3e8e-4f98-8cf2-a641da2522d9_45461517_r&column=2&t=1797847312",
    "date": "2026-12-21 18:41:11",
-   "views": "132",
+   "views": "134",
    "duration": "1:39",
    "url": "https://vod.afreecatv.com/player/215899535",
    "keywords": [
@@ -2519,7 +2545,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261221/545/9c20796e-e393-45c8-9b90-1aabbed23d98/45459545_r.jpg",
    "date": "2026-12-21 16:38:06",
-   "views": "143",
+   "views": "144",
    "duration": "1:16",
    "url": "https://vod.afreecatv.com/player/215891875",
    "keywords": [
