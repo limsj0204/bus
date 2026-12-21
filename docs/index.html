@@ -258,7 +258,7 @@
   .grid.list .card { flex-direction: row; border-radius: 14px; }
   .grid.list .card:hover { transform: translateY(-1px); }
   .grid.list .thumb { width: 220px; flex-shrink: 0; align-self: stretch; aspect-ratio: auto; min-height: 124px; }
-  .grid.list .body { justify-content: center; padding: 12px 16px; }
+  .grid.list .body { justify-content: center; padding: 12px 16px; min-width: 0; }
   .grid.list .who { margin-top: 0; }
   .grid.list .title { font-size: 1rem; }
   @media (max-width: 520px) {
@@ -269,6 +269,12 @@
     .grid.list .pill.type { left: 6px; }
     .grid.list .pill.new { right: 6px; }
     .grid.list .overlay { left: 6px; right: 6px; bottom: 5px; font-size: 0.7rem; }
+    /* 가로가 좁으면 버튼이 카드 밖으로 밀리지 않게, 이름 줄 아래로 내려 오른쪽에 붙인다. */
+    .grid.list .who { flex-wrap: wrap; row-gap: 6px; }
+    .grid.list .who .who-text { flex: 1 1 110px; }
+    .grid.list .acts { margin-left: auto; gap: 5px; }
+    .grid.list .act { width: 30px; height: 30px; border-radius: 9px; }
+    .grid.list .act svg { width: 15px; height: 15px; }
   }
 
   /* 숨김·봤음 */
@@ -280,6 +286,11 @@
     .stats .tabs { margin-left: 0; flex-basis: 100%; }
     .stats .tabs .tab-btn { flex: 1; justify-content: center; white-space: nowrap; padding: 7px 6px; font-size: 0.8rem; gap: 5px; }
     .stats .tabs .tab-btn svg { display: none; }
+    .stats .tabs { flex-wrap: wrap; gap: 6px; }
+    .stats .tabs .tab-btn { min-width: 0; }
+  }
+  @media (max-width: 360px) {
+    .stats .tabs .tab-btn { padding: 7px 4px; font-size: 0.74rem; gap: 4px; }
   }
   .stat.tab-btn:hover { border-color: var(--accent); }
   .stat.tab-btn.on { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
