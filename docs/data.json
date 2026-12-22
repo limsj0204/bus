@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23 02:20",
+ "updated_at": "2026-12-23 02:25",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,22 +8,22 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-23 02:12:22",
+   "newest": "2026-12-23 02:25:05",
    "backfill_days": 7,
    "last_rescan": "2026-12-23 00:00:37"
   },
   "도끼|CATCH": {
-   "newest": "2026-12-23 02:18:17",
+   "newest": "2026-12-23 02:20:32",
    "backfill_days": 7,
    "last_rescan": "2026-12-23 00:00:37"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-23 02:12:22",
+   "newest": "2026-12-23 02:23:31",
    "backfill_days": 7,
    "last_rescan": "2026-12-23 00:00:37"
   },
   "단코한끼|CATCH": {
-   "newest": "2026-12-23 02:15:40",
+   "newest": "2026-12-23 02:19:47",
    "backfill_days": 7,
    "last_rescan": "2026-12-23 00:00:37"
   },
@@ -1906,14 +1906,14 @@
     "[이브닛]도끼랑 후열 한블리",
     "[이브닛]마왕이오래(w.머독,에스카,다키,슬요,마왕,물토코,베베리,웰로,양도끼,다키)"
    ],
-   "checked": "2026-12-23 02:05:24"
+   "checked": "2026-12-23 02:25:27"
   },
   "299482133": {
    "titles": [
     "운동 같이 할 사람이 없네",
     "RTD 후열 합방"
    ],
-   "checked": "2026-12-23 02:00:35"
+   "checked": "2026-12-23 02:25:27"
   },
   "299495149": {
    "titles": [
@@ -1938,31 +1938,31 @@
    "titles": [
     "베이루 9시 레투다 종겜 합방"
    ],
-   "checked": "2026-12-23 02:00:35"
+   "checked": "2026-12-23 02:25:27"
   },
   "299487515": {
    "titles": [
     "레디투다이 후열 종겜 300만원빵"
    ],
-   "checked": "2026-12-23 02:00:35"
+   "checked": "2026-12-23 02:25:27"
   },
   "299492399": {
    "titles": [
     "🎄[1440p] 레투다팀 상금 300만원빵 종겜합방🎄"
    ],
-   "checked": "2026-12-23 02:00:35"
+   "checked": "2026-12-23 02:25:27"
   },
   "299487213": {
    "titles": [
     "레투다 후열 덕몽어스 ^.^ 에스카,구슬요,다키,마왕,머독,물초코,베베리,비몽,양도끼"
    ],
-   "checked": "2026-12-23 02:00:35"
+   "checked": "2026-12-23 02:25:27"
   },
   "299489383": {
    "titles": [
     "머독님이 오래 w.머독 베베리 에스카 김웰로 물초코 비몽 다키 마왕 | 뉴슬요 첫 방셀 open (단하루!)"
    ],
-   "checked": "2026-12-23 02:00:35"
+   "checked": "2026-12-23 02:25:27"
   },
   "299492539": {
    "titles": [
@@ -1979,6 +1979,240 @@
  },
  "items": [
   {
+   "id": "216028813",
+   "type": "CLIP",
+   "title": "[레디투다이 구구덕] 연예인 비몽 몰아가는 머독과 머독 의심하는 양도끼&에스카 (1/2)",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261223/505/c28a5c1c-af54-4b21-960a-054cb44993bd/45498505_r.jpg",
+   "date": "2026-12-23 02:25:05",
+   "views": "0",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/216028813",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "hye11u"
+   ],
+   "origin_nick": "베베리",
+   "org_title_no": "",
+   "org_timestamp": "1797960305",
+   "broad_no": "299493335",
+   "b_title": "[레디투다이 구구덕] 연예인 비몽 몰아가는 머독과 머독 의심하는 양도끼&에스카 (1/2)",
+   "title_history": [],
+   "broad_title": "베이루 9시 레투다 종겜 합방",
+   "unedited": false
+  },
+  {
+   "id": "216028795",
+   "type": "CLIP",
+   "title": "[레디투다이 구구덕] 연예인 비몽 몰아가는 머독과 머독 의심하는 양도끼&에스카 (1/2)",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261223/495/cb9eb57b-579f-4542-9e57-3b9f2364603a/45498495_r.jpg",
+   "date": "2026-12-23 02:24:50",
+   "views": "0",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/216028795",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "yourdarky"
+   ],
+   "origin_nick": "다키_",
+   "org_title_no": "",
+   "org_timestamp": "1797960290",
+   "broad_no": "299492399",
+   "b_title": "[레디투다이 구구덕] 연예인 비몽 몰아가는 머독과 머독 의심하는 양도끼&에스카 (1/2)",
+   "title_history": [],
+   "broad_title": "🎄[1440p] 레투다팀 상금 300만원빵 종겜합방🎄",
+   "unedited": false
+  },
+  {
+   "id": "216028777",
+   "type": "CLIP",
+   "title": "[레디투다이 구구덕] 연예인 비몽 몰아가는 머독과 머독 의심하는 양도끼&에스카 (1/2)",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261223/487/6b010382-38c9-492f-8ec3-b35eafc25cd8/45498487_r.jpg",
+   "date": "2026-12-23 02:24:34",
+   "views": "0",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/216028777",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "wellro314"
+   ],
+   "origin_nick": "김웰로",
+   "org_title_no": "",
+   "org_timestamp": "1797960274",
+   "broad_no": "299487213",
+   "b_title": "[레디투다이 구구덕] 연예인 비몽 몰아가는 머독과 머독 의심하는 양도끼&에스카 (1/2)",
+   "title_history": [],
+   "broad_title": "레투다 후열 덕몽어스 ^.^ 에스카,구슬요,다키,마왕,머독,물초코,베베리,비몽,양도끼",
+   "unedited": false
+  },
+  {
+   "id": "216028761",
+   "type": "CLIP",
+   "title": "[레디투다이 구구덕] 연예인 비몽 몰아가는 머독과 머독 의심하는 양도끼&에스카 (1/2)",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261223/481/e4f7b035-5743-40c7-b9c4-2b86740ffd1e/45498481_r.jpg",
+   "date": "2026-12-23 02:24:24",
+   "views": "0",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/216028761",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "mawang0216"
+   ],
+   "origin_nick": "마왕0216",
+   "org_title_no": "",
+   "org_timestamp": "1797960264",
+   "broad_no": "299482133",
+   "b_title": "[레디투다이 구구덕] 연예인 비몽 몰아가는 머독과 머독 의심하는 양도끼&에스카 (1/2)",
+   "title_history": [],
+   "broad_title": "RTD 후열 합방",
+   "unedited": false
+  },
+  {
+   "id": "216028737",
+   "type": "CLIP",
+   "title": "[레디투다이 구구덕] 연예인 비몽 몰아가는 머독과 머독 의심하는 양도끼&에스카 (1/2)",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261223/475/0a0fb9d1-f068-4e85-905a-db7f088ef3e5/45498475_r.jpg",
+   "date": "2026-12-23 02:24:07",
+   "views": "0",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/216028737",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "qkfhzhals"
+   ],
+   "origin_nick": "EscA_에스카",
+   "org_title_no": "",
+   "org_timestamp": "1797960247",
+   "broad_no": "299487515",
+   "b_title": "[레디투다이 구구덕] 연예인 비몽 몰아가는 머독과 머독 의심하는 양도끼&에스카 (1/2)",
+   "title_history": [],
+   "broad_title": "레디투다이 후열 종겜 300만원빵",
+   "unedited": false
+  },
+  {
+   "id": "216028715",
+   "type": "CLIP",
+   "title": "[레디투다이 구구덕] 연예인 비몽 몰아가는 머독과 머독 의심하는 양도끼&에스카 (1/2)",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261223/471/ef71f1ef-0191-4527-9c14-23e390dfc34f/45498471_r.jpg",
+   "date": "2026-12-23 02:23:54",
+   "views": "0",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/216028715",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "beadyo97"
+   ],
+   "origin_nick": "구슬요",
+   "org_title_no": "",
+   "org_timestamp": "1797960234",
+   "broad_no": "299489383",
+   "b_title": "[레디투다이 구구덕] 연예인 비몽 몰아가는 머독과 머독 의심하는 양도끼&에스카 (1/2)",
+   "title_history": [],
+   "broad_title": "머독님이 오래 w.머독 베베리 에스카 김웰로 물초코 비몽 다키 마왕 | 뉴슬요 첫 방셀 open (단하루!)",
+   "unedited": false
+  },
+  {
+   "id": "216028707",
+   "type": "CLIP",
+   "title": "[레디투다이 구구덕] 연예인 비몽 몰아가는 머독과 머독 의심하는 양도끼&에스카 (1/2)",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261223/463/cc9b8182-3c78-4890-bf96-3b0a012738d4/45498463_r.jpg",
+   "date": "2026-12-23 02:23:46",
+   "views": "0",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/216028707",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "beemong"
+   ],
+   "origin_nick": "비몽♪",
+   "org_title_no": "",
+   "org_timestamp": "1797960226",
+   "broad_no": "299490643",
+   "b_title": "[레디투다이 구구덕] 연예인 비몽 몰아가는 머독과 머독 의심하는 양도끼&에스카 (1/2)",
+   "title_history": [],
+   "broad_title": "[이브닛]마왕이오래(w.머독,에스카,다키,슬요,마왕,물토코,베베리,웰로,양도끼,다키)",
+   "unedited": false
+  },
+  {
+   "id": "216028483",
+   "type": "CATCH",
+   "title": "[레디투다이 구구덕] 범인 모르니까 일단 머독 찍는 양도끼&에스카ㅋㅋㅋㅋ / 머독 : 추리 안 하고싶어!",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261223/809/038ce9ae-b718-4f97-a21c-841b1f58d662/22507809_r.jpg",
+   "date": "2026-12-23 02:20:32",
+   "views": "2",
+   "duration": "1:00",
+   "url": "https://vod.afreecatv.com/player/216028483",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "wellro314"
+   ],
+   "origin_nick": "김웰로",
+   "org_title_no": "",
+   "org_timestamp": "1797960032",
+   "broad_no": "299487213",
+   "b_title": "[레디투다이 구구덕] 범인 모르니까 일단 머독 찍는 양도끼&에스카ㅋㅋㅋㅋ / 머독 : 추리 안 하고싶어!",
+   "title_history": [],
+   "broad_title": "레투다 후열 덕몽어스 ^.^ 에스카,구슬요,다키,마왕,머독,물초코,베베리,비몽,양도끼",
+   "unedited": false
+  },
+  {
+   "id": "216028445",
+   "type": "CATCH",
+   "title": "[레디투다이 구구덕] 범인 모르니까 일단 머독 찍는 양도끼&에스카ㅋㅋㅋㅋ / 머독 : 추리 안 하고싶어!",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261223/805/f664525a-9872-4169-a7a8-c6bfab4ab868/22507805_r.jpg",
+   "date": "2026-12-23 02:20:13",
+   "views": "2",
+   "duration": "1:00",
+   "url": "https://vod.afreecatv.com/player/216028445",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "qkfhzhals"
+   ],
+   "origin_nick": "EscA_에스카",
+   "org_title_no": "",
+   "org_timestamp": "1797960013",
+   "broad_no": "299487515",
+   "b_title": "[레디투다이 구구덕] 범인 모르니까 일단 머독 찍는 양도끼&에스카ㅋㅋㅋㅋ / 머독 : 추리 안 하고싶어!",
+   "title_history": [],
+   "broad_title": "레디투다이 후열 종겜 300만원빵",
+   "unedited": false
+  },
+  {
    "id": "216028283",
    "type": "CATCH",
    "title": "[레디투다이 구구덕] 범인 모르니까 일단 머독 찍는 양도끼&에스카ㅋㅋㅋㅋ / 머독 : 추리 안 하고싶어!",
@@ -1986,7 +2220,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/789/f6e3c7da-db32-4b2f-af23-7771e344387a/22507789_r.jpg",
    "date": "2026-12-23 02:18:17",
-   "views": "1",
+   "views": "2",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216028283",
    "keywords": [
@@ -2038,7 +2272,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/077/fbb6e074-042f-4cb5-b7a1-60c8267b4b6e/45498077_r.jpg",
    "date": "2026-12-23 02:04:28",
-   "views": "5",
+   "views": "6",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216027245",
    "keywords": [
@@ -2064,7 +2298,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/073/663daeae-ba62-4e23-a607-0a34f01527f4/45498073_r.jpg",
    "date": "2026-12-23 02:04:18",
-   "views": "7",
+   "views": "8",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216027237",
    "keywords": [
@@ -2090,7 +2324,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/065/c8d7a992-16a8-4a3a-ac03-3b943a4ba49f/45498065_r.jpg",
    "date": "2026-12-23 02:03:57",
-   "views": "7",
+   "views": "11",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216027219",
    "keywords": [
@@ -2142,7 +2376,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/043/90c17a85-a67e-473c-bc17-2321bdec56a6/45498043_r.jpg",
    "date": "2026-12-23 02:03:17",
-   "views": "3",
+   "views": "4",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216027155",
    "keywords": [
@@ -2220,7 +2454,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/005/9e46d08f-66ae-41da-9c4f-b69c614e8eb8/45498005_r.jpg",
    "date": "2026-12-23 02:02:11",
-   "views": "3",
+   "views": "7",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216027053",
    "keywords": [
@@ -2246,7 +2480,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/981/beec94ce-7b96-41a1-987a-251868704d73/45497981_r.jpg",
    "date": "2026-12-23 02:00:59",
-   "views": "2",
+   "views": "3",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216026963",
    "keywords": [
@@ -2272,7 +2506,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/883/b4c1032e-6156-4d9b-b756-5ada9efce218/45497883_r.jpg",
    "date": "2026-12-23 01:56:45",
-   "views": "18",
+   "views": "21",
    "duration": "1:49",
    "url": "https://vod.afreecatv.com/player/216026657",
    "keywords": [
@@ -2293,7 +2527,7 @@
   {
    "id": "216026553",
    "type": "CATCH",
-   "title": "도끼에게 썰려서 벙찐 슬요 ㅋㅋㅋㅋ / 머독 : 죽어 살인자야!",
+   "title": "도끼에게 썰려서 벙찐 슬요 ㅋㅋㅋㅋㅋ",
    "streamer_id": "oneteps9",
    "streamer_nick": "하이라잇생구",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1223/01/thumb/1797958783984268_R_7.jpg",
@@ -2311,7 +2545,7 @@
    "org_title_no": "",
    "org_timestamp": "1797958506",
    "broad_no": "299489383",
-   "b_title": "도끼에게 썰려서 벙찐 슬요 ㅋㅋㅋㅋ / 머독 : 죽어 살인자야!",
+   "b_title": "도끼에게 썰려서 벙찐 슬요 ㅋㅋㅋㅋㅋ",
    "title_history": [],
    "broad_title": "머독님이 오래 w.머독 베베리 에스카 김웰로 물초코 비몽 다키 마왕 | 뉴슬요 첫 방셀 open (단하루!)",
    "unedited": false
@@ -2636,7 +2870,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/769/70cec10a-b458-4d8e-be6f-6ae6d092573e/45496769_r.jpg",
    "date": "2026-12-23 01:14:08",
-   "views": "8",
+   "views": "9",
    "duration": "4:32",
    "url": "https://vod.afreecatv.com/player/216023045",
    "keywords": [
@@ -2662,7 +2896,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/729/c1e14f58-3ca3-4917-a4c8-e48c52f1e190/45496729_r.jpg",
    "date": "2026-12-23 01:12:53",
-   "views": "21",
+   "views": "22",
    "duration": "3:16",
    "url": "https://vod.afreecatv.com/player/216022917",
    "keywords": [
@@ -2740,7 +2974,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/659/4d090bb7-d568-4f47-9eac-0c2b6c2151f8/45496659_r.jpg",
    "date": "2026-12-23 01:11:05",
-   "views": "3",
+   "views": "4",
    "duration": "0:22",
    "url": "https://vod.afreecatv.com/player/216022779",
    "keywords": [
@@ -3182,7 +3416,7 @@
    "streamer_nick": "구르는키위",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/671/b973d0d0-ed09-4e43-a7e1-3ed9f5b1920f/22506671_r.jpg",
    "date": "2026-12-23 00:51:50",
-   "views": "20",
+   "views": "21",
    "duration": "0:55",
    "url": "https://vod.afreecatv.com/player/216020599",
    "keywords": [
@@ -3650,7 +3884,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/251/9420302d-d36c-4d72-bd58-a06cd05277d7/22506251_r.jpg",
    "date": "2026-12-23 00:33:55",
-   "views": "6",
+   "views": "8",
    "duration": "0:41",
    "url": "https://vod.afreecatv.com/player/216018505",
    "keywords": [
