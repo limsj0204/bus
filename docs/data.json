@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23 03:31",
+ "updated_at": "2026-12-23 03:35",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-23 03:28:26",
+   "newest": "2026-12-23 03:34:08",
    "backfill_days": 7,
    "last_rescan": "2026-12-23 03:00:35"
   },
@@ -18,7 +18,7 @@
    "last_rescan": "2026-12-23 03:00:35"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-23 03:28:26",
+   "newest": "2026-12-23 03:34:08",
    "backfill_days": 7,
    "last_rescan": "2026-12-23 03:00:35"
   },
@@ -1944,7 +1944,7 @@
    "titles": [
     "레디투다이 후열 종겜 300만원빵"
    ],
-   "checked": "2026-12-23 03:25:24"
+   "checked": "2026-12-23 03:35:23"
   },
   "299492399": {
    "titles": [
@@ -1980,6 +1980,32 @@
  },
  "items": [
   {
+   "id": "216032985",
+   "type": "CLIP",
+   "title": "[레디투다이 구구덕] 퍼블당한 마왕을 위해 구슬요를 재물로 바치는 머독ㅋㅋㅋㅋ / 추궁하는 양도끼",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261223_45499629_1_r",
+   "date": "2026-12-23 03:33:24",
+   "views": "2",
+   "duration": "3:52",
+   "url": "https://vod.afreecatv.com/player/216032985",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "qkfhzhals"
+   ],
+   "origin_nick": "EscA_에스카",
+   "org_title_no": "216030887",
+   "org_timestamp": "1797964404",
+   "broad_no": "299487515",
+   "b_title": "[레디투다이 구구덕] 퍼블당한 마왕을 위해 구슬요를 재물로 바치는 머독ㅋㅋㅋㅋ / 추궁하는 양도끼",
+   "title_history": [],
+   "broad_title": "레디투다이 후열 종겜 300만원빵",
+   "unedited": false
+  },
+  {
    "id": "216030697",
    "type": "CATCH",
    "title": "[레디투다이 구구덕] 양도끼의 갈통행동이 흐뭇한 머독",
@@ -1987,7 +2013,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/141/921f1b15-195a-4ed1-b8f5-ae05ce9ddbc8/22508141_r.jpg",
    "date": "2026-12-23 02:54:47",
-   "views": "5",
+   "views": "6",
    "duration": "0:31",
    "url": "https://vod.afreecatv.com/player/216030697",
    "keywords": [
@@ -1997,7 +2023,7 @@
     "spbabobj"
    ],
    "origin_nick": "머독",
-   "org_title_no": "",
+   "org_title_no": "216032735",
    "org_timestamp": "1797962087",
    "broad_no": "299494161",
    "b_title": "[레디투다이 구구덕] 양도끼의 갈통행동이 흐뭇한 머독",
@@ -2013,7 +2039,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/125/2550f688-abce-44c1-84b8-8b53b18ef0e6/22508125_r.jpg",
    "date": "2026-12-23 02:52:59",
-   "views": "5",
+   "views": "6",
    "duration": "0:43",
    "url": "https://vod.afreecatv.com/player/216030597",
    "keywords": [
@@ -2023,7 +2049,7 @@
     "wellro314"
    ],
    "origin_nick": "김웰로",
-   "org_title_no": "",
+   "org_title_no": "216032451",
    "org_timestamp": "1797961979",
    "broad_no": "299487213",
    "b_title": "[레디투다이 구구덕] 머독을 비둘기 겸 뻐꾸기로 의심하는 구슬요ㅋㅋㅋ / 양도끼 : 머독님이 알까지 낳는다고? / 베베리 : 좀 그렇다...",
@@ -2221,7 +2247,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/071/ee5cf374-7035-4c6c-8b3f-4092dce4f443/22508071_r.jpg",
    "date": "2026-12-23 02:48:39",
-   "views": "3",
+   "views": "4",
    "duration": "0:42",
    "url": "https://vod.afreecatv.com/player/216030347",
    "keywords": [
@@ -2231,7 +2257,7 @@
     "spbabobj"
    ],
    "origin_nick": "머독",
-   "org_title_no": "",
+   "org_title_no": "216032735",
    "org_timestamp": "1797961719",
    "broad_no": "299494161",
    "b_title": "[레디투다이 구구덕] 머독을 비둘기 겸 뻐꾸기로 의심하는 구슬요ㅋㅋㅋ / 양도끼 : 머독님이 알까지 낳는다고? / 베베리 : 좀 그렇다...",
@@ -2273,7 +2299,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/767/5a03c4e4-5c7b-4556-b859-fd1f4a4bc49d/45498767_r.jpg",
    "date": "2026-12-23 02:37:28",
-   "views": "9",
+   "views": "10",
    "duration": "3:50",
    "url": "https://vod.afreecatv.com/player/216029707",
    "keywords": [
@@ -2299,7 +2325,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/759/ab02a89b-67b3-438a-a052-f6a662c13193/45498759_r.jpg",
    "date": "2026-12-23 02:37:18",
-   "views": "7",
+   "views": "8",
    "duration": "3:51",
    "url": "https://vod.afreecatv.com/player/216029691",
    "keywords": [
@@ -2351,7 +2377,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/735/f5947e4c-35b8-4a38-a308-65d3cbfbda03/45498735_r.jpg",
    "date": "2026-12-23 02:35:58",
-   "views": "14",
+   "views": "16",
    "duration": "3:50",
    "url": "https://vod.afreecatv.com/player/216029607",
    "keywords": [
@@ -2403,7 +2429,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/711/be5cae42-6917-4b2f-b887-a95072e5f559/45498711_r.jpg",
    "date": "2026-12-23 02:35:04",
-   "views": "14",
+   "views": "16",
    "duration": "4:00",
    "url": "https://vod.afreecatv.com/player/216029559",
    "keywords": [
@@ -2413,7 +2439,7 @@
     "beadyo97"
    ],
    "origin_nick": "구슬요",
-   "org_title_no": "",
+   "org_title_no": "216032051",
    "org_timestamp": "1797960904",
    "broad_no": "299489383",
    "b_title": "[레디투다이 구구덕] 퍼블당한 마왕을 위해 구슬요를 재물로 바치는 머독ㅋㅋㅋㅋ / 추궁하는 양도끼",
@@ -2455,7 +2481,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/683/6ad7bc57-444a-442a-a1b0-ac88fcbc85b8/45498683_r.jpg",
    "date": "2026-12-23 02:33:31",
-   "views": "6",
+   "views": "7",
    "duration": "3:19",
    "url": "https://vod.afreecatv.com/player/216029449",
    "keywords": [
@@ -2465,7 +2491,7 @@
     "spbabobj"
    ],
    "origin_nick": "머독",
-   "org_title_no": "",
+   "org_title_no": "216032735",
    "org_timestamp": "1797960811",
    "broad_no": "299494161",
    "b_title": "[레디투다이 구구덕] 퍼블당한 마왕을 위해 구슬요를 재물로 바치는 머독ㅋㅋㅋㅋ / 추궁하는 양도끼",
@@ -2507,7 +2533,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/651/83057ba2-c797-47ec-b6a7-016d91a169ee/45498651_r.jpg",
    "date": "2026-12-23 02:31:17",
-   "views": "4",
+   "views": "5",
    "duration": "4:09",
    "url": "https://vod.afreecatv.com/player/216029287",
    "keywords": [
@@ -2517,7 +2543,7 @@
     "hye11u"
    ],
    "origin_nick": "베베리",
-   "org_title_no": "",
+   "org_title_no": "216031729",
    "org_timestamp": "1797960677",
    "broad_no": "299493335",
    "b_title": "[레디투다이 구구덕] 연예인 비몽 몰아가는 머독과 머독 의심하는 양도끼&에스카 (2/2)",
@@ -2533,7 +2559,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/643/af3e3eda-c715-41a1-b945-ca43912aab39/45498643_r.jpg",
    "date": "2026-12-23 02:30:58",
-   "views": "5",
+   "views": "6",
    "duration": "4:05",
    "url": "https://vod.afreecatv.com/player/216029261",
    "keywords": [
@@ -2689,7 +2715,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/537/4099b9ea-4611-4ddb-a143-d6acf9fd8750/45498537_r.jpg",
    "date": "2026-12-23 02:26:08",
-   "views": "100",
+   "views": "109",
    "duration": "3:24",
    "url": "https://vod.afreecatv.com/player/216028905",
    "keywords": [
@@ -2975,7 +3001,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/789/f6e3c7da-db32-4b2f-af23-7771e344387a/22507789_r.jpg",
    "date": "2026-12-23 02:18:17",
-   "views": "2",
+   "views": "3",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216028283",
    "keywords": [
@@ -2985,7 +3011,7 @@
     "spbabobj"
    ],
    "origin_nick": "머독",
-   "org_title_no": "",
+   "org_title_no": "216032735",
    "org_timestamp": "1797959897",
    "broad_no": "299494161",
    "b_title": "[레디투다이 구구덕] 범인 모르니까 일단 머독 찍는 양도끼&에스카ㅋㅋㅋㅋ / 머독 : 추리 안 하고싶어!",
@@ -3001,7 +3027,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/695/7ae00c36-d69b-492c-8559-05a0c4b3e78c/22507695_r.jpg",
    "date": "2026-12-23 02:05:12",
-   "views": "8",
+   "views": "9",
    "duration": "0:16",
    "url": "https://vod.afreecatv.com/player/216027295",
    "keywords": [
@@ -3011,7 +3037,7 @@
     "spbabobj"
    ],
    "origin_nick": "머독",
-   "org_title_no": "",
+   "org_title_no": "216032735",
    "org_timestamp": "1797959112",
    "broad_no": "299494161",
    "b_title": "[레디투다이 구구덕] 양도끼 퇴근 통제 마려운 머독",
@@ -3313,7 +3339,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/507/e0934d02-35e5-488d-8603-496eaf07f413/22507507_r.jpg",
    "date": "2026-12-23 01:42:34",
-   "views": "7",
+   "views": "8",
    "duration": "0:28",
    "url": "https://vod.afreecatv.com/player/216025599",
    "keywords": [
@@ -3323,7 +3349,7 @@
     "spbabobj"
    ],
    "origin_nick": "머독",
-   "org_title_no": "",
+   "org_title_no": "216032735",
    "org_timestamp": "1797957754",
    "broad_no": "299494161",
    "b_title": "[레디투다이 구구덕] 오래 살아있는 머독을 발견한 양도끼",
