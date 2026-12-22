@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22 20:15",
+ "updated_at": "2026-12-22 20:20",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-22 20:01:49",
+   "newest": "2026-12-22 20:18:45",
    "backfill_days": 7,
    "last_rescan": "2026-12-22 18:00:31"
   },
@@ -1905,9 +1905,41 @@
     "[이브닛]도끼랑 차가리데이"
    ],
    "checked": "2026-12-22 20:10:28"
+  },
+  "299482133": {
+   "titles": [
+    "운동 같이 할 사람이 없네"
+   ],
+   "checked": "2026-12-22 20:20:25"
   }
  },
  "items": [
+  {
+   "id": "215990081",
+   "type": "CLIP",
+   "title": "운전면허 도로주행 만점 받은 양도끼 / 마왕 반응",
+   "streamer_id": "kid147147",
+   "streamer_nick": "boraJoa●",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261222/059/1030751f-f554-4cb0-85fe-b289e8321443/45486059_r.jpg",
+   "date": "2026-12-22 20:18:45",
+   "views": "0",
+   "duration": "3:22",
+   "url": "https://vod.afreecatv.com/player/215990081",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "mawang0216"
+   ],
+   "origin_nick": "마왕0216",
+   "org_title_no": "",
+   "org_timestamp": "1797938325",
+   "broad_no": "299482133",
+   "b_title": "운전면허 도로주행 만점 받은 양도끼 / 마왕 반응",
+   "title_history": [],
+   "broad_title": "운동 같이 할 사람이 없네",
+   "unedited": false
+  },
   {
    "id": "215988873",
    "type": "CATCH",
@@ -1968,7 +2000,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261222/149/63842d3e-a18b-40bb-9549-166cc0037360/45485149_r.jpg",
    "date": "2026-12-22 19:53:47",
-   "views": "28",
+   "views": "33",
    "duration": "4:25",
    "url": "https://vod.afreecatv.com/player/215987587",
    "keywords": [
@@ -1994,7 +2026,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261222/051/90eb75c1-f1b3-408c-b416-73c34b6a1133/45485051_r.jpg",
    "date": "2026-12-22 19:51:04",
-   "views": "12",
+   "views": "13",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/215987353",
    "keywords": [
@@ -2072,7 +2104,7 @@
    "streamer_nick": "헤켄",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261222/199/9aab0111-c6b4-4454-8562-be69e1a05f58/45479199_r.jpg",
    "date": "2026-12-22 13:25:53",
-   "views": "193",
+   "views": "194",
    "duration": "1:17",
    "url": "https://vod.afreecatv.com/player/215963315",
    "keywords": [
@@ -2124,7 +2156,7 @@
    "streamer_nick": "하이라잇생구",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261222_22492595_1_r&column=2&t=1797884017",
    "date": "2026-12-22 05:10:26",
-   "views": "467",
+   "views": "470",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/215949881",
    "keywords": [
@@ -2150,7 +2182,7 @@
    "streamer_nick": "슈진",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261222_45475551_1_r",
    "date": "2026-12-22 03:40:59",
-   "views": "61",
+   "views": "62",
    "duration": "1:10",
    "url": "https://vod.afreecatv.com/player/215946561",
    "keywords": [
@@ -2176,7 +2208,7 @@
    "streamer_nick": "슈진",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261222_22492233_1_r",
    "date": "2026-12-22 03:39:24",
-   "views": "303",
+   "views": "308",
    "duration": "0:15",
    "url": "https://vod.afreecatv.com/player/215946493",
    "keywords": [
@@ -2306,7 +2338,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261221_551_bcd19cd7-8b43-40f2-9b8f-820960f63715_45470551_r&column=2&t=1797863378",
    "date": "2026-12-21 23:26:38",
-   "views": "219",
+   "views": "220",
    "duration": "0:50",
    "url": "https://vod.afreecatv.com/player/215926137",
    "keywords": [
@@ -3190,7 +3222,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1220/18/thumb/1797757402917824_R_7.jpg",
    "date": "2026-12-20 17:44:36",
-   "views": "992",
+   "views": "993",
    "duration": "0:44",
    "url": "https://vod.afreecatv.com/player/215812945",
    "keywords": [
