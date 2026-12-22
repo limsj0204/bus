@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23 01:55",
+ "updated_at": "2026-12-23 02:01",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,12 +8,12 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-23 01:34:11",
+   "newest": "2026-12-23 01:57:34",
    "backfill_days": 7,
    "last_rescan": "2026-12-23 00:00:37"
   },
   "도끼|CATCH": {
-   "newest": "2026-12-23 01:43:45",
+   "newest": "2026-12-23 01:56:55",
    "backfill_days": 7,
    "last_rescan": "2026-12-23 00:00:37"
   },
@@ -1898,7 +1898,7 @@
    "titles": [
     "안뇽하세요 방갑씁니다"
    ],
-   "checked": "2026-12-23 01:25:25"
+   "checked": "2026-12-23 02:00:35"
   },
   "299490643": {
    "titles": [
@@ -1913,7 +1913,7 @@
     "운동 같이 할 사람이 없네",
     "RTD 후열 합방"
    ],
-   "checked": "2026-12-23 01:25:25"
+   "checked": "2026-12-23 02:00:35"
   },
   "299495149": {
    "titles": [
@@ -1938,31 +1938,31 @@
    "titles": [
     "베이루 9시 레투다 종겜 합방"
    ],
-   "checked": "2026-12-23 01:30:30"
+   "checked": "2026-12-23 02:00:35"
   },
   "299487515": {
    "titles": [
     "레디투다이 후열 종겜 300만원빵"
    ],
-   "checked": "2026-12-23 01:25:25"
+   "checked": "2026-12-23 02:00:35"
   },
   "299492399": {
    "titles": [
     "🎄[1440p] 레투다팀 상금 300만원빵 종겜합방🎄"
    ],
-   "checked": "2026-12-23 01:30:30"
+   "checked": "2026-12-23 02:00:35"
   },
   "299487213": {
    "titles": [
     "레투다 후열 덕몽어스 ^.^ 에스카,구슬요,다키,마왕,머독,물초코,베베리,비몽,양도끼"
    ],
-   "checked": "2026-12-23 01:25:25"
+   "checked": "2026-12-23 02:00:35"
   },
   "299489383": {
    "titles": [
     "머독님이 오래 w.머독 베베리 에스카 김웰로 물초코 비몽 다키 마왕 | 뉴슬요 첫 방셀 open (단하루!)"
    ],
-   "checked": "2026-12-23 01:35:24"
+   "checked": "2026-12-23 02:00:35"
   },
   "299492539": {
    "titles": [
@@ -1974,10 +1974,62 @@
    "titles": [
     "RTD 후열 구구덕 / 크리스마스 의상 확정 1225개🎁"
    ],
-   "checked": "2026-12-23 01:30:30"
+   "checked": "2026-12-23 02:00:35"
   }
  },
  "items": [
+  {
+   "id": "216026657",
+   "type": "CLIP",
+   "title": "양도끼 썰어버리는 에스카와 머독의 뮤지컬에 빵 터진 마왕",
+   "streamer_id": "kid147147",
+   "streamer_nick": "boraJoa●",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261223/883/b4c1032e-6156-4d9b-b756-5ada9efce218/45497883_r.jpg",
+   "date": "2026-12-23 01:56:45",
+   "views": "10",
+   "duration": "1:49",
+   "url": "https://vod.afreecatv.com/player/216026657",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "mawang0216"
+   ],
+   "origin_nick": "마왕0216",
+   "org_title_no": "",
+   "org_timestamp": "1797958605",
+   "broad_no": "299482133",
+   "b_title": "양도끼 썰어버리는 에스카와 머독의 뮤지컬에 빵 터진 마왕",
+   "title_history": [],
+   "broad_title": "RTD 후열 합방",
+   "unedited": false
+  },
+  {
+   "id": "216026553",
+   "type": "CATCH",
+   "title": "도끼에게 썰려서 벙찐 슬요 ㅋㅋㅋㅋ / 머독 : 죽어 살인자야!",
+   "streamer_id": "oneteps9",
+   "streamer_nick": "하이라잇생구",
+   "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1223/01/thumb/1797958783984268_R_7.jpg",
+   "date": "2026-12-23 01:55:06",
+   "views": "4",
+   "duration": "0:45",
+   "url": "https://vod.afreecatv.com/player/216026553",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "beadyo97"
+   ],
+   "origin_nick": "구슬요",
+   "org_title_no": "",
+   "org_timestamp": "1797958506",
+   "broad_no": "299489383",
+   "b_title": "도끼에게 썰려서 벙찐 슬요 ㅋㅋㅋㅋ / 머독 : 죽어 살인자야!",
+   "title_history": [],
+   "broad_title": "머독님이 오래 w.머독 베베리 에스카 김웰로 물초코 비몽 다키 마왕 | 뉴슬요 첫 방셀 open (단하루!)",
+   "unedited": false
+  },
   {
    "id": "216025599",
    "type": "CATCH",
@@ -2298,7 +2350,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/769/70cec10a-b458-4d8e-be6f-6ae6d092573e/45496769_r.jpg",
    "date": "2026-12-23 01:14:08",
-   "views": "4",
+   "views": "5",
    "duration": "4:32",
    "url": "https://vod.afreecatv.com/player/216023045",
    "keywords": [
@@ -3364,7 +3416,7 @@
    "streamer_nick": "Chan_찬",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/195/922db5fe-4adb-4730-995e-83136c1501f4/45495195_r.jpg",
    "date": "2026-12-23 00:30:51",
-   "views": "17",
+   "views": "18",
    "duration": "0:20",
    "url": "https://vod.afreecatv.com/player/216018125",
    "keywords": [
@@ -3494,7 +3546,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/879/9a97f551-947e-431a-8900-aa3f490b837f/45494879_r.jpg",
    "date": "2026-12-23 00:23:28",
-   "views": "26",
+   "views": "27",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216017135",
    "keywords": [
@@ -3676,7 +3728,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/727/fbfc632d-8855-466c-babb-0cbfa51a0121/45494727_r.jpg",
    "date": "2026-12-23 00:19:10",
-   "views": "26",
+   "views": "27",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216016661",
    "keywords": [
@@ -3754,7 +3806,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/529/02b37e9e-1493-40fe-a0aa-e1658f8c7a7f/45494529_r.jpg",
    "date": "2026-12-23 00:14:35",
-   "views": "7",
+   "views": "8",
    "duration": "1:30",
    "url": "https://vod.afreecatv.com/player/216016031",
    "keywords": [
@@ -4014,7 +4066,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261222/181/adca7d23-9331-4d9b-996e-238b882abac2/45489181_r.jpg",
    "date": "2026-12-22 21:50:44",
-   "views": "70",
+   "views": "71",
    "duration": "1:47",
    "url": "https://vod.afreecatv.com/player/215999011",
    "keywords": [
@@ -4040,7 +4092,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261222/287/d16a0701-7774-4a56-aa3d-7a973375b69e/45486287_r.jpg",
    "date": "2026-12-22 20:25:51",
-   "views": "41",
+   "views": "42",
    "duration": "2:49",
    "url": "https://vod.afreecatv.com/player/215990775",
    "keywords": [
@@ -4066,7 +4118,7 @@
    "streamer_nick": "주장._.",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261222/275/67f49903-a787-4a79-878f-e5e6aa9107a6/45486275_r.jpg",
    "date": "2026-12-22 20:25:35",
-   "views": "39",
+   "views": "40",
    "duration": "2:48",
    "url": "https://vod.afreecatv.com/player/215990749",
    "keywords": [
@@ -4144,7 +4196,7 @@
    "streamer_nick": "메론사이다",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261222/793/4bb12cfe-3d15-4c2c-9c09-97386461c7a5/22499793_r.jpg",
    "date": "2026-12-22 20:07:35",
-   "views": "59",
+   "views": "60",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/215988873",
    "keywords": [
@@ -4170,7 +4222,7 @@
    "streamer_nick": "자연스러워따",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261222/739/2dade2ec-c4fd-41a6-8f9d-45c5d5a26cda/22499739_r.jpg",
    "date": "2026-12-22 20:05:12",
-   "views": "38",
+   "views": "41",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/215988611",
    "keywords": [
@@ -4222,7 +4274,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261222/051/90eb75c1-f1b3-408c-b416-73c34b6a1133/45485051_r.jpg",
    "date": "2026-12-22 19:51:04",
-   "views": "41",
+   "views": "42",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/215987353",
    "keywords": [
