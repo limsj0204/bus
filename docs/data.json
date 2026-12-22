@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22 21:55",
+ "updated_at": "2026-12-22 22:00",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-22 21:50:44",
+   "newest": "2026-12-22 21:59:52",
    "backfill_days": 7,
    "last_rescan": "2026-12-22 21:00:57"
   },
@@ -1918,9 +1918,41 @@
     "화욜뱅송"
    ],
    "checked": "2026-12-22 21:55:24"
+  },
+  "299491097": {
+   "titles": [
+    "휴방을 전부 도둑맞은 청년"
+   ],
+   "checked": "2026-12-22 22:00:35"
   }
  },
  "items": [
+  {
+   "id": "216000193",
+   "type": "CLIP",
+   "title": "뚱구구 플러팅 보는 도끼 구구 반응",
+   "streamer_id": "wnsdud4206",
+   "streamer_nick": "개랑놀은자",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261222/505/18a0da33-944e-4621-ae6d-919c979d3b7f/45489505_r.jpg",
+   "date": "2026-12-22 21:59:52",
+   "views": "0",
+   "duration": "1:39",
+   "url": "https://vod.afreecatv.com/player/216000193",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "9mogu9"
+   ],
+   "origin_nick": "모구구",
+   "org_title_no": "",
+   "org_timestamp": "1797944392",
+   "broad_no": "299491097",
+   "b_title": "뚱구구 플러팅 보는 도끼 구구 반응",
+   "title_history": [],
+   "broad_title": "휴방을 전부 도둑맞은 청년",
+   "unedited": false
+  },
   {
    "id": "215999011",
    "type": "CLIP",
@@ -1929,7 +1961,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261222/181/adca7d23-9331-4d9b-996e-238b882abac2/45489181_r.jpg",
    "date": "2026-12-22 21:50:44",
-   "views": "3",
+   "views": "7",
    "duration": "1:47",
    "url": "https://vod.afreecatv.com/player/215999011",
    "keywords": [
@@ -1955,7 +1987,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261222/287/d16a0701-7774-4a56-aa3d-7a973375b69e/45486287_r.jpg",
    "date": "2026-12-22 20:25:51",
-   "views": "15",
+   "views": "16",
    "duration": "2:49",
    "url": "https://vod.afreecatv.com/player/215990775",
    "keywords": [
@@ -1981,7 +2013,7 @@
    "streamer_nick": "주장._.",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261222/275/67f49903-a787-4a79-878f-e5e6aa9107a6/45486275_r.jpg",
    "date": "2026-12-22 20:25:35",
-   "views": "17",
+   "views": "18",
    "duration": "2:48",
    "url": "https://vod.afreecatv.com/player/215990749",
    "keywords": [
@@ -2059,7 +2091,7 @@
    "streamer_nick": "메론사이다",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261222/793/4bb12cfe-3d15-4c2c-9c09-97386461c7a5/22499793_r.jpg",
    "date": "2026-12-22 20:07:35",
-   "views": "3",
+   "views": "4",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/215988873",
    "keywords": [
@@ -2111,7 +2143,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261222/149/63842d3e-a18b-40bb-9549-166cc0037360/45485149_r.jpg",
    "date": "2026-12-22 19:53:47",
-   "views": "56",
+   "views": "58",
    "duration": "4:25",
    "url": "https://vod.afreecatv.com/player/215987587",
    "keywords": [
@@ -2137,7 +2169,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261222/051/90eb75c1-f1b3-408c-b416-73c34b6a1133/45485051_r.jpg",
    "date": "2026-12-22 19:51:04",
-   "views": "25",
+   "views": "26",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/215987353",
    "keywords": [
@@ -2319,7 +2351,7 @@
    "streamer_nick": "슈진",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261222_22492233_1_r",
    "date": "2026-12-22 03:39:24",
-   "views": "373",
+   "views": "374",
    "duration": "0:15",
    "url": "https://vod.afreecatv.com/player/215946493",
    "keywords": [
@@ -2501,7 +2533,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1221/23/thumb/1797862533301960_R_7.jpg",
    "date": "2026-12-21 21:57:04",
-   "views": "454",
+   "views": "458",
    "duration": "0:39",
    "url": "https://vod.afreecatv.com/player/215916743",
    "keywords": [
@@ -2527,7 +2559,7 @@
    "streamer_nick": "귀찮은배찌",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261221/615/e08c4136-9b7f-4349-b709-d7bf0cce582c/45466615_r.jpg",
    "date": "2026-12-21 21:34:05",
-   "views": "23",
+   "views": "24",
    "duration": "1:29",
    "url": "https://vod.afreecatv.com/player/215914401",
    "keywords": [
