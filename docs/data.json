@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22 22:35",
+ "updated_at": "2026-12-22 22:40",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-22 22:32:08",
+   "newest": "2026-12-22 22:35:19",
    "backfill_days": 7,
    "last_rescan": "2026-12-22 21:00:57"
   },
@@ -18,17 +18,17 @@
    "last_rescan": "2026-12-22 21:00:57"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-22 21:50:44",
+   "newest": "2026-12-22 22:38:49",
    "backfill_days": 7,
    "last_rescan": "2026-12-22 21:00:57"
   },
   "단코한끼|CATCH": {
-   "newest": "2026-12-22 22:05:42",
+   "newest": "2026-12-22 22:39:25",
    "backfill_days": 7,
    "last_rescan": "2026-12-22 21:00:57"
   },
   "함장|CLIP": {
-   "newest": "2026-12-21 21:34:05",
+   "newest": "2026-12-22 22:35:58",
    "backfill_days": 7,
    "last_rescan": "2026-12-22 21:00:57"
   },
@@ -1898,7 +1898,7 @@
    "titles": [
     "안뇽하세요 방갑씁니다"
    ],
-   "checked": "2026-12-22 22:05:24"
+   "checked": "2026-12-22 22:40:25"
   },
   "299490643": {
    "titles": [
@@ -1923,17 +1923,69 @@
    "titles": [
     "휴방을 전부 도둑맞은 청년"
    ],
-   "checked": "2026-12-22 22:35:20"
+   "checked": "2026-12-22 22:40:25"
   }
  },
  "items": [
+  {
+   "id": "216004059",
+   "type": "CLIP",
+   "title": "함장의 체리를 잘라버리겠다는 구구",
+   "streamer_id": "eogusmen",
+   "streamer_nick": "뀨뚠뚠",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261222/739/f3cd4835-46c0-483b-8db9-6c8d2395c492/45490739_r.jpg",
+   "date": "2026-12-22 22:35:58",
+   "views": "0",
+   "duration": "2:19",
+   "url": "https://vod.afreecatv.com/player/216004059",
+   "keywords": [
+    "함장"
+   ],
+   "origin_ids": [
+    "9mogu9"
+   ],
+   "origin_nick": "모구구",
+   "org_title_no": "",
+   "org_timestamp": "1797946558",
+   "broad_no": "299491097",
+   "b_title": "함장의 체리를 잘라버리겠다는 구구",
+   "title_history": [],
+   "broad_title": "휴방을 전부 도둑맞은 청년",
+   "unedited": false
+  },
+  {
+   "id": "216003985",
+   "type": "CLIP",
+   "title": "도끼x로니 패션 통제하는 금자 보는 도끼 구구 반응 2",
+   "streamer_id": "wnsdud4206",
+   "streamer_nick": "개랑놀은자",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261222_713_d43491b2-0fab-4812-81bf-2b0ccf4d1258_45490713_r&column=2&t=1797946799",
+   "date": "2026-12-22 22:35:19",
+   "views": "0",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/216003985",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "9mogu9"
+   ],
+   "origin_nick": "모구구",
+   "org_title_no": "",
+   "org_timestamp": "1797946519",
+   "broad_no": "299491097",
+   "b_title": "도끼x로니 패션 통제하는 금자 보는 도끼 구구 반응 2",
+   "title_history": [],
+   "broad_title": "휴방을 전부 도둑맞은 청년",
+   "unedited": false
+  },
   {
    "id": "216003599",
    "type": "CLIP",
    "title": "도끼x로니 패션 통제하는 금자 보는 도끼 구구 반응 1",
    "streamer_id": "wnsdud4206",
    "streamer_nick": "개랑놀은자",
-   "thumbnail": "https://iflv14.sooplive.com/clip/20261222/611/dda00f23-fea0-4063-a0ff-5befab0207bd/45490611_r.jpg",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261222_611_dda00f23-fea0-4063-a0ff-5befab0207bd_45490611_r&column=2&t=1797946783",
    "date": "2026-12-22 22:32:08",
    "views": "0",
    "duration": "5:00",
@@ -1961,7 +2013,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261222/537/a91500b5-0352-4437-8a7c-3915829ac73a/45489537_r.jpg",
    "date": "2026-12-22 22:01:00",
-   "views": "6",
+   "views": "7",
    "duration": "2:02",
    "url": "https://vod.afreecatv.com/player/216000345",
    "keywords": [
@@ -2065,7 +2117,7 @@
    "streamer_nick": "주장._.",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261222/275/67f49903-a787-4a79-878f-e5e6aa9107a6/45486275_r.jpg",
    "date": "2026-12-22 20:25:35",
-   "views": "20",
+   "views": "21",
    "duration": "2:48",
    "url": "https://vod.afreecatv.com/player/215990749",
    "keywords": [
@@ -2091,7 +2143,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261222/157/ba3fc40d-f822-4837-9df8-17e6eb6d718b/45486157_r.jpg",
    "date": "2026-12-22 20:21:19",
-   "views": "7",
+   "views": "8",
    "duration": "4:57",
    "url": "https://vod.afreecatv.com/player/215990339",
    "keywords": [
@@ -2221,7 +2273,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261222/051/90eb75c1-f1b3-408c-b416-73c34b6a1133/45485051_r.jpg",
    "date": "2026-12-22 19:51:04",
-   "views": "29",
+   "views": "30",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/215987353",
    "keywords": [
@@ -2247,7 +2299,7 @@
    "streamer_nick": "주장._.",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261222/997/5ec363c7-7254-459b-ba54-b42376c05b19/45484997_r.jpg",
    "date": "2026-12-22 19:48:49",
-   "views": "16",
+   "views": "17",
    "duration": "0:48",
    "url": "https://vod.afreecatv.com/player/215987203",
    "keywords": [
@@ -2351,7 +2403,7 @@
    "streamer_nick": "하이라잇생구",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261222_22492595_1_r&column=2&t=1797884017",
    "date": "2026-12-22 05:10:26",
-   "views": "532",
+   "views": "534",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/215949881",
    "keywords": [
@@ -2403,7 +2455,7 @@
    "streamer_nick": "슈진",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261222_22492233_1_r",
    "date": "2026-12-22 03:39:24",
-   "views": "385",
+   "views": "386",
    "duration": "0:15",
    "url": "https://vod.afreecatv.com/player/215946493",
    "keywords": [
@@ -2507,7 +2559,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261222_45474851_1_r",
    "date": "2026-12-22 02:29:24",
-   "views": "71",
+   "views": "72",
    "duration": "1:25",
    "url": "https://vod.afreecatv.com/player/215942551",
    "keywords": [
@@ -2585,7 +2637,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1221/23/thumb/1797862533301960_R_7.jpg",
    "date": "2026-12-21 21:57:04",
-   "views": "468",
+   "views": "470",
    "duration": "0:39",
    "url": "https://vod.afreecatv.com/player/215916743",
    "keywords": [
