@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24 06:35",
+ "updated_at": "2026-12-24 06:40",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-24 00:26:39",
+   "newest": "2026-12-24 06:36:27",
    "backfill_days": 7,
    "last_rescan": "2026-12-24 06:00:33"
   },
@@ -2021,9 +2021,41 @@
     "[머독] 진수야 그만 먹어라 게임"
    ],
    "checked": "2026-12-24 04:05:25"
+  },
+  "299507133": {
+   "titles": [
+    "🌹사이퍼즈내전 + 로스트아크 + 후열증칼🌹"
+   ],
+   "checked": "2026-12-24 06:40:26"
   }
  },
  "items": [
+  {
+   "id": "216127237",
+   "type": "CLIP",
+   "title": "버터플라이 노래 끊겨도 시원하게 부르는 양도끼 / 견자희 반응",
+   "streamer_id": "crew124",
+   "streamer_nick": "펠레르",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261224_45524117_1_r&column=2&t=1798061860",
+   "date": "2026-12-24 06:36:27",
+   "views": "5",
+   "duration": "0:42",
+   "url": "https://vod.afreecatv.com/player/216127237",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "gyeonjahee"
+   ],
+   "origin_nick": "견자희",
+   "org_title_no": "216121555",
+   "org_timestamp": "1798061787",
+   "broad_no": "299507133",
+   "b_title": "버터플라이 노래 끊겨도 시원하게 부르는 양도끼 / 견자희 반응",
+   "title_history": [],
+   "broad_title": "🌹사이퍼즈내전 + 로스트아크 + 후열증칼🌹",
+   "unedited": false
+  },
   {
    "id": "216089723",
    "type": "CLIP",
@@ -2370,7 +2402,7 @@
    "streamer_nick": "식량꽁처",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/775/6891bf2c-4352-4b9e-b472-5cf9bbb3dfa3/45507775_r.jpg",
    "date": "2026-12-23 18:48:42",
-   "views": "294",
+   "views": "295",
    "duration": "1:04",
    "url": "https://vod.afreecatv.com/player/216070273",
    "keywords": [
