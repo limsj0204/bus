@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23 22:05",
+ "updated_at": "2026-12-23 22:10",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-23 22:02:39",
+   "newest": "2026-12-23 22:09:49",
    "backfill_days": 7,
    "last_rescan": "2026-12-23 21:00:37"
   },
@@ -2013,9 +2013,119 @@
     "10시) 버멤오디션 마지막 날"
    ],
    "checked": "2026-12-23 21:55:37"
+  },
+  "299517505": {
+   "titles": [
+    "[머독] 포켓몬 200만원 카드깡 시세 확인해봅니다"
+   ],
+   "checked": "2026-12-23 22:10:25"
   }
  },
  "items": [
+  {
+   "id": "216089437",
+   "type": "CLIP",
+   "title": "예다의 연락을 받은 양도끼 / 머독 ( 2 / 2 )",
+   "streamer_id": "hong5312",
+   "streamer_nick": "진수곡괭이",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261223/935/27a7a5bb-edd8-41d5-bdfe-7fc13b6afdee/45514935_r.jpg",
+   "date": "2026-12-23 22:09:49",
+   "views": "0",
+   "duration": "2:28",
+   "url": "https://vod.afreecatv.com/player/216089437",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "spbabobj"
+   ],
+   "origin_nick": "머독",
+   "org_title_no": "",
+   "org_timestamp": "1798031389",
+   "broad_no": "299517505",
+   "b_title": "예다의 연락을 받은 양도끼 / 머독 ( 2 / 2 )",
+   "title_history": [],
+   "broad_title": "[머독] 포켓몬 200만원 카드깡 시세 확인해봅니다",
+   "unedited": false
+  },
+  {
+   "id": "216089435",
+   "type": "CLIP",
+   "title": "[머독 반응] 오랜만에 예다에게 연락을 받았다는 마왕, 양도끼 (2/2)",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261223/933/2dc7d8b2-b93c-4536-ab60-b9441a512406/45514933_r.jpg",
+   "date": "2026-12-23 22:09:49",
+   "views": "0",
+   "duration": "0:57",
+   "url": "https://vod.afreecatv.com/player/216089435",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "spbabobj"
+   ],
+   "origin_nick": "머독",
+   "org_title_no": "",
+   "org_timestamp": "1798031389",
+   "broad_no": "299517505",
+   "b_title": "[머독 반응] 오랜만에 예다에게 연락을 받았다는 마왕, 양도끼 (2/2)",
+   "title_history": [],
+   "broad_title": "[머독] 포켓몬 200만원 카드깡 시세 확인해봅니다",
+   "unedited": false
+  },
+  {
+   "id": "216089389",
+   "type": "CLIP",
+   "title": "[머독 반응] 오랜만에 예다에게 연락을 받았다는 마왕, 양도끼 (1/2)",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261223/913/3d41249f-bfed-4910-b481-cdfd2a638b84/45514913_r.jpg",
+   "date": "2026-12-23 22:09:26",
+   "views": "0",
+   "duration": "4:52",
+   "url": "https://vod.afreecatv.com/player/216089389",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "spbabobj"
+   ],
+   "origin_nick": "머독",
+   "org_title_no": "",
+   "org_timestamp": "1798031366",
+   "broad_no": "299517505",
+   "b_title": "[머독 반응] 오랜만에 예다에게 연락을 받았다는 마왕, 양도끼 (1/2)",
+   "title_history": [],
+   "broad_title": "[머독] 포켓몬 200만원 카드깡 시세 확인해봅니다",
+   "unedited": false
+  },
+  {
+   "id": "216089375",
+   "type": "CLIP",
+   "title": "예다의 연락을 받은 양도끼 / 머독 ( 1 / 2 )",
+   "streamer_id": "hong5312",
+   "streamer_nick": "진수곡괭이",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261223/903/d6c519be-e2cd-4da0-9781-0fb35898eb9b/45514903_r.jpg",
+   "date": "2026-12-23 22:09:18",
+   "views": "0",
+   "duration": "3:20",
+   "url": "https://vod.afreecatv.com/player/216089375",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "spbabobj"
+   ],
+   "origin_nick": "머독",
+   "org_title_no": "",
+   "org_timestamp": "1798031358",
+   "broad_no": "299517505",
+   "b_title": "예다의 연락을 받은 양도끼 / 머독 ( 1 / 2 )",
+   "title_history": [],
+   "broad_title": "[머독] 포켓몬 200만원 카드깡 시세 확인해봅니다",
+   "unedited": false
+  },
   {
    "id": "216080615",
    "type": "CLIP",
@@ -2050,7 +2160,7 @@
    "streamer_nick": "라트",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261223_801_38faf474-97b7-4d63-9394-28b05a60b1e8_45511801_r&column=2&t=1798026840",
    "date": "2026-12-23 20:43:27",
-   "views": "38",
+   "views": "39",
    "duration": "0:39",
    "url": "https://vod.afreecatv.com/player/216080599",
    "keywords": [
@@ -2076,7 +2186,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/297/d0127e92-0330-4878-b96f-2e395dd7217d/45511297_r.jpg",
    "date": "2026-12-23 20:27:58",
-   "views": "47",
+   "views": "50",
    "duration": "1:57",
    "url": "https://vod.afreecatv.com/player/216079249",
    "keywords": [
@@ -2102,7 +2212,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/757/d2e00f80-c471-4e4f-b406-542705d08865/45510757_r.jpg",
    "date": "2026-12-23 20:14:15",
-   "views": "21",
+   "views": "22",
    "duration": "2:03",
    "url": "https://vod.afreecatv.com/player/216077905",
    "keywords": [
@@ -2154,7 +2264,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/425/0c411df4-e85c-425b-854c-592189757d13/45508425_r.jpg",
    "date": "2026-12-23 19:16:17",
-   "views": "27",
+   "views": "30",
    "duration": "4:07",
    "url": "https://vod.afreecatv.com/player/216072297",
    "keywords": [
@@ -2180,7 +2290,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/011/fc0900b0-5ef4-4188-a123-ebd549785030/45508011_r.jpg",
    "date": "2026-12-23 18:58:44",
-   "views": "28",
+   "views": "29",
    "duration": "1:41",
    "url": "https://vod.afreecatv.com/player/216070991",
    "keywords": [
@@ -2206,7 +2316,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/993/2ca8e796-acc5-4889-a48a-144d37d5bae0/45507993_r.jpg",
    "date": "2026-12-23 18:57:57",
-   "views": "17",
+   "views": "18",
    "duration": "1:49",
    "url": "https://vod.afreecatv.com/player/216070931",
    "keywords": [
@@ -2232,7 +2342,7 @@
    "streamer_nick": "식량꽁처",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/775/6891bf2c-4352-4b9e-b472-5cf9bbb3dfa3/45507775_r.jpg",
    "date": "2026-12-23 18:48:42",
-   "views": "176",
+   "views": "177",
    "duration": "1:04",
    "url": "https://vod.afreecatv.com/player/216070273",
    "keywords": [
@@ -2388,7 +2498,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261223_45500871_1_r&column=2&t=1797979230",
    "date": "2026-12-23 07:38:01",
-   "views": "216",
+   "views": "217",
    "duration": "1:22",
    "url": "https://vod.afreecatv.com/player/216040611",
    "keywords": [
@@ -2518,7 +2628,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/141/921f1b15-195a-4ed1-b8f5-ae05ce9ddbc8/22508141_r.jpg",
    "date": "2026-12-23 02:54:47",
-   "views": "113",
+   "views": "114",
    "duration": "0:31",
    "url": "https://vod.afreecatv.com/player/216030697",
    "keywords": [
@@ -2544,7 +2654,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/125/2550f688-abce-44c1-84b8-8b53b18ef0e6/22508125_r.jpg",
    "date": "2026-12-23 02:52:59",
-   "views": "217",
+   "views": "218",
    "duration": "0:43",
    "url": "https://vod.afreecatv.com/player/216030597",
    "keywords": [
@@ -37713,7 +37823,7 @@
    "streamer_nick": "낫애니모어",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261109/477/c612b8b2-c5c5-47f3-bb64-37ee1ccdcd2e/44481477_r.jpg",
    "date": "2026-11-09 19:14:08",
-   "views": "10206",
+   "views": "10207",
    "duration": "1:13",
    "url": "https://vod.afreecatv.com/player/212156085",
    "keywords": [
