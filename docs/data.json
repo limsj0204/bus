@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24 19:45",
+ "updated_at": "2026-12-24 19:50",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-24 19:18:06",
+   "newest": "2026-12-24 19:45:11",
    "backfill_days": 7,
    "last_rescan": "2026-12-24 18:00:35"
   },
@@ -18,12 +18,12 @@
    "last_rescan": "2026-12-24 18:00:35"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-24 19:40:34",
+   "newest": "2026-12-24 19:49:09",
    "backfill_days": 7,
    "last_rescan": "2026-12-24 18:00:35"
   },
   "단코한끼|CATCH": {
-   "newest": "2026-12-24 19:30:42",
+   "newest": "2026-12-24 19:48:42",
    "backfill_days": 7,
    "last_rescan": "2026-12-24 18:00:35"
   },
@@ -2046,10 +2046,36 @@
    "titles": [
     "카페 보다가 화양 미스테리 50/500 룰렛 1225 확정"
    ],
-   "checked": "2026-12-24 19:20:25"
+   "checked": "2026-12-24 19:50:21"
   }
  },
  "items": [
+  {
+   "id": "216170059",
+   "type": "CLIP",
+   "title": "눙지: \"내가 양도끼보다 술은 못먹는다고?!\" 금자 반응",
+   "streamer_id": "wnsdud4206",
+   "streamer_nick": "개랑놀은자",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261224/309/ef8da64b-5e15-4160-822e-bddfce2be76c/45535309_r.jpg",
+   "date": "2026-12-24 19:45:11",
+   "views": "4",
+   "duration": "0:56",
+   "url": "https://vod.afreecatv.com/player/216170059",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "dlsn9911"
+   ],
+   "origin_nick": "제갈금자",
+   "org_title_no": "",
+   "org_timestamp": "1798109111",
+   "broad_no": "299533799",
+   "b_title": "눙지: \"내가 양도끼보다 술은 못먹는다고?!\" 금자 반응",
+   "title_history": [],
+   "broad_title": "카페 보다가 화양 미스테리 50/500 룰렛 1225 확정",
+   "unedited": false
+  },
   {
    "id": "216166675",
    "type": "CLIP",
@@ -2058,7 +2084,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261224/161/0b433ed2-f8ec-4bae-8bd2-ee361fb9071a/45534161_r.jpg",
    "date": "2026-12-24 19:18:06",
-   "views": "5",
+   "views": "10",
    "duration": "3:38",
    "url": "https://vod.afreecatv.com/player/216166675",
    "keywords": [
@@ -2084,7 +2110,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261224/761/c9a87c91-9c03-4bb2-9ca6-09af36ac5280/45533761_r.jpg",
    "date": "2026-12-24 19:10:32",
-   "views": "13",
+   "views": "14",
    "duration": "1:59",
    "url": "https://vod.afreecatv.com/player/216165625",
    "keywords": [
@@ -2136,7 +2162,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261224/719/342214be-d712-4fd0-9fe0-7ccf0f4d129f/45529719_r.jpg",
    "date": "2026-12-24 17:07:02",
-   "views": "55",
+   "views": "57",
    "duration": "1:46",
    "url": "https://vod.afreecatv.com/player/216152401",
    "keywords": [
@@ -2240,7 +2266,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/933/2dc7d8b2-b93c-4536-ab60-b9441a512406/45514933_r.jpg",
    "date": "2026-12-23 22:09:49",
-   "views": "160",
+   "views": "161",
    "duration": "0:57",
    "url": "https://vod.afreecatv.com/player/216089435",
    "keywords": [
@@ -2292,7 +2318,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/903/d6c519be-e2cd-4da0-9781-0fb35898eb9b/45514903_r.jpg",
    "date": "2026-12-23 22:09:18",
-   "views": "76",
+   "views": "77",
    "duration": "3:20",
    "url": "https://vod.afreecatv.com/player/216089375",
    "keywords": [
@@ -2370,7 +2396,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/297/d0127e92-0330-4878-b96f-2e395dd7217d/45511297_r.jpg",
    "date": "2026-12-23 20:27:58",
-   "views": "193",
+   "views": "195",
    "duration": "1:57",
    "url": "https://vod.afreecatv.com/player/216079249",
    "keywords": [
@@ -2916,7 +2942,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/117/699429e7-826d-44d5-937f-769b88586890/22508117_r.jpg",
    "date": "2026-12-23 02:52:09",
-   "views": "167",
+   "views": "168",
    "duration": "0:42",
    "url": "https://vod.afreecatv.com/player/216030559",
    "keywords": [
