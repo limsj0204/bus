@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24 17:05",
+ "updated_at": "2026-12-24 17:11",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-24 06:36:27",
+   "newest": "2026-12-24 17:07:02",
    "backfill_days": 7,
    "last_rescan": "2026-12-24 15:00:31"
   },
@@ -18,7 +18,7 @@
    "last_rescan": "2026-12-24 15:00:31"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-24 16:46:52",
+   "newest": "2026-12-24 17:05:56",
    "backfill_days": 7,
    "last_rescan": "2026-12-24 15:00:31"
   },
@@ -2027,9 +2027,41 @@
     "🌹사이퍼즈내전 + 로스트아크 + 후열증칼🌹"
    ],
    "checked": "2026-12-24 12:35:24"
+  },
+  "299532539": {
+   "titles": [
+    "크리스마스 방셀을 팔고 있어요!!! 1452/2452"
+   ],
+   "checked": "2026-12-24 17:10:42"
   }
  },
  "items": [
+  {
+   "id": "216152401",
+   "type": "CLIP",
+   "title": "사람들이 도끼에게 감기는 이유를 알게 된 로니(+구구)",
+   "streamer_id": "wnsdud4206",
+   "streamer_nick": "개랑놀은자",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261224/719/342214be-d712-4fd0-9fe0-7ccf0f4d129f/45529719_r.jpg",
+   "date": "2026-12-24 17:07:02",
+   "views": "4",
+   "duration": "1:46",
+   "url": "https://vod.afreecatv.com/player/216152401",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "marronie"
+   ],
+   "origin_nick": "마로니!",
+   "org_title_no": "",
+   "org_timestamp": "1798099622",
+   "broad_no": "299532539",
+   "b_title": "사람들이 도끼에게 감기는 이유를 알게 된 로니(+구구)",
+   "title_history": [],
+   "broad_title": "크리스마스 방셀을 팔고 있어요!!! 1452/2452",
+   "unedited": false
+  },
   {
    "id": "216127237",
    "type": "CLIP",
@@ -2038,7 +2070,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261224_45524117_1_r&column=2&t=1798061860",
    "date": "2026-12-24 06:36:27",
-   "views": "226",
+   "views": "227",
    "duration": "0:42",
    "url": "https://vod.afreecatv.com/player/216127237",
    "keywords": [
