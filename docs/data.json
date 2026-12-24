@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24 20:30",
+ "updated_at": "2026-12-24 20:35",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-24 20:28:53",
+   "newest": "2026-12-24 20:34:34",
    "backfill_days": 7,
    "last_rescan": "2026-12-24 18:00:35"
   },
@@ -18,7 +18,7 @@
    "last_rescan": "2026-12-24 18:00:35"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-24 20:28:53",
+   "newest": "2026-12-24 20:33:50",
    "backfill_days": 7,
    "last_rescan": "2026-12-24 18:00:35"
   },
@@ -2054,10 +2054,36 @@
    "titles": [
     "강만식 메이플 메소로 방셀 삽니다 선착순"
    ],
-   "checked": "2026-12-24 20:10:42"
+   "checked": "2026-12-24 20:35:23"
   }
  },
  "items": [
+  {
+   "id": "216175935",
+   "type": "CLIP",
+   "title": "[만이봤] 맹든링때 양도끼님의 뒤질래? 보는 강만식 반응",
+   "streamer_id": "denope",
+   "streamer_nick": "드높이denope",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261224/535/a6683689-7024-4059-8749-970329113231/45537535_r.jpg",
+   "date": "2026-12-24 20:34:34",
+   "views": "0",
+   "duration": "0:39",
+   "url": "https://vod.afreecatv.com/player/216175935",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "rkdakstlr911"
+   ],
+   "origin_nick": "강만식",
+   "org_title_no": "",
+   "org_timestamp": "1798112074",
+   "broad_no": "299535999",
+   "b_title": "[만이봤] 맹든링때 양도끼님의 뒤질래? 보는 강만식 반응",
+   "title_history": [],
+   "broad_title": "강만식 메이플 메소로 방셀 삽니다 선착순",
+   "unedited": false
+  },
   {
    "id": "216173011",
    "type": "CLIP",
@@ -2066,7 +2092,7 @@
    "streamer_nick": "드높이denope",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261224/485/680c146c-8cb0-49e8-b286-1c4660bdd646/45536485_r.jpg",
    "date": "2026-12-24 20:09:33",
-   "views": "6",
+   "views": "7",
    "duration": "1:25",
    "url": "https://vod.afreecatv.com/player/216173011",
    "keywords": [
@@ -2092,7 +2118,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261224/309/ef8da64b-5e15-4160-822e-bddfce2be76c/45535309_r.jpg",
    "date": "2026-12-24 19:45:11",
-   "views": "21",
+   "views": "22",
    "duration": "0:56",
    "url": "https://vod.afreecatv.com/player/216170059",
    "keywords": [
@@ -2196,7 +2222,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261224/719/342214be-d712-4fd0-9fe0-7ccf0f4d129f/45529719_r.jpg",
    "date": "2026-12-24 17:07:02",
-   "views": "65",
+   "views": "66",
    "duration": "1:46",
    "url": "https://vod.afreecatv.com/player/216152401",
    "keywords": [
@@ -2430,7 +2456,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/297/d0127e92-0330-4878-b96f-2e395dd7217d/45511297_r.jpg",
    "date": "2026-12-23 20:27:58",
-   "views": "200",
+   "views": "201",
    "duration": "1:57",
    "url": "https://vod.afreecatv.com/player/216079249",
    "keywords": [
@@ -3834,7 +3860,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/809/038ce9ae-b718-4f97-a21c-841b1f58d662/22507809_r.jpg",
    "date": "2026-12-23 02:20:32",
-   "views": "166",
+   "views": "167",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216028483",
    "keywords": [
