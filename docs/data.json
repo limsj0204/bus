@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24 19:15",
+ "updated_at": "2026-12-24 19:20",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-24 19:10:32",
+   "newest": "2026-12-24 19:18:06",
    "backfill_days": 7,
    "last_rescan": "2026-12-24 18:00:35"
   },
@@ -23,7 +23,7 @@
    "last_rescan": "2026-12-24 18:00:35"
   },
   "단코한끼|CATCH": {
-   "newest": "2026-12-24 19:13:49",
+   "newest": "2026-12-24 19:18:26",
    "backfill_days": 7,
    "last_rescan": "2026-12-24 18:00:35"
   },
@@ -2045,10 +2045,36 @@
    "titles": [
     "카페 보다가 화양 미스테리 50/500 룰렛 1225 확정"
    ],
-   "checked": "2026-12-24 19:15:25"
+   "checked": "2026-12-24 19:20:25"
   }
  },
  "items": [
+  {
+   "id": "216166675",
+   "type": "CLIP",
+   "title": "앞으로 블점에서 술마시는 게 걱정된다는 도끼 금자 반응",
+   "streamer_id": "wnsdud4206",
+   "streamer_nick": "개랑놀은자",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261224/161/0b433ed2-f8ec-4bae-8bd2-ee361fb9071a/45534161_r.jpg",
+   "date": "2026-12-24 19:18:06",
+   "views": "0",
+   "duration": "3:38",
+   "url": "https://vod.afreecatv.com/player/216166675",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "dlsn9911"
+   ],
+   "origin_nick": "제갈금자",
+   "org_title_no": "",
+   "org_timestamp": "1798107486",
+   "broad_no": "299533799",
+   "b_title": "앞으로 블점에서 술마시는 게 걱정된다는 도끼 금자 반응",
+   "title_history": [],
+   "broad_title": "카페 보다가 화양 미스테리 50/500 룰렛 1225 확정",
+   "unedited": false
+  },
   {
    "id": "216165625",
    "type": "CLIP",
@@ -2057,7 +2083,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261224/761/c9a87c91-9c03-4bb2-9ca6-09af36ac5280/45533761_r.jpg",
    "date": "2026-12-24 19:10:32",
-   "views": "5",
+   "views": "6",
    "duration": "1:59",
    "url": "https://vod.afreecatv.com/player/216165625",
    "keywords": [
@@ -2083,7 +2109,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261224/131/cdfbdb9d-bf77-4b83-a861-7a6df0a0e3ec/45532131_r.jpg",
    "date": "2026-12-24 18:34:09",
-   "views": "19",
+   "views": "22",
    "duration": "2:18",
    "url": "https://vod.afreecatv.com/player/216160969",
    "keywords": [
@@ -2109,7 +2135,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261224/719/342214be-d712-4fd0-9fe0-7ccf0f4d129f/45529719_r.jpg",
    "date": "2026-12-24 17:07:02",
-   "views": "53",
+   "views": "54",
    "duration": "1:46",
    "url": "https://vod.afreecatv.com/player/216152401",
    "keywords": [
@@ -2317,7 +2343,7 @@
    "streamer_nick": "라트",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261223_801_38faf474-97b7-4d63-9394-28b05a60b1e8_45511801_r&column=2&t=1798026840",
    "date": "2026-12-23 20:43:27",
-   "views": "128",
+   "views": "129",
    "duration": "0:39",
    "url": "https://vod.afreecatv.com/player/216080599",
    "keywords": [
@@ -2655,7 +2681,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261223_45500871_1_r&column=2&t=1797979230",
    "date": "2026-12-23 07:38:01",
-   "views": "264",
+   "views": "265",
    "duration": "1:22",
    "url": "https://vod.afreecatv.com/player/216040611",
    "keywords": [
@@ -2993,7 +3019,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/093/2fabf938-0943-46ab-ae49-9f0d84189ec7/22508093_r.jpg",
    "date": "2026-12-23 02:50:40",
-   "views": "264",
+   "views": "265",
    "duration": "0:42",
    "url": "https://vod.afreecatv.com/player/216030473",
    "keywords": [
