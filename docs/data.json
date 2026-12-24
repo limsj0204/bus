@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24 19:10",
+ "updated_at": "2026-12-24 19:15",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-24 18:34:09",
+   "newest": "2026-12-24 19:10:32",
    "backfill_days": 7,
    "last_rescan": "2026-12-24 18:00:35"
   },
@@ -23,7 +23,7 @@
    "last_rescan": "2026-12-24 18:00:35"
   },
   "단코한끼|CATCH": {
-   "newest": "2026-12-24 19:01:50",
+   "newest": "2026-12-24 19:13:49",
    "backfill_days": 7,
    "last_rescan": "2026-12-24 18:00:35"
   },
@@ -2030,18 +2030,51 @@
   },
   "299532539": {
    "titles": [
-    "크리스마스 방셀을 팔고 있어요!!! 1452/2452"
+    "크리스마스 방셀을 팔고 있어요!!! 1452/2452",
+    "크리스마스 이브 만찬회"
    ],
-   "checked": "2026-12-24 18:45:25"
+   "checked": "2026-12-24 19:15:25"
   },
   "299533619": {
    "titles": [
     "눙사람! ⛄"
    ],
    "checked": "2026-12-24 19:10:26"
+  },
+  "299533799": {
+   "titles": [
+    "카페 보다가 화양 미스테리 50/500 룰렛 1225 확정"
+   ],
+   "checked": "2026-12-24 19:15:25"
   }
  },
  "items": [
+  {
+   "id": "216165625",
+   "type": "CLIP",
+   "title": "첫운전인데 선글라스로 바뀌는 안경 썼다는 도끼 금자 반응",
+   "streamer_id": "wnsdud4206",
+   "streamer_nick": "개랑놀은자",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261224/761/c9a87c91-9c03-4bb2-9ca6-09af36ac5280/45533761_r.jpg",
+   "date": "2026-12-24 19:10:32",
+   "views": "5",
+   "duration": "1:59",
+   "url": "https://vod.afreecatv.com/player/216165625",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "dlsn9911"
+   ],
+   "origin_nick": "제갈금자",
+   "org_title_no": "",
+   "org_timestamp": "1798107032",
+   "broad_no": "299533799",
+   "b_title": "첫운전인데 선글라스로 바뀌는 안경 썼다는 도끼 금자 반응",
+   "title_history": [],
+   "broad_title": "카페 보다가 화양 미스테리 50/500 룰렛 1225 확정",
+   "unedited": false
+  },
   {
    "id": "216160969",
    "type": "CLIP",
@@ -2050,7 +2083,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261224/131/cdfbdb9d-bf77-4b83-a861-7a6df0a0e3ec/45532131_r.jpg",
    "date": "2026-12-24 18:34:09",
-   "views": "18",
+   "views": "19",
    "duration": "2:18",
    "url": "https://vod.afreecatv.com/player/216160969",
    "keywords": [
@@ -2091,7 +2124,7 @@
    "broad_no": "299532539",
    "b_title": "사람들이 도끼에게 감기는 이유를 알게 된 로니(+구구)",
    "title_history": [],
-   "broad_title": "크리스마스 방셀을 팔고 있어요!!! 1452/2452",
+   "broad_title": "크리스마스 이브 만찬회",
    "unedited": false
   },
   {
@@ -2102,7 +2135,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261224_45524117_1_r&column=2&t=1798061860",
    "date": "2026-12-24 06:36:27",
-   "views": "235",
+   "views": "236",
    "duration": "0:42",
    "url": "https://vod.afreecatv.com/player/216127237",
    "keywords": [
@@ -2310,7 +2343,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/297/d0127e92-0330-4878-b96f-2e395dd7217d/45511297_r.jpg",
    "date": "2026-12-23 20:27:58",
-   "views": "191",
+   "views": "192",
    "duration": "1:57",
    "url": "https://vod.afreecatv.com/player/216079249",
    "keywords": [
@@ -2440,7 +2473,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/993/2ca8e796-acc5-4889-a48a-144d37d5bae0/45507993_r.jpg",
    "date": "2026-12-23 18:57:57",
-   "views": "42",
+   "views": "43",
    "duration": "1:49",
    "url": "https://vod.afreecatv.com/player/216070931",
    "keywords": [
@@ -2466,7 +2499,7 @@
    "streamer_nick": "식량꽁처",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/775/6891bf2c-4352-4b9e-b472-5cf9bbb3dfa3/45507775_r.jpg",
    "date": "2026-12-23 18:48:42",
-   "views": "383",
+   "views": "384",
    "duration": "1:04",
    "url": "https://vod.afreecatv.com/player/216070273",
    "keywords": [
@@ -2752,7 +2785,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/141/921f1b15-195a-4ed1-b8f5-ae05ce9ddbc8/22508141_r.jpg",
    "date": "2026-12-23 02:54:47",
-   "views": "148",
+   "views": "149",
    "duration": "0:31",
    "url": "https://vod.afreecatv.com/player/216030697",
    "keywords": [
@@ -2778,7 +2811,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/125/2550f688-abce-44c1-84b8-8b53b18ef0e6/22508125_r.jpg",
    "date": "2026-12-23 02:52:59",
-   "views": "321",
+   "views": "322",
    "duration": "0:43",
    "url": "https://vod.afreecatv.com/player/216030597",
    "keywords": [
@@ -4156,7 +4189,7 @@
    "streamer_nick": "구르는키위",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261223/661/ed4e1aa2-f9dd-4a15-927d-d9c5ca5f9676/22507661_r.jpg",
    "date": "2026-12-23 02:00:36",
-   "views": "145",
+   "views": "146",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216026939",
    "keywords": [
