@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25 18:15",
+ "updated_at": "2026-12-25 18:20",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-25 17:52:34",
+   "newest": "2026-12-25 18:17:22",
    "backfill_days": 7,
    "last_rescan": "2026-12-25 18:00:37"
   },
@@ -18,12 +18,12 @@
    "last_rescan": "2026-12-25 18:00:37"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-25 18:13:14",
+   "newest": "2026-12-25 18:19:36",
    "backfill_days": 7,
    "last_rescan": "2026-12-25 18:00:37"
   },
   "단코한끼|CATCH": {
-   "newest": "2026-12-25 18:13:33",
+   "newest": "2026-12-25 18:19:15",
    "backfill_days": 7,
    "last_rescan": "2026-12-25 18:00:37"
   },
@@ -2104,9 +2104,10 @@
   },
   "299554669": {
    "titles": [
-    "오늘... 블점 첫 단체 미니 콘서트 합니다 [50/500 룰렛 1225 확정]"
+    "오늘... 블점 첫 단체 미니 콘서트 합니다 [50/500 룰렛 1225 확정]",
+    "블루점프 더빙게임 [50/500 룰렛 1225 확정]"
    ],
-   "checked": "2026-12-25 17:45:27"
+   "checked": "2026-12-25 18:20:27"
   },
   "299556149": {
    "titles": [
@@ -2120,9 +2121,41 @@
     "🎄후열 블점 더빙게임🎄"
    ],
    "checked": "2026-12-25 18:05:37"
+  },
+  "299557185": {
+   "titles": [
+    "즐거운 크리스마스 입니다"
+   ],
+   "checked": "2026-12-25 18:20:27"
   }
  },
  "items": [
+  {
+   "id": "216276439",
+   "type": "CLIP",
+   "title": "강남표 우마이봉밥 직접 먹어보고 표정 구겨지는 양도끼 / 천양 반응",
+   "streamer_id": "crew124",
+   "streamer_nick": "펠레르",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261225/273/d81add72-3771-4c0a-a0cf-869055a0dcae/45568273_r.jpg",
+   "date": "2026-12-25 18:17:22",
+   "views": "5",
+   "duration": "1:30",
+   "url": "https://vod.afreecatv.com/player/216276439",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "243000"
+   ],
+   "origin_nick": "천양",
+   "org_title_no": "",
+   "org_timestamp": "1798190242",
+   "broad_no": "299557185",
+   "b_title": "강남표 우마이봉밥 직접 먹어보고 표정 구겨지는 양도끼 / 천양 반응",
+   "title_history": [],
+   "broad_title": "즐거운 크리스마스 입니다",
+   "unedited": false
+  },
   {
    "id": "216272707",
    "type": "CLIP",
@@ -2146,7 +2179,7 @@
    "broad_no": "299554669",
    "b_title": "제갈금자, 모구구, 하로하, 누눙지, 마로니, 양도끼 - Snow halation [블루점프 단체 미니 콘서트]",
    "title_history": [],
-   "broad_title": "오늘... 블점 첫 단체 미니 콘서트 합니다 [50/500 룰렛 1225 확정]",
+   "broad_title": "블루점프 더빙게임 [50/500 룰렛 1225 확정]",
    "unedited": false
   },
   {
@@ -2157,7 +2190,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261225/837/2ccad859-ca4f-40fb-8acf-964b94265d22/45566837_r.jpg",
    "date": "2026-12-25 17:34:39",
-   "views": "10",
+   "views": "11",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216271735",
    "keywords": [
@@ -2172,7 +2205,7 @@
    "broad_no": "299554669",
    "b_title": "마로니x양도끼 - 고백 (뜨거운 감자) / 블루점프 크리스마스 미니 콘서트",
    "title_history": [],
-   "broad_title": "오늘... 블점 첫 단체 미니 콘서트 합니다 [50/500 룰렛 1225 확정]",
+   "broad_title": "블루점프 더빙게임 [50/500 룰렛 1225 확정]",
    "unedited": false
   },
   {
@@ -2183,7 +2216,7 @@
    "streamer_nick": "구구최고",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261225/475/4635bd73-b12e-442f-852a-65bcf0939a0c/22555475_r.jpg",
    "date": "2026-12-25 17:34:30",
-   "views": "3",
+   "views": "4",
    "duration": "0:44",
    "url": "https://vod.afreecatv.com/player/216271715",
    "keywords": [
@@ -2209,7 +2242,7 @@
    "streamer_nick": "식량꽁처",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261225/829/366a6c6d-7144-42c7-aad4-23a50154015d/45566829_r.jpg",
    "date": "2026-12-25 17:34:20",
-   "views": "12",
+   "views": "15",
    "duration": "4:12",
    "url": "https://vod.afreecatv.com/player/216271703",
    "keywords": [
@@ -2224,7 +2257,7 @@
    "broad_no": "299554669",
    "b_title": "고백 - 마로니 X 양도끼",
    "title_history": [],
-   "broad_title": "오늘... 블점 첫 단체 미니 콘서트 합니다 [50/500 룰렛 1225 확정]",
+   "broad_title": "블루점프 더빙게임 [50/500 룰렛 1225 확정]",
    "unedited": false
   },
   {
@@ -2235,7 +2268,7 @@
    "streamer_nick": "안녕하셍쇼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261225/791/395c1d2f-4731-4b89-a9bb-1f3e2d9ed39d/45566791_r.jpg",
    "date": "2026-12-25 17:33:36",
-   "views": "19",
+   "views": "20",
    "duration": "4:18",
    "url": "https://vod.afreecatv.com/player/216271631",
    "keywords": [
@@ -2250,7 +2283,7 @@
    "broad_no": "299554669",
    "b_title": "마로니, 양도끼 - 고백 [블루점프 단체 미니 콘서트]",
    "title_history": [],
-   "broad_title": "오늘... 블점 첫 단체 미니 콘서트 합니다 [50/500 룰렛 1225 확정]",
+   "broad_title": "블루점프 더빙게임 [50/500 룰렛 1225 확정]",
    "unedited": false
   },
   {
@@ -2276,7 +2309,7 @@
    "broad_no": "299554669",
    "b_title": "크리스마스 블점 미니 콘서트 제갈금자, 하로하, 누눙지, 모구구, 양도끼, 마로니 - 키싱유(소녀시대)",
    "title_history": [],
-   "broad_title": "오늘... 블점 첫 단체 미니 콘서트 합니다 [50/500 룰렛 1225 확정]",
+   "broad_title": "블루점프 더빙게임 [50/500 룰렛 1225 확정]",
    "unedited": false
   },
   {
@@ -2302,7 +2335,7 @@
    "broad_no": "299554669",
    "b_title": "제갈금자, 모구구, 하로하, 누눙지, 마로니, 양도끼 - Kissing You [블루점프 단체 미니 콘서트]",
    "title_history": [],
-   "broad_title": "오늘... 블점 첫 단체 미니 콘서트 합니다 [50/500 룰렛 1225 확정]",
+   "broad_title": "블루점프 더빙게임 [50/500 룰렛 1225 확정]",
    "unedited": false
   },
   {
@@ -2313,7 +2346,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261225/549/1f763a12-892b-4d7a-8eef-6a8a676b6fa2/45563549_r.jpg",
    "date": "2026-12-25 15:48:50",
-   "views": "7",
+   "views": "8",
    "duration": "1:50",
    "url": "https://vod.afreecatv.com/player/216261089",
    "keywords": [
@@ -2339,7 +2372,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261225/455/4c4a46f0-a9ef-44e1-8782-dc2e727a10cd/45563455_r.jpg",
    "date": "2026-12-25 15:44:07",
-   "views": "29",
+   "views": "30",
    "duration": "2:16",
    "url": "https://vod.afreecatv.com/player/216260701",
    "keywords": [
@@ -2354,7 +2387,7 @@
    "broad_no": "299554669",
    "b_title": "사람들이 도끼에게 감기는 이유를 알게 된 로니(+구구) 금자 반응",
    "title_history": [],
-   "broad_title": "오늘... 블점 첫 단체 미니 콘서트 합니다 [50/500 룰렛 1225 확정]",
+   "broad_title": "블루점프 더빙게임 [50/500 룰렛 1225 확정]",
    "unedited": false
   },
   {
@@ -2391,7 +2424,7 @@
    "streamer_nick": "식량꽁처",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261225/827/b36fed5e-53b8-4985-8d3d-84a317d5c13f/45558827_r.jpg",
    "date": "2026-12-25 11:17:28",
-   "views": "195",
+   "views": "197",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216245167",
    "keywords": [
@@ -2412,12 +2445,12 @@
   {
    "id": "216241309",
    "type": "CATCH",
-   "title": "첫 운전에 선글라스로 바뀌는 안경 썼다는 양도끼 말에 당황하는 비몽 / 빙밍 반응",
+   "title": "첫 운전에 선글라스로 바뀌는 안경 쓰고 간 양도끼 말에 당황하는 비몽 / 빙밍 반응",
    "streamer_id": "crew124",
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261225_22548241_1_r&column=2&t=1798158843",
    "date": "2026-12-25 09:26:14",
-   "views": "123",
+   "views": "125",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216241309",
    "keywords": [
@@ -2430,7 +2463,7 @@
    "org_title_no": "216230521",
    "org_timestamp": "1798158374",
    "broad_no": "299535107",
-   "b_title": "첫 운전에 선글라스로 바뀌는 안경 썼다는 양도끼 말에 당황하는 비몽 / 빙밍 반응",
+   "b_title": "첫 운전에 선글라스로 바뀌는 안경 쓰고 간 양도끼 말에 당황하는 비몽 / 빙밍 반응",
    "title_history": [],
    "broad_title": "메리 크리스마스 :3",
    "unedited": false
@@ -2495,7 +2528,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261224/655/77e3b825-d1c0-4379-aaa6-a7b3c0c985be/22537655_r.jpg",
    "date": "2026-12-24 21:28:55",
-   "views": "865",
+   "views": "870",
    "duration": "0:34",
    "url": "https://vod.afreecatv.com/player/216182973",
    "keywords": [
