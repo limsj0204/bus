@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25 19:55",
+ "updated_at": "2026-12-25 20:00",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-25 19:48:56",
+   "newest": "2026-12-25 19:59:39",
    "backfill_days": 7,
    "last_rescan": "2026-12-25 18:00:37"
   },
@@ -2063,7 +2063,7 @@
     "강만식 클창대비 스킨 바꾸기",
     "강만식 양도끼x어우기x비냐님(치지직) 실버팰리스 300만원 가챠 대결 x 새라새라 숩니 컨텐츠 동아리 x 롤 공장 x클창서버 대비 스킨 바꾸기 "
    ],
-   "checked": "2026-12-25 10:25:25"
+   "checked": "2026-12-25 20:00:35"
   },
   "299539611": {
    "titles": [
@@ -2107,7 +2107,7 @@
     "오늘... 블점 첫 단체 미니 콘서트 합니다 [50/500 룰렛 1225 확정]",
     "블루점프 더빙게임 [50/500 룰렛 1225 확정]"
    ],
-   "checked": "2026-12-25 19:25:37"
+   "checked": "2026-12-25 20:00:35"
   },
   "299556149": {
    "titles": [
@@ -2132,6 +2132,58 @@
  },
  "items": [
   {
+   "id": "216290033",
+   "type": "CLIP",
+   "title": "26.12.24 방셀 판매하는 양도끼가 귀여워서 웃는 만식",
+   "streamer_id": "wn0017",
+   "streamer_nick": "천사레이",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261225_45573097_1_r",
+   "date": "2026-12-25 19:59:39",
+   "views": "0",
+   "duration": "1:36",
+   "url": "https://vod.afreecatv.com/player/216290033",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "rkdakstlr911"
+   ],
+   "origin_nick": "강만식",
+   "org_title_no": "216240003",
+   "org_timestamp": "1798196379",
+   "broad_no": "299535999",
+   "b_title": "26.12.24 방셀 판매하는 양도끼가 귀여워서 웃는 만식",
+   "title_history": [],
+   "broad_title": "강만식 양도끼x어우기x비냐님(치지직) 실버팰리스 300만원 가챠 대결 x 새라새라 숩니 컨텐츠 동아리 x 롤 공장 x클창서버 대비 스킨 바꾸기 ",
+   "unedited": false
+  },
+  {
+   "id": "216289691",
+   "type": "CLIP",
+   "title": "금자가 사우나에 진심이라는 걸 느낀 도끼 금자 반응",
+   "streamer_id": "wnsdud4206",
+   "streamer_nick": "개랑놀은자",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261225/939/13b191f3-4bfe-4f21-bc42-67510524308c/45572939_r.jpg",
+   "date": "2026-12-25 19:57:22",
+   "views": "0",
+   "duration": "1:50",
+   "url": "https://vod.afreecatv.com/player/216289691",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "dlsn9911"
+   ],
+   "origin_nick": "제갈금자",
+   "org_title_no": "",
+   "org_timestamp": "1798196242",
+   "broad_no": "299554669",
+   "b_title": "금자가 사우나에 진심이라는 걸 느낀 도끼 금자 반응",
+   "title_history": [],
+   "broad_title": "블루점프 더빙게임 [50/500 룰렛 1225 확정]",
+   "unedited": false
+  },
+  {
    "id": "216277139",
    "type": "CLIP",
    "title": "선글라스 끼고 첫운전한 양도끼에 당황한 비몽 천양 반응",
@@ -2139,7 +2191,7 @@
    "streamer_nick": "라트",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261225_517_ca700da6-1358-48bc-bcdd-faaa042cd27d_45568517_r&column=2&t=1798191560",
    "date": "2026-12-25 18:22:33",
-   "views": "22",
+   "views": "23",
    "duration": "2:17",
    "url": "https://vod.afreecatv.com/player/216277139",
    "keywords": [
@@ -2165,7 +2217,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261225/273/d81add72-3771-4c0a-a0cf-869055a0dcae/45568273_r.jpg",
    "date": "2026-12-25 18:17:22",
-   "views": "61",
+   "views": "65",
    "duration": "1:30",
    "url": "https://vod.afreecatv.com/player/216276439",
    "keywords": [
@@ -2269,7 +2321,7 @@
    "streamer_nick": "식량꽁처",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261225/829/366a6c6d-7144-42c7-aad4-23a50154015d/45566829_r.jpg",
    "date": "2026-12-25 17:34:20",
-   "views": "36",
+   "views": "37",
    "duration": "4:12",
    "url": "https://vod.afreecatv.com/player/216271703",
    "keywords": [
@@ -2347,7 +2399,7 @@
    "streamer_nick": "안녕하셍쇼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261225/147/0750a0e7-cdf4-4968-8a27-4a36dd8e660e/45565147_r.jpg",
    "date": "2026-12-25 16:49:47",
-   "views": "16",
+   "views": "17",
    "duration": "4:42",
    "url": "https://vod.afreecatv.com/player/216266669",
    "keywords": [
@@ -2451,7 +2503,7 @@
    "streamer_nick": "식량꽁처",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261225/827/b36fed5e-53b8-4985-8d3d-84a317d5c13f/45558827_r.jpg",
    "date": "2026-12-25 11:17:28",
-   "views": "216",
+   "views": "218",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216245167",
    "keywords": [
@@ -2477,7 +2529,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261225_22548241_1_r&column=2&t=1798158843",
    "date": "2026-12-25 09:26:14",
-   "views": "147",
+   "views": "149",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216241309",
    "keywords": [
