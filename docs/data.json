@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25 16:50",
+ "updated_at": "2026-12-25 16:55",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -13,7 +13,7 @@
    "last_rescan": "2026-12-25 15:00:31"
   },
   "도끼|CATCH": {
-   "newest": "2026-12-25 16:30:02",
+   "newest": "2026-12-25 16:52:31",
    "backfill_days": 7,
    "last_rescan": "2026-12-25 15:00:31"
   },
@@ -23,7 +23,7 @@
    "last_rescan": "2026-12-25 15:00:31"
   },
   "단코한끼|CATCH": {
-   "newest": "2026-12-25 16:30:02",
+   "newest": "2026-12-25 16:52:31",
    "backfill_days": 7,
    "last_rescan": "2026-12-25 15:00:31"
   },
@@ -113,9 +113,10 @@
     "[단츄]지피티 스파이더맨 보고 좋아하는 양도끼 보는 단츄 반응",
     "양도끼님한테 메소로 방셀 사는 강만식",
     "[만이봤] 배그에서 박준수 뭐하냐고! 하는 양도끼님 보는 강만식 반응",
-    "[만이봤] 양도끼x박사장 보는 강만식: 도끼님 이렇게 (말) 들어본 적은 없는거 같은데? 많이 친해서 그런가본데 형들"
+    "[만이봤] 양도끼x박사장 보는 강만식: 도끼님 이렇게 (말) 들어본 적은 없는거 같은데? 많이 친해서 그런가본데 형들",
+    "[만이봤] 맹든링때 양도끼님의 뒤질래? 보는 강만식 반응"
    ],
-   "checked": "2026-12-25 16:20:26"
+   "checked": "2026-12-25 16:55:19"
   },
   "298134123": "악몽을 치료해줄 사람 어디없나",
   "298146241": "블루점프 인보키어 합방",
@@ -2098,7 +2099,7 @@
     "크리스마스 니까 버멤동 3차 안본거 보기 ",
     "크리스마스"
    ],
-   "checked": "2026-12-25 16:25:19"
+   "checked": "2026-12-25 16:55:19"
   },
   "299554669": {
    "titles": [
@@ -2110,7 +2111,7 @@
    "titles": [
     "블점애들이 크리스마스 뭐 준비했다네요 구경가기"
    ],
-   "checked": "2026-12-25 16:25:19"
+   "checked": "2026-12-25 16:55:19"
   }
  },
  "items": [
@@ -2122,7 +2123,7 @@
    "streamer_nick": "안녕하셍쇼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261225/147/0750a0e7-cdf4-4968-8a27-4a36dd8e660e/45565147_r.jpg",
    "date": "2026-12-25 16:49:47",
-   "views": "0",
+   "views": "3",
    "duration": "4:42",
    "url": "https://vod.afreecatv.com/player/216266669",
    "keywords": [
@@ -2138,32 +2139,6 @@
    "b_title": "제갈금자, 모구구, 하로하, 누눙지, 마로니, 양도끼 - Kissing You [블루점프 단체 미니 콘서트]",
    "title_history": [],
    "broad_title": "오늘... 블점 첫 단체 미니 콘서트 합니다 [50/500 룰렛 1225 확정]",
-   "unedited": false
-  },
-  {
-   "id": "216263153",
-   "type": "CATCH",
-   "title": "[만이봤] 맹든링때 양도끼님의 뒤질래? 보는 강만식 반응",
-   "streamer_id": "denope",
-   "streamer_nick": "드높이denope",
-   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261225_22553269_1_r",
-   "date": "2026-12-25 16:12:10",
-   "views": "4",
-   "duration": "0:32",
-   "url": "https://vod.afreecatv.com/player/216263153",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "rkdakstlr911"
-   ],
-   "origin_nick": "강만식",
-   "org_title_no": "216175935",
-   "org_timestamp": "1798182730",
-   "broad_no": "0",
-   "b_title": "[만이봤] 맹든링때 양도끼님의 뒤질래? 보는 강만식 반응",
-   "title_history": [],
-   "broad_title": "[만이봤] 양도끼x박사장 보는 강만식: 도끼님 이렇게 (말) 들어본 적은 없는거 같은데? 많이 친해서 그런가본데 형들",
    "unedited": false
   },
   {
@@ -2252,7 +2227,7 @@
    "streamer_nick": "식량꽁처",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261225/827/b36fed5e-53b8-4985-8d3d-84a317d5c13f/45558827_r.jpg",
    "date": "2026-12-25 11:17:28",
-   "views": "178",
+   "views": "179",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216245167",
    "keywords": [
@@ -2356,7 +2331,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261224/655/77e3b825-d1c0-4379-aaa6-a7b3c0c985be/22537655_r.jpg",
    "date": "2026-12-24 21:28:55",
-   "views": "788",
+   "views": "794",
    "duration": "0:34",
    "url": "https://vod.afreecatv.com/player/216182973",
    "keywords": [
