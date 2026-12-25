@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26 00:05",
+ "updated_at": "2026-12-26 00:10",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -13,7 +13,7 @@
    "last_rescan": "2026-12-26 00:00:32"
   },
   "도끼|CATCH": {
-   "newest": "2026-12-25 21:26:27",
+   "newest": "2026-12-26 00:05:24",
    "backfill_days": 7,
    "last_rescan": "2026-12-26 00:00:32"
   },
@@ -2063,7 +2063,7 @@
     "강만식 클창대비 스킨 바꾸기",
     "강만식 양도끼x어우기x비냐님(치지직) 실버팰리스 300만원 가챠 대결 x 새라새라 숩니 컨텐츠 동아리 x 롤 공장 x클창서버 대비 스킨 바꾸기 "
    ],
-   "checked": "2026-12-25 23:40:27"
+   "checked": "2026-12-26 00:10:27"
   },
   "299539611": {
    "titles": [
@@ -2106,9 +2106,10 @@
    "titles": [
     "오늘... 블점 첫 단체 미니 콘서트 합니다 [50/500 룰렛 1225 확정]",
     "블루점프 더빙게임 [50/500 룰렛 1225 확정]",
-    "블루점프 엉망진창 미니 콘서트"
+    "블루점프 엉망진창 미니 콘서트",
+    "진짜 술 먹으면서 하는 얀데레 벅샷 게임 [50/500 룰렛 1225 확정]"
    ],
-   "checked": "2026-12-25 23:40:27"
+   "checked": "2026-12-26 00:10:27"
   },
   "299556149": {
    "titles": [
@@ -2134,9 +2135,41 @@
     "버멤 비용 멘징 방셀 팔기"
    ],
    "checked": "2026-12-26 00:00:32"
+  },
+  "299564205": {
+   "titles": [
+    "[머독] 산타 왔습니다 크리스마스 방셀 삽니다"
+   ],
+   "checked": "2026-12-26 00:10:27"
   }
  },
  "items": [
+  {
+   "id": "216329017",
+   "type": "CATCH",
+   "title": "양도끼 방셀 구경하는 머독",
+   "streamer_id": "hong5312",
+   "streamer_nick": "진수곡괭이",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261226/759/ac585f5b-e502-47df-a500-550d1e217d03/22569759_r.jpg",
+   "date": "2026-12-26 00:05:24",
+   "views": "2",
+   "duration": "0:48",
+   "url": "https://vod.afreecatv.com/player/216329017",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "spbabobj"
+   ],
+   "origin_nick": "머독",
+   "org_title_no": "",
+   "org_timestamp": "1798211124",
+   "broad_no": "299564205",
+   "b_title": "양도끼 방셀 구경하는 머독",
+   "title_history": [],
+   "broad_title": "[머독] 산타 왔습니다 크리스마스 방셀 삽니다",
+   "unedited": false
+  },
   {
    "id": "216328561",
    "type": "CLIP",
@@ -2145,7 +2178,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261226_45588737_1_r",
    "date": "2026-12-26 00:02:30",
-   "views": "0",
+   "views": "1",
    "duration": "4:57",
    "url": "https://vod.afreecatv.com/player/216328561",
    "keywords": [
@@ -2249,7 +2282,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261225/939/13b191f3-4bfe-4f21-bc42-67510524308c/45572939_r.jpg",
    "date": "2026-12-25 19:57:22",
-   "views": "39",
+   "views": "40",
    "duration": "1:50",
    "url": "https://vod.afreecatv.com/player/216289691",
    "keywords": [
@@ -2264,7 +2297,7 @@
    "broad_no": "299554669",
    "b_title": "금자가 사우나에 진심이라는 걸 느낀 도끼 금자 반응",
    "title_history": [],
-   "broad_title": "블루점프 엉망진창 미니 콘서트",
+   "broad_title": "진짜 술 먹으면서 하는 얀데레 벅샷 게임 [50/500 룰렛 1225 확정]",
    "unedited": false
   },
   {
@@ -2301,7 +2334,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261225/273/d81add72-3771-4c0a-a0cf-869055a0dcae/45568273_r.jpg",
    "date": "2026-12-25 18:17:22",
-   "views": "155",
+   "views": "157",
    "duration": "1:30",
    "url": "https://vod.afreecatv.com/player/216276439",
    "keywords": [
@@ -2535,7 +2568,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261225/455/4c4a46f0-a9ef-44e1-8782-dc2e727a10cd/45563455_r.jpg",
    "date": "2026-12-25 15:44:07",
-   "views": "57",
+   "views": "58",
    "duration": "2:16",
    "url": "https://vod.afreecatv.com/player/216260701",
    "keywords": [
@@ -2613,7 +2646,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261225_22548241_1_r&column=2&t=1798158843",
    "date": "2026-12-25 09:26:14",
-   "views": "177",
+   "views": "178",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216241309",
    "keywords": [
