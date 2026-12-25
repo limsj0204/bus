@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25 12:02",
+ "updated_at": "2026-12-25 12:05",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-25 11:17:28",
+   "newest": "2026-12-25 12:04:51",
    "backfill_days": 7,
    "last_rescan": "2026-12-25 12:00:34"
   },
@@ -2093,10 +2093,36 @@
    "titles": [
     "크리스마스 라는데여 "
    ],
-   "checked": "2026-12-25 11:50:28"
+   "checked": "2026-12-25 12:05:31"
   }
  },
  "items": [
+  {
+   "id": "216247271",
+   "type": "CLIP",
+   "title": "마왕: 양도끼에게 딱 맞는 맵이 있긴한데",
+   "streamer_id": "donkis",
+   "streamer_nick": "메론사이다",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261225/503/48dafe27-a541-451a-b45c-a637cfddc944/45559503_r.jpg",
+   "date": "2026-12-25 12:04:51",
+   "views": "0",
+   "duration": "3:04",
+   "url": "https://vod.afreecatv.com/player/216247271",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "mawang0216"
+   ],
+   "origin_nick": "마왕0216",
+   "org_title_no": "",
+   "org_timestamp": "1798167891",
+   "broad_no": "299551103",
+   "b_title": "마왕: 양도끼에게 딱 맞는 맵이 있긴한데",
+   "title_history": [],
+   "broad_title": "크리스마스 라는데여 ",
+   "unedited": false
+  },
   {
    "id": "216245167",
    "type": "CLIP",
@@ -2105,7 +2131,7 @@
    "streamer_nick": "식량꽁처",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261225/827/b36fed5e-53b8-4985-8d3d-84a317d5c13f/45558827_r.jpg",
    "date": "2026-12-25 11:17:28",
-   "views": "50",
+   "views": "55",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216245167",
    "keywords": [
@@ -2209,7 +2235,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261224/655/77e3b825-d1c0-4379-aaa6-a7b3c0c985be/22537655_r.jpg",
    "date": "2026-12-24 21:28:55",
-   "views": "451",
+   "views": "455",
    "duration": "0:34",
    "url": "https://vod.afreecatv.com/player/216182973",
    "keywords": [
