@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25 20:50",
+ "updated_at": "2026-12-25 20:55",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-25 20:07:14",
+   "newest": "2026-12-25 20:54:44",
    "backfill_days": 7,
    "last_rescan": "2026-12-25 18:00:37"
   },
@@ -18,7 +18,7 @@
    "last_rescan": "2026-12-25 18:00:37"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-25 20:49:30",
+   "newest": "2026-12-25 20:54:44",
    "backfill_days": 7,
    "last_rescan": "2026-12-25 18:00:37"
   },
@@ -2063,7 +2063,7 @@
     "강만식 클창대비 스킨 바꾸기",
     "강만식 양도끼x어우기x비냐님(치지직) 실버팰리스 300만원 가챠 대결 x 새라새라 숩니 컨텐츠 동아리 x 롤 공장 x클창서버 대비 스킨 바꾸기 "
    ],
-   "checked": "2026-12-25 20:45:27"
+   "checked": "2026-12-25 20:55:34"
   },
   "299539611": {
    "titles": [
@@ -2122,7 +2122,7 @@
     "🎄후열 블점 더빙게임🎄",
     "🎄크리스마스 신의상 공개 풀트뱅🎄"
    ],
-   "checked": "2026-12-25 20:20:33"
+   "checked": "2026-12-25 20:55:34"
   },
   "299557185": {
    "titles": [
@@ -2133,6 +2133,32 @@
   }
  },
  "items": [
+  {
+   "id": "216298663",
+   "type": "CLIP",
+   "title": "26.12.24 박사장한테 순수비난하는 양도끼 모음 보고 웃음 터진 만식 / 만식:도끼님 원래 이렇게 쌔게 말해? 많이 친한가 보다",
+   "streamer_id": "wn0017",
+   "streamer_nick": "천사레이",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261225_45576823_1_r",
+   "date": "2026-12-25 20:50:27",
+   "views": "2",
+   "duration": "2:47",
+   "url": "https://vod.afreecatv.com/player/216298663",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "rkdakstlr911"
+   ],
+   "origin_nick": "강만식",
+   "org_title_no": "216240003",
+   "org_timestamp": "1798199427",
+   "broad_no": "299535999",
+   "b_title": "26.12.24 박사장한테 순수비난하는 양도끼 모음 보고 웃음 터진 만식 / 만식:도끼님 원래 이렇게 쌔게 말해? 많이 친한가 보다",
+   "title_history": [],
+   "broad_title": "강만식 양도끼x어우기x비냐님(치지직) 실버팰리스 300만원 가챠 대결 x 새라새라 숩니 컨텐츠 동아리 x 롤 공장 x클창서버 대비 스킨 바꾸기 ",
+   "unedited": false
+  },
   {
    "id": "216291269",
    "type": "CLIP",
@@ -2193,7 +2219,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261225/939/13b191f3-4bfe-4f21-bc42-67510524308c/45572939_r.jpg",
    "date": "2026-12-25 19:57:22",
-   "views": "10",
+   "views": "11",
    "duration": "1:50",
    "url": "https://vod.afreecatv.com/player/216289691",
    "keywords": [
@@ -2219,7 +2245,7 @@
    "streamer_nick": "라트",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261225_517_ca700da6-1358-48bc-bcdd-faaa042cd27d_45568517_r&column=2&t=1798191560",
    "date": "2026-12-25 18:22:33",
-   "views": "29",
+   "views": "30",
    "duration": "2:17",
    "url": "https://vod.afreecatv.com/player/216277139",
    "keywords": [
@@ -2245,7 +2271,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261225/273/d81add72-3771-4c0a-a0cf-869055a0dcae/45568273_r.jpg",
    "date": "2026-12-25 18:17:22",
-   "views": "87",
+   "views": "90",
    "duration": "1:30",
    "url": "https://vod.afreecatv.com/player/216276439",
    "keywords": [
@@ -2531,7 +2557,7 @@
    "streamer_nick": "식량꽁처",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261225/827/b36fed5e-53b8-4985-8d3d-84a317d5c13f/45558827_r.jpg",
    "date": "2026-12-25 11:17:28",
-   "views": "232",
+   "views": "233",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216245167",
    "keywords": [
@@ -2557,7 +2583,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261225_22548241_1_r&column=2&t=1798158843",
    "date": "2026-12-25 09:26:14",
-   "views": "156",
+   "views": "157",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216241309",
    "keywords": [
