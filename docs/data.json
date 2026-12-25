@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26 08:50",
+ "updated_at": "2026-12-26 08:55",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -13,7 +13,7 @@
    "last_rescan": "2026-12-26 06:00:31"
   },
   "도끼|CATCH": {
-   "newest": "2026-12-26 02:21:30",
+   "newest": "2026-12-26 08:50:15",
    "backfill_days": 7,
    "last_rescan": "2026-12-26 06:00:31"
   },
@@ -2141,9 +2141,41 @@
     "[머독] 산타 왔습니다 크리스마스 방셀 삽니다"
    ],
    "checked": "2026-12-26 05:40:28"
+  },
+  "299557263": {
+   "titles": [
+    "[이브닛]100만년만 카페보기"
+   ],
+   "checked": "2026-12-26 08:55:25"
   }
  },
  "items": [
+  {
+   "id": "216364671",
+   "type": "CATCH",
+   "title": "페이커처럼 멀티플레이 하는 양도끼(비몽 반응)",
+   "streamer_id": "tulip0509",
+   "streamer_nick": "자연스러워따",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261226_22576127_1_r",
+   "date": "2026-12-26 08:50:15",
+   "views": "0",
+   "duration": "0:45",
+   "url": "https://vod.afreecatv.com/player/216364671",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "beemong"
+   ],
+   "origin_nick": "비몽♪",
+   "org_title_no": "216352733",
+   "org_timestamp": "1798242615",
+   "broad_no": "299557263",
+   "b_title": "페이커처럼 멀티플레이 하는 양도끼(비몽 반응)",
+   "title_history": [],
+   "broad_title": "[이브닛]100만년만 카페보기",
+   "unedited": false
+  },
   {
    "id": "216329017",
    "type": "CATCH",
@@ -2152,7 +2184,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261226/759/ac585f5b-e502-47df-a500-550d1e217d03/22569759_r.jpg",
    "date": "2026-12-26 00:05:24",
-   "views": "90",
+   "views": "91",
    "duration": "0:48",
    "url": "https://vod.afreecatv.com/player/216329017",
    "keywords": [
@@ -2282,7 +2314,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261225/939/13b191f3-4bfe-4f21-bc42-67510524308c/45572939_r.jpg",
    "date": "2026-12-25 19:57:22",
-   "views": "69",
+   "views": "70",
    "duration": "1:50",
    "url": "https://vod.afreecatv.com/player/216289691",
    "keywords": [
@@ -2542,7 +2574,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261225/549/1f763a12-892b-4d7a-8eef-6a8a676b6fa2/45563549_r.jpg",
    "date": "2026-12-25 15:48:50",
-   "views": "34",
+   "views": "35",
    "duration": "1:50",
    "url": "https://vod.afreecatv.com/player/216261089",
    "keywords": [
@@ -2620,7 +2652,7 @@
    "streamer_nick": "식량꽁처",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261225/827/b36fed5e-53b8-4985-8d3d-84a317d5c13f/45558827_r.jpg",
    "date": "2026-12-25 11:17:28",
-   "views": "271",
+   "views": "272",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216245167",
    "keywords": [
@@ -2646,7 +2678,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261225_22548241_1_r&column=2&t=1798158843",
    "date": "2026-12-25 09:26:14",
-   "views": "299",
+   "views": "300",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216241309",
    "keywords": [
