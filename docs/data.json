@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25 18:21",
+ "updated_at": "2026-12-25 18:25",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-25 18:17:22",
+   "newest": "2026-12-25 18:22:33",
    "backfill_days": 7,
    "last_rescan": "2026-12-25 18:00:37"
   },
@@ -23,7 +23,7 @@
    "last_rescan": "2026-12-25 18:00:37"
   },
   "단코한끼|CATCH": {
-   "newest": "2026-12-25 18:19:15",
+   "newest": "2026-12-25 18:24:48",
    "backfill_days": 7,
    "last_rescan": "2026-12-25 18:00:37"
   },
@@ -2126,10 +2126,36 @@
    "titles": [
     "즐거운 크리스마스 입니다"
    ],
-   "checked": "2026-12-25 18:20:27"
+   "checked": "2026-12-25 18:25:38"
   }
  },
  "items": [
+  {
+   "id": "216277139",
+   "type": "CLIP",
+   "title": "선글라스 끼고 첫운전한 양도끼에 당황한 비몽 천양 반응",
+   "streamer_id": "atrat0",
+   "streamer_nick": "라트",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261225/517/ca700da6-1358-48bc-bcdd-faaa042cd27d/45568517_r.jpg",
+   "date": "2026-12-25 18:22:33",
+   "views": "0",
+   "duration": "2:17",
+   "url": "https://vod.afreecatv.com/player/216277139",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "243000"
+   ],
+   "origin_nick": "천양",
+   "org_title_no": "",
+   "org_timestamp": "1798190553",
+   "broad_no": "299557185",
+   "b_title": "선글라스 끼고 첫운전한 양도끼에 당황한 비몽 천양 반응",
+   "title_history": [],
+   "broad_title": "즐거운 크리스마스 입니다",
+   "unedited": false
+  },
   {
    "id": "216276439",
    "type": "CLIP",
@@ -2138,7 +2164,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261225/273/d81add72-3771-4c0a-a0cf-869055a0dcae/45568273_r.jpg",
    "date": "2026-12-25 18:17:22",
-   "views": "7",
+   "views": "10",
    "duration": "1:30",
    "url": "https://vod.afreecatv.com/player/216276439",
    "keywords": [
@@ -2190,7 +2216,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261225/837/2ccad859-ca4f-40fb-8acf-964b94265d22/45566837_r.jpg",
    "date": "2026-12-25 17:34:39",
-   "views": "11",
+   "views": "12",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216271735",
    "keywords": [
@@ -2372,7 +2398,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261225/455/4c4a46f0-a9ef-44e1-8782-dc2e727a10cd/45563455_r.jpg",
    "date": "2026-12-25 15:44:07",
-   "views": "30",
+   "views": "31",
    "duration": "2:16",
    "url": "https://vod.afreecatv.com/player/216260701",
    "keywords": [
@@ -2450,7 +2476,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261225_22548241_1_r&column=2&t=1798158843",
    "date": "2026-12-25 09:26:14",
-   "views": "125",
+   "views": "126",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216241309",
    "keywords": [
@@ -2528,7 +2554,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261224/655/77e3b825-d1c0-4379-aaa6-a7b3c0c985be/22537655_r.jpg",
    "date": "2026-12-24 21:28:55",
-   "views": "871",
+   "views": "876",
    "duration": "0:34",
    "url": "https://vod.afreecatv.com/player/216182973",
    "keywords": [
