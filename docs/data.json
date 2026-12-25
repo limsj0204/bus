@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26 00:02",
+ "updated_at": "2026-12-26 00:05",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-25 20:54:44",
+   "newest": "2026-12-26 00:02:30",
    "backfill_days": 7,
    "last_rescan": "2026-12-26 00:00:32"
   },
@@ -2100,7 +2100,7 @@
     "크리스마스",
     "크리스마스 한가한 친구 납치"
    ],
-   "checked": "2026-12-25 18:00:37"
+   "checked": "2026-12-26 00:05:23"
   },
   "299554669": {
    "titles": [
@@ -2137,6 +2137,32 @@
   }
  },
  "items": [
+  {
+   "id": "216328561",
+   "type": "CLIP",
+   "title": "말 개빠른 양도끼 처음 보는 마왕 / VR챗 맵 만들어달라는 양도끼에게 VR챗 맵 추천해주는 마왕",
+   "streamer_id": "kid147147",
+   "streamer_nick": "boraJoa●",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261226_45588737_1_r",
+   "date": "2026-12-26 00:02:30",
+   "views": "0",
+   "duration": "4:57",
+   "url": "https://vod.afreecatv.com/player/216328561",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "mawang0216"
+   ],
+   "origin_nick": "마왕0216",
+   "org_title_no": "216313275",
+   "org_timestamp": "1798210950",
+   "broad_no": "299551103",
+   "b_title": "말 개빠른 양도끼 처음 보는 마왕 / VR챗 맵 만들어달라는 양도끼에게 VR챗 맵 추천해주는 마왕",
+   "title_history": [],
+   "broad_title": "크리스마스 한가한 친구 납치",
+   "unedited": false
+  },
   {
    "id": "216298663",
    "type": "CLIP",
@@ -2223,7 +2249,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261225/939/13b191f3-4bfe-4f21-bc42-67510524308c/45572939_r.jpg",
    "date": "2026-12-25 19:57:22",
-   "views": "38",
+   "views": "39",
    "duration": "1:50",
    "url": "https://vod.afreecatv.com/player/216289691",
    "keywords": [
@@ -2275,7 +2301,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261225/273/d81add72-3771-4c0a-a0cf-869055a0dcae/45568273_r.jpg",
    "date": "2026-12-25 18:17:22",
-   "views": "153",
+   "views": "155",
    "duration": "1:30",
    "url": "https://vod.afreecatv.com/player/216276439",
    "keywords": [
@@ -2327,7 +2353,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261225/837/2ccad859-ca4f-40fb-8acf-964b94265d22/45566837_r.jpg",
    "date": "2026-12-25 17:34:39",
-   "views": "46",
+   "views": "47",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216271735",
    "keywords": [
@@ -2405,7 +2431,7 @@
    "streamer_nick": "안녕하셍쇼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261225/791/395c1d2f-4731-4b89-a9bb-1f3e2d9ed39d/45566791_r.jpg",
    "date": "2026-12-25 17:33:36",
-   "views": "30",
+   "views": "31",
    "duration": "4:18",
    "url": "https://vod.afreecatv.com/player/216271631",
    "keywords": [
@@ -22825,7 +22851,7 @@
    "streamer_nick": "감성꼬마._.",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261130_44962051_1_r",
    "date": "2026-11-30 17:18:07",
-   "views": "148",
+   "views": "149",
    "duration": "4:27",
    "url": "https://vod.afreecatv.com/player/213997505",
    "keywords": [
