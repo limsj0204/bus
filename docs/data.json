@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25 16:15",
+ "updated_at": "2026-12-25 16:20",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -13,7 +13,7 @@
    "last_rescan": "2026-12-25 15:00:31"
   },
   "도끼|CATCH": {
-   "newest": "2026-12-25 16:13:53",
+   "newest": "2026-12-25 16:19:29",
    "backfill_days": 7,
    "last_rescan": "2026-12-25 15:00:31"
   },
@@ -112,9 +112,10 @@
     "[만이봤] 날 잡고 실팰 토크한다는 양도끼를 보는 강만식",
     "[단츄]지피티 스파이더맨 보고 좋아하는 양도끼 보는 단츄 반응",
     "양도끼님한테 메소로 방셀 사는 강만식",
-    "[만이봤] 배그에서 박준수 뭐하냐고! 하는 양도끼님 보는 강만식 반응"
+    "[만이봤] 배그에서 박준수 뭐하냐고! 하는 양도끼님 보는 강만식 반응",
+    "[만이봤] 양도끼x박사장 보는 강만식: 도끼님 이렇게 (말) 들어본 적은 없는거 같은데? 많이 친해서 그런가본데 형들"
    ],
-   "checked": "2026-12-25 16:15:24"
+   "checked": "2026-12-25 16:20:26"
   },
   "298134123": "악몽을 치료해줄 사람 어디없나",
   "298146241": "블루점프 인보키어 합방",
@@ -2114,6 +2115,32 @@
  },
  "items": [
   {
+   "id": "216263851",
+   "type": "CATCH",
+   "title": "[만이봤] 강만식: 도끼님 이렇게 들어본 적은 없는거 같은데? 많이 친해서 그런가본데 형들",
+   "streamer_id": "denope",
+   "streamer_nick": "드높이denope",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261225_22553455_1_r",
+   "date": "2026-12-25 16:19:29",
+   "views": "0",
+   "duration": "0:26",
+   "url": "https://vod.afreecatv.com/player/216263851",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "rkdakstlr911"
+   ],
+   "origin_nick": "강만식",
+   "org_title_no": "216176379",
+   "org_timestamp": "1798183169",
+   "broad_no": "0",
+   "b_title": "[만이봤] 강만식: 도끼님 이렇게 들어본 적은 없는거 같은데? 많이 친해서 그런가본데 형들",
+   "title_history": [],
+   "broad_title": "[만이봤] 양도끼x박사장 보는 강만식: 도끼님 이렇게 (말) 들어본 적은 없는거 같은데? 많이 친해서 그런가본데 형들",
+   "unedited": false
+  },
+  {
    "id": "216263153",
    "type": "CATCH",
    "title": "[만이봤] 맹든링때 양도끼님의 뒤질래? 보는 강만식 반응",
@@ -2136,7 +2163,7 @@
    "broad_no": "0",
    "b_title": "[만이봤] 맹든링때 양도끼님의 뒤질래? 보는 강만식 반응",
    "title_history": [],
-   "broad_title": "[만이봤] 배그에서 박준수 뭐하냐고! 하는 양도끼님 보는 강만식 반응",
+   "broad_title": "[만이봤] 양도끼x박사장 보는 강만식: 도끼님 이렇게 (말) 들어본 적은 없는거 같은데? 많이 친해서 그런가본데 형들",
    "unedited": false
   },
   {
@@ -2147,7 +2174,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261225/549/1f763a12-892b-4d7a-8eef-6a8a676b6fa2/45563549_r.jpg",
    "date": "2026-12-25 15:48:50",
-   "views": "2",
+   "views": "3",
    "duration": "1:50",
    "url": "https://vod.afreecatv.com/player/216261089",
    "keywords": [
@@ -2173,7 +2200,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261225/455/4c4a46f0-a9ef-44e1-8782-dc2e727a10cd/45563455_r.jpg",
    "date": "2026-12-25 15:44:07",
-   "views": "9",
+   "views": "10",
    "duration": "2:16",
    "url": "https://vod.afreecatv.com/player/216260701",
    "keywords": [
@@ -2225,7 +2252,7 @@
    "streamer_nick": "식량꽁처",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261225/827/b36fed5e-53b8-4985-8d3d-84a317d5c13f/45558827_r.jpg",
    "date": "2026-12-25 11:17:28",
-   "views": "171",
+   "views": "172",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216245167",
    "keywords": [
@@ -2251,7 +2278,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261225_22548241_1_r&column=2&t=1798158843",
    "date": "2026-12-25 09:26:14",
-   "views": "102",
+   "views": "105",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216241309",
    "keywords": [
@@ -2329,7 +2356,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261224/655/77e3b825-d1c0-4379-aaa6-a7b3c0c985be/22537655_r.jpg",
    "date": "2026-12-24 21:28:55",
-   "views": "747",
+   "views": "754",
    "duration": "0:34",
    "url": "https://vod.afreecatv.com/player/216182973",
    "keywords": [
