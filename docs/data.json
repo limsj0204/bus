@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27 01:25",
+ "updated_at": "2026-12-27 01:30",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-26 23:24:31",
+   "newest": "2026-12-27 01:27:06",
    "backfill_days": 7,
    "last_rescan": "2026-12-27 00:00:34"
   },
@@ -2160,9 +2160,41 @@
     "시상식 전지적 시청자 시점"
    ],
    "checked": "2026-12-27 01:15:26"
+  },
+  "299592459": {
+   "titles": [
+    "타요 감사합니다!!!!!!!!!!!!!"
+   ],
+   "checked": "2026-12-27 01:30:39"
   }
  },
  "items": [
+  {
+   "id": "216443401",
+   "type": "CLIP",
+   "title": "타요 :  도끼 왜 나 언급 안 했어?",
+   "streamer_id": "njungoaming",
+   "streamer_nick": "감각_",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261227/099/aa6bcae7-c537-4b1a-910a-b32c707703d8/45625099_r.jpg",
+   "date": "2026-12-27 01:27:06",
+   "views": "4",
+   "duration": "0:26",
+   "url": "https://vod.afreecatv.com/player/216443401",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "b13246"
+   ],
+   "origin_nick": "타요~",
+   "org_title_no": "",
+   "org_timestamp": "1798302426",
+   "broad_no": "299592459",
+   "b_title": "타요 :  도끼 왜 나 언급 안 했어?",
+   "title_history": [],
+   "broad_title": "타요 감사합니다!!!!!!!!!!!!!",
+   "unedited": false
+  },
   {
    "id": "216421475",
    "type": "CLIP",
@@ -2171,7 +2203,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261226/595/3fad30f5-3036-4485-8df1-69c49002192f/45618595_r.jpg",
    "date": "2026-12-26 22:02:20",
-   "views": "128",
+   "views": "130",
    "duration": "1:10",
    "url": "https://vod.afreecatv.com/player/216421475",
    "keywords": [
@@ -2613,7 +2645,7 @@
    "streamer_nick": "자연스러워따",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261226_22576127_1_r",
    "date": "2026-12-26 08:50:15",
-   "views": "119",
+   "views": "120",
    "duration": "0:45",
    "url": "https://vod.afreecatv.com/player/216364671",
    "keywords": [
@@ -2665,7 +2697,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261226/759/ac585f5b-e502-47df-a500-550d1e217d03/22569759_r.jpg",
    "date": "2026-12-26 00:05:24",
-   "views": "369",
+   "views": "370",
    "duration": "0:48",
    "url": "https://vod.afreecatv.com/player/216329017",
    "keywords": [
@@ -2691,7 +2723,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261226_45588737_1_r",
    "date": "2026-12-26 00:02:30",
-   "views": "50",
+   "views": "51",
    "duration": "4:57",
    "url": "https://vod.afreecatv.com/player/216328561",
    "keywords": [
@@ -3159,7 +3191,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261225_22548241_1_r&column=2&t=1798158843",
    "date": "2026-12-25 09:26:14",
-   "views": "393",
+   "views": "396",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216241309",
    "keywords": [
