@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26 20:25",
+ "updated_at": "2026-12-26 20:30",
  "authors": [
   "양도끼"
  ],
@@ -10,6 +10,23 @@
   "양도끼": 12.0
  },
  "items": [
+  {
+   "id": "216410789",
+   "type": "POST",
+   "title": "울애덜은",
+   "content": "슈퍼캐치 당첨 좀 됐나",
+   "date": "2026-12-26 20:26:30",
+   "url": "https://www.sooplive.com/station/yangdoki/post/216410789",
+   "author_id": "yangdoki",
+   "author_nick": "양도끼",
+   "station_id": "yangdoki",
+   "station_nick": "양도끼",
+   "thumbnail": null,
+   "photos": 0,
+   "views": 477,
+   "likes": 46,
+   "comments": 14
+  },
   {
    "id": "216397683",
    "type": "POST",
@@ -23,7 +40,7 @@
    "station_nick": "양도끼",
    "thumbnail": null,
    "photos": 0,
-   "views": 907,
+   "views": 928,
    "likes": 99,
    "comments": 15
   },
@@ -108,7 +125,7 @@
    "station_nick": "양도끼",
    "thumbnail": "https://stimg.sooplive.com/NORMAL_BBS/9/26435439/84381798172012497.jpeg",
    "photos": 1,
-   "views": 1244,
+   "views": 1246,
    "likes": 120,
    "comments": 23
   },
