@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26 12:10",
+ "updated_at": "2026-12-26 12:15",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -13,7 +13,7 @@
    "last_rescan": "2026-12-26 12:00:33"
   },
   "도끼|CATCH": {
-   "newest": "2026-12-26 08:50:15",
+   "newest": "2026-12-26 12:09:50",
    "backfill_days": 7,
    "last_rescan": "2026-12-26 12:00:33"
   },
@@ -2063,7 +2063,7 @@
     "강만식 클창대비 스킨 바꾸기",
     "강만식 양도끼x어우기x비냐님(치지직) 실버팰리스 300만원 가챠 대결 x 새라새라 숩니 컨텐츠 동아리 x 롤 공장 x클창서버 대비 스킨 바꾸기 "
    ],
-   "checked": "2026-12-26 11:55:37"
+   "checked": "2026-12-26 12:15:25"
   },
   "299539611": {
    "titles": [
@@ -2146,10 +2146,36 @@
    "titles": [
     "[이브닛]100만년만 카페보기"
    ],
-   "checked": "2026-12-26 11:40:29"
+   "checked": "2026-12-26 12:15:25"
   }
  },
  "items": [
+  {
+   "id": "216370419",
+   "type": "CATCH",
+   "title": "26.12.24 [실버 팰리스/가챠 대결] 유세이 비냐:마지막까지 비틱? 양도끼:만식님 건치 미소 만식:제가 원래 웃상이에요^^",
+   "streamer_id": "wn0017",
+   "streamer_nick": "천사레이",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261226_22577379_1_r",
+   "date": "2026-12-26 12:09:50",
+   "views": "1",
+   "duration": "1:00",
+   "url": "https://vod.afreecatv.com/player/216370419",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "rkdakstlr911"
+   ],
+   "origin_nick": "강만식",
+   "org_title_no": "216240003",
+   "org_timestamp": "1798254590",
+   "broad_no": "299535999",
+   "b_title": "26.12.24 [실버 팰리스/가챠 대결] 유세이 비냐:마지막까지 비틱? 양도끼:만식님 건치 미소 만식:제가 원래 웃상이에요^^",
+   "title_history": [],
+   "broad_title": "강만식 양도끼x어우기x비냐님(치지직) 실버팰리스 300만원 가챠 대결 x 새라새라 숩니 컨텐츠 동아리 x 롤 공장 x클창서버 대비 스킨 바꾸기 ",
+   "unedited": false
+  },
   {
    "id": "216369727",
    "type": "CLIP",
@@ -2392,7 +2418,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261226/759/ac585f5b-e502-47df-a500-550d1e217d03/22569759_r.jpg",
    "date": "2026-12-26 00:05:24",
-   "views": "165",
+   "views": "168",
    "duration": "0:48",
    "url": "https://vod.afreecatv.com/player/216329017",
    "keywords": [
