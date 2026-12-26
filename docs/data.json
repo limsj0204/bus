@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26 12:45",
+ "updated_at": "2026-12-26 12:50",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-26 11:50:23",
+   "newest": "2026-12-26 12:48:07",
    "backfill_days": 7,
    "last_rescan": "2026-12-26 12:00:33"
   },
@@ -2063,7 +2063,7 @@
     "강만식 클창대비 스킨 바꾸기",
     "강만식 양도끼x어우기x비냐님(치지직) 실버팰리스 300만원 가챠 대결 x 새라새라 숩니 컨텐츠 동아리 x 롤 공장 x클창서버 대비 스킨 바꾸기 "
    ],
-   "checked": "2026-12-26 12:15:25"
+   "checked": "2026-12-26 12:50:24"
   },
   "299539611": {
    "titles": [
@@ -2123,9 +2123,10 @@
     "🎄후열 블점 더빙게임🎄",
     "🎄크리스마스 신의상 공개 풀트뱅🎄",
     "🎄크리스마스 모리나🎄",
-    "🎄크리스마스 방셀 1시간만 팝니다..🎄"
+    "🎄크리스마스 방셀 1시간만 팝니다..🎄",
+    "🎄크리스마스가 간다..🎄"
    ],
-   "checked": "2026-12-25 23:10:27"
+   "checked": "2026-12-26 12:50:24"
   },
   "299557185": {
    "titles": [
@@ -2146,10 +2147,36 @@
    "titles": [
     "[이브닛]100만년만 카페보기"
    ],
-   "checked": "2026-12-26 12:15:25"
+   "checked": "2026-12-26 12:50:24"
   }
  },
  "items": [
+  {
+   "id": "216371969",
+   "type": "CLIP",
+   "title": "[노래 클립] 마로니 x 양도끼 - 고백 (뜨거운 감자) / 블루점프 크리스마스 미니 콘서트",
+   "streamer_id": "ch927",
+   "streamer_nick": "즐겁구구",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261226_45600189_1_r",
+   "date": "2026-12-26 12:48:07",
+   "views": "1",
+   "duration": "4:20",
+   "url": "https://vod.afreecatv.com/player/216371969",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "9mogu9"
+   ],
+   "origin_nick": "모구구",
+   "org_title_no": "216337779",
+   "org_timestamp": "1798256887",
+   "broad_no": "299556567",
+   "b_title": "[노래 클립] 마로니 x 양도끼 - 고백 (뜨거운 감자) / 블루점프 크리스마스 미니 콘서트",
+   "title_history": [],
+   "broad_title": "🎄크리스마스가 간다..🎄",
+   "unedited": false
+  },
   {
    "id": "216370419",
    "type": "CATCH",
@@ -2236,7 +2263,7 @@
    "streamer_nick": "천사레이",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261226_45599507_1_r",
    "date": "2026-12-26 11:27:22",
-   "views": "2",
+   "views": "3",
    "duration": "1:10",
    "url": "https://vod.afreecatv.com/player/216368991",
    "keywords": [
@@ -2418,7 +2445,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261226/759/ac585f5b-e502-47df-a500-550d1e217d03/22569759_r.jpg",
    "date": "2026-12-26 00:05:24",
-   "views": "184",
+   "views": "186",
    "duration": "0:48",
    "url": "https://vod.afreecatv.com/player/216329017",
    "keywords": [
@@ -2444,7 +2471,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261226_45588737_1_r",
    "date": "2026-12-26 00:02:30",
-   "views": "30",
+   "views": "31",
    "duration": "4:57",
    "url": "https://vod.afreecatv.com/player/216328561",
    "keywords": [
@@ -2470,7 +2497,7 @@
    "streamer_nick": "천사레이",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261225_45576823_1_r",
    "date": "2026-12-25 20:50:27",
-   "views": "23",
+   "views": "24",
    "duration": "2:47",
    "url": "https://vod.afreecatv.com/player/216298663",
    "keywords": [
@@ -2600,7 +2627,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261225/273/d81add72-3771-4c0a-a0cf-869055a0dcae/45568273_r.jpg",
    "date": "2026-12-25 18:17:22",
-   "views": "256",
+   "views": "257",
    "duration": "1:30",
    "url": "https://vod.afreecatv.com/player/216276439",
    "keywords": [
@@ -2652,7 +2679,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261225/837/2ccad859-ca4f-40fb-8acf-964b94265d22/45566837_r.jpg",
    "date": "2026-12-25 17:34:39",
-   "views": "67",
+   "views": "68",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216271735",
    "keywords": [
@@ -2912,7 +2939,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261225_22548241_1_r&column=2&t=1798158843",
    "date": "2026-12-25 09:26:14",
-   "views": "344",
+   "views": "345",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216241309",
    "keywords": [
