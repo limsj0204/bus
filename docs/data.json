@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26 15:02",
+ "updated_at": "2026-12-26 15:05",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-26 14:29:47",
+   "newest": "2026-12-26 15:03:57",
    "backfill_days": 7,
    "last_rescan": "2026-12-26 15:00:34"
   },
@@ -2063,7 +2063,7 @@
     "강만식 클창대비 스킨 바꾸기",
     "강만식 양도끼x어우기x비냐님(치지직) 실버팰리스 300만원 가챠 대결 x 새라새라 숩니 컨텐츠 동아리 x 롤 공장 x클창서버 대비 스킨 바꾸기 "
    ],
-   "checked": "2026-12-26 14:30:36"
+   "checked": "2026-12-26 15:05:37"
   },
   "299539611": {
    "titles": [
@@ -2126,7 +2126,7 @@
     "🎄크리스마스 방셀 1시간만 팝니다..🎄",
     "🎄크리스마스가 간다..🎄"
    ],
-   "checked": "2026-12-26 14:30:36"
+   "checked": "2026-12-26 15:05:37"
   },
   "299557185": {
    "titles": [
@@ -2148,9 +2148,41 @@
     "[이브닛]100만년만 카페보기"
    ],
    "checked": "2026-12-26 14:30:36"
+  },
+  "299575749": {
+   "titles": [
+    "나의우상 수상자 이제 본상도 수상합니다"
+   ],
+   "checked": "2026-12-26 15:05:37"
   }
  },
  "items": [
+  {
+   "id": "216379181",
+   "type": "CLIP",
+   "title": "[제갈금자 반응]강만식이 구매한 타요방셀 보고 좋아죽는 양도끼",
+   "streamer_id": "wnsdud4206",
+   "streamer_nick": "개랑놀은자",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261226/197/40b6cf12-d56a-41cf-8a52-0beb7f9e4f77/45602197_r.jpg",
+   "date": "2026-12-26 15:03:57",
+   "views": "2",
+   "duration": "4:26",
+   "url": "https://vod.afreecatv.com/player/216379181",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "dlsn9911"
+   ],
+   "origin_nick": "제갈금자",
+   "org_title_no": "",
+   "org_timestamp": "1798265037",
+   "broad_no": "299575749",
+   "b_title": "[제갈금자 반응]강만식이 구매한 타요방셀 보고 좋아죽는 양도끼",
+   "title_history": [],
+   "broad_title": "나의우상 수상자 이제 본상도 수상합니다",
+   "unedited": false
+  },
   {
    "id": "216375101",
    "type": "CLIP",
@@ -2211,7 +2243,7 @@
    "streamer_nick": "천사레이",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261226_22578119_1_r",
    "date": "2026-12-26 13:34:52",
-   "views": "1",
+   "views": "2",
    "duration": "0:56",
    "url": "https://vod.afreecatv.com/player/216374171",
    "keywords": [
@@ -2289,7 +2321,7 @@
    "streamer_nick": "즐겁구구",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261226_45600189_1_r",
    "date": "2026-12-26 12:48:07",
-   "views": "6",
+   "views": "7",
    "duration": "4:20",
    "url": "https://vod.afreecatv.com/player/216371969",
    "keywords": [
@@ -2523,7 +2555,7 @@
    "streamer_nick": "자연스러워따",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261226_22576127_1_r",
    "date": "2026-12-26 08:50:15",
-   "views": "32",
+   "views": "36",
    "duration": "0:45",
    "url": "https://vod.afreecatv.com/player/216364671",
    "keywords": [
@@ -2575,7 +2607,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261226/759/ac585f5b-e502-47df-a500-550d1e217d03/22569759_r.jpg",
    "date": "2026-12-26 00:05:24",
-   "views": "210",
+   "views": "211",
    "duration": "0:48",
    "url": "https://vod.afreecatv.com/player/216329017",
    "keywords": [
@@ -2601,7 +2633,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261226_45588737_1_r",
    "date": "2026-12-26 00:02:30",
-   "views": "35",
+   "views": "37",
    "duration": "4:57",
    "url": "https://vod.afreecatv.com/player/216328561",
    "keywords": [
