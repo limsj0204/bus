@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28 02:35",
+ "updated_at": "2026-12-28 02:40",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-28 02:33:42",
+   "newest": "2026-12-28 02:37:46",
    "backfill_days": 7,
    "last_rescan": "2026-12-28 00:00:47"
   },
@@ -18,7 +18,7 @@
    "last_rescan": "2026-12-28 00:00:47"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-28 02:33:42",
+   "newest": "2026-12-28 02:37:46",
    "backfill_days": 7,
    "last_rescan": "2026-12-28 00:00:47"
   },
@@ -238,37 +238,37 @@
    "titles": [
     "후열 결따끼 방탈출2 새로나온 DLC 먹기"
    ],
-   "checked": "2026-12-28 02:30:30"
+   "checked": "2026-12-28 02:40:25"
   },
   "297241551": {
    "titles": [
     "선셋서밋 합방ㅣ결희x단즈x도끼x타요x얼그레x또오냥"
    ],
-   "checked": "2026-12-28 02:30:30"
+   "checked": "2026-12-28 02:40:25"
   },
   "297230175": {
    "titles": [
     "어제 너무 달려서 오늘은 느긋허이"
    ],
-   "checked": "2026-12-28 02:30:30"
+   "checked": "2026-12-28 02:40:25"
   },
   "297140655": {
    "titles": [
     "뽀뽀한 따냥과 돈독한 결코의 합방 [how to fish]"
    ],
-   "checked": "2026-12-28 02:30:30"
+   "checked": "2026-12-28 02:40:25"
   },
   "297121185": {
    "titles": [
     "[머독] 도난당한 택배 랜덤박스 20kg 언박싱"
    ],
-   "checked": "2026-12-28 02:30:30"
+   "checked": "2026-12-28 02:40:25"
   },
   "297088717": {
    "titles": [
     "귀무자 체험 + 메이플스토리 익검 벨로나 뿌시기"
    ],
-   "checked": "2026-12-28 02:30:30"
+   "checked": "2026-12-28 02:40:25"
   },
   "296574015": "[머독] 3시) 레드윙즈 전원 소집 (양도끼 민결희 따린 햇비 최또 강희또 아르바 미르 호발 유현규)",
   "296451065": "[08/18] difficult 합방+후열 롤내전",
@@ -282,20 +282,20 @@
    "titles": [
     "메이플샤타포스 민결희 500억 증발"
    ],
-   "checked": "2026-12-28 02:30:30"
+   "checked": "2026-12-28 02:40:25"
   },
   "296278441": {
    "titles": [
     "#결하 오늘 결따돆 보스돌이 + 후닝님에게 악세상담받기"
    ],
-   "checked": "2026-12-28 02:30:30"
+   "checked": "2026-12-28 02:40:25"
   },
   "296349229": "스탈존 릴파팀 응원단장 미현영입니다! (w.릴파,난워니,주드,리냐,황정민)",
   "296321149": {
    "titles": [
     "[08/13] 잔디찍먹+신스멀 워터파크 합방"
    ],
-   "checked": "2026-12-28 02:30:30"
+   "checked": "2026-12-28 02:40:25"
   },
   "296254127": "8시) 나히아 같이보기",
   "296252837": "7시) ???? 커버곡 공개 ",
@@ -2279,8 +2279,10 @@
    "checked": "2026-12-28 02:10:26"
   },
   "299612113": {
-   "titles": [],
-   "checked": "2026-12-28 02:30:30"
+   "titles": [
+    "레즈윙즈 송년회"
+   ],
+   "checked": "2026-12-28 02:40:25"
   }
  },
  "items": [
@@ -2358,7 +2360,9 @@
    "org_timestamp": "1798392119",
    "broad_no": "299612113",
    "b_title": "[레드윙즈 송년회] 칭찬하기 - 양도끼, 호발, 강희또, 햇비, 따린, 민결희, 프리터, 머독에게 덕담하는 최또 / 최또 : 햇비는 연락 잘 보는 프로그램 만들었다고 하니까",
-   "title_history": []
+   "title_history": [],
+   "broad_title": "레즈윙즈 송년회",
+   "unedited": false
   },
   {
    "id": "216540507",
@@ -2368,7 +2372,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-28 02:21:45",
-   "views": "4",
+   "views": "5",
    "duration": "3:35",
    "url": "https://vod.afreecatv.com/player/216540507",
    "keywords": [
@@ -2564,7 +2568,9 @@
    "org_timestamp": "1798391706",
    "broad_no": "299612113",
    "b_title": "[레드윙즈 송년회] 칭찬하기 - 머독 칭찬하는 양도끼",
-   "title_history": []
+   "title_history": [],
+   "broad_title": "레즈윙즈 송년회",
+   "unedited": false
   },
   {
    "id": "216539993",
@@ -2574,7 +2580,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-28 02:14:51",
-   "views": "2",
+   "views": "3",
    "duration": "1:57",
    "url": "https://vod.afreecatv.com/player/216539993",
    "keywords": [
@@ -2600,7 +2606,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-28 02:14:38",
-   "views": "1",
+   "views": "2",
    "duration": "1:54",
    "url": "https://vod.afreecatv.com/player/216539973",
    "keywords": [
@@ -2744,7 +2750,9 @@
    "org_timestamp": "1798391456",
    "broad_no": "299612113",
    "b_title": "[레드윙즈 송년회] 칭찬하기 - 릴동파2의 햇비 칭찬하는 양도끼 / 자기가 아니라 삐진 머독",
-   "title_history": []
+   "title_history": [],
+   "broad_title": "레즈윙즈 송년회",
+   "unedited": false
   },
   {
    "id": "216539651",
@@ -2936,7 +2944,7 @@
    "streamer_nick": "띵띵땅땅땅",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-28 02:01:16",
-   "views": "6",
+   "views": "7",
    "duration": "1:42",
    "url": "https://vod.afreecatv.com/player/216538889",
    "keywords": [
@@ -2946,7 +2954,7 @@
     "htvv2i"
    ],
    "origin_nick": "햇비",
-   "org_title_no": "",
+   "org_title_no": "216541555",
    "org_timestamp": "1798390876",
    "broad_no": "299607127",
    "b_title": "[햇비] 양도끼의 햇비 샤라웃에 햇쿵한 햇비",
@@ -3014,7 +3022,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-28 02:00:20",
-   "views": "7",
+   "views": "8",
    "duration": "2:08",
    "url": "https://vod.afreecatv.com/player/216538813",
    "keywords": [
@@ -3028,7 +3036,9 @@
    "org_timestamp": "1798390820",
    "broad_no": "299612113",
    "b_title": "[레드윙즈 송년회] 타요에게 이유없는 똥등감 느껴버린 머독 / 양도끼 데뷔방송으로 꺼드럭대는 머독",
-   "title_history": []
+   "title_history": [],
+   "broad_title": "레즈윙즈 송년회",
+   "unedited": false
   },
   {
    "id": "216538803",
@@ -3038,7 +3048,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-28 02:00:07",
-   "views": "5",
+   "views": "7",
    "duration": "2:08",
    "url": "https://vod.afreecatv.com/player/216538803",
    "keywords": [
@@ -3048,7 +3058,7 @@
     "htvv2i"
    ],
    "origin_nick": "햇비",
-   "org_title_no": "",
+   "org_title_no": "216541555",
    "org_timestamp": "1798390807",
    "broad_no": "299607127",
    "b_title": "[레드윙즈 송년회] 타요에게 이유없는 똥등감 느껴버린 머독 / 양도끼 데뷔방송으로 꺼드럭대는 머독",
@@ -3064,7 +3074,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-28 01:59:49",
-   "views": "13",
+   "views": "14",
    "duration": "2:08",
    "url": "https://vod.afreecatv.com/player/216538779",
    "keywords": [
@@ -3234,7 +3244,9 @@
    "org_timestamp": "1798390495",
    "broad_no": "299612113",
    "b_title": "[레드윙즈 송년회] Chapion 노래 썰 푸는 양도끼 - 타요에게 똥등감 느껴버린 머독 / 민결희 : 누구 생일에 노래 부르는거 처음이야",
-   "title_history": []
+   "title_history": [],
+   "broad_title": "레즈윙즈 송년회",
+   "unedited": false
   },
   {
    "id": "216538419",
@@ -3440,7 +3452,9 @@
    "org_timestamp": "1798389886",
    "broad_no": "299612113",
    "b_title": "[레드윙즈 송년회] 칭찬타임 - 억빠하는 강희또 / 작년까진 머독이 꼴보기 싫었지만 올해 생각이 바뀌었다는 민결희 (1/2) / 양도끼 : 지금도 안 맞아",
-   "title_history": []
+   "title_history": [],
+   "broad_title": "레즈윙즈 송년회",
+   "unedited": false
   },
   {
    "id": "216537667",
@@ -3450,7 +3464,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-28 01:43:46",
-   "views": "6",
+   "views": "7",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216537667",
    "keywords": [
@@ -3476,7 +3490,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-28 01:43:19",
-   "views": "10",
+   "views": "11",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216537625",
    "keywords": [
@@ -3646,7 +3660,9 @@
    "org_timestamp": "1798385974",
    "broad_no": "299612113",
    "b_title": "[레드윙즈 송년회] 올해를 돌아보는 레드윙즈 - 외로운 양도끼 / 파인다이닝 가고싶었던 민결희 - 예약 데이트 요청하는 머독 / 나쁘지 않았다는 프리터",
-   "title_history": []
+   "title_history": [],
+   "broad_title": "레즈윙즈 송년회",
+   "unedited": false
   },
   {
    "id": "216531687",
@@ -3931,7 +3947,9 @@
    "org_timestamp": "1798384825",
    "broad_no": "299612113",
    "b_title": "[레드윙즈 송년회] 여친 보이스 들려주는 양도끼 / 머독 : 키스요? / 최또 : 뭔 소리에요! / 따린 : 왜 저래! / 양도끼 : 외로운가봐 / 미르 : 맨날 그래",
-   "title_history": []
+   "title_history": [],
+   "broad_title": "레즈윙즈 송년회",
+   "unedited": false
   },
   {
    "id": "216529831",
@@ -4189,7 +4207,9 @@
    "org_timestamp": "1798384030",
    "broad_no": "299612113",
    "b_title": "[레드윙즈 송년회] 엄청난 정성으로 케이크를 보낸 최또와 최또가 준거 죄다 잃어버린 머독 / 머독 : 양도끼님 제 바람막이 어딨어요!! / 민결희 : 집이 100평이야?",
-   "title_history": []
+   "title_history": [],
+   "broad_title": "레즈윙즈 송년회",
+   "unedited": false
   },
   {
    "id": "216528397",
@@ -4421,7 +4441,9 @@
    "org_timestamp": "1798383502",
    "broad_no": "299612113",
    "b_title": "[레드윙즈 송년회] 머독이 못 본 양도끼 사진으로 머독 놀리는 레드윙즈 / 프리터 발목잡는 머독ㅋㅋㅋㅋ / 미르 : 정직한 청년 / 민결희 : 어케참노",
-   "title_history": []
+   "title_history": [],
+   "broad_title": "레즈윙즈 송년회",
+   "unedited": false
   },
   {
    "id": "216527345",
@@ -4653,7 +4675,9 @@
    "org_timestamp": "1798382932",
    "broad_no": "299612113",
    "b_title": "[레드윙즈 송년회] 술 마셔서 빨개진 자기 발 단톡에 공유하는 양도끼와 못 본 머독ㅋㅋㅋㅋ / 최또 : 제발 다리 좀 보여줘ㅋㅋ / 호발 : 나 얼굴 인식이 안 됐어ㅋㅋ",
-   "title_history": []
+   "title_history": [],
+   "broad_title": "레즈윙즈 송년회",
+   "unedited": false
   },
   {
    "id": "216526347",
@@ -5027,7 +5051,7 @@
    "streamer_nick": "뚱냐링배찌",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-27 22:21:27",
-   "views": "55",
+   "views": "57",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216516949",
    "keywords": [
@@ -5079,7 +5103,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 22:18:25",
-   "views": "0",
+   "views": "1",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216516617",
    "keywords": [
@@ -5119,7 +5143,9 @@
    "org_timestamp": "1798377493",
    "broad_no": "299612113",
    "b_title": "[레드윙즈 송년회] 양도끼의 리스폰 시도를 눈치챈 머독ㅋㅋㅋㅋ / 머독 : 이러고 1, 2시간 침대에 있다가 와",
-   "title_history": []
+   "title_history": [],
+   "broad_title": "레즈윙즈 송년회",
+   "unedited": false
   },
   {
    "id": "216516549",
@@ -5351,7 +5377,9 @@
    "org_timestamp": "1798377161",
    "broad_no": "299612113",
    "b_title": "[레드윙즈 송년회] 방송 터진 최또 갈구고 건배사 시키는 양도끼ㅋㅋㅋ / 양도끼 : 태도가 좋지 않아 / 머독 : 아 개무거워 / 햇비 : 좀 슴슴하다?",
-   "title_history": []
+   "title_history": [],
+   "broad_title": "레즈윙즈 송년회",
+   "unedited": false
   },
   {
    "id": "216515887",
@@ -5725,7 +5753,7 @@
    "streamer_nick": "뚱냐링배찌",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-27 21:47:28",
-   "views": "16",
+   "views": "17",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216512953",
    "keywords": [
@@ -5907,7 +5935,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 21:36:38",
-   "views": "19",
+   "views": "20",
    "duration": "0:50",
    "url": "https://vod.afreecatv.com/player/216511611",
    "keywords": [
