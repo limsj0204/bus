@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27 19:40",
+ "updated_at": "2026-12-27 19:46",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -13,7 +13,7 @@
    "last_rescan": "2026-12-27 18:00:34"
   },
   "도끼|CATCH": {
-   "newest": "2026-12-26 13:34:52",
+   "newest": "2026-12-27 19:44:39",
    "backfill_days": 7,
    "last_rescan": "2026-12-27 18:00:34"
   },
@@ -2109,7 +2109,7 @@
     "블루점프 엉망진창 미니 콘서트",
     "진짜 술 먹으면서 하는 얀데레 벅샷 게임 [50/500 룰렛 1225 확정]"
    ],
-   "checked": "2026-12-27 19:15:23"
+   "checked": "2026-12-27 19:45:40"
   },
   "299556149": {
    "titles": [
@@ -2179,9 +2179,41 @@
     "흠.."
    ],
    "checked": "2026-12-27 19:20:29"
+  },
+  "299605479": {
+   "titles": [
+    "8시) 레드윙즈 연말 모임 술 먹방"
+   ],
+   "checked": "2026-12-27 19:45:40"
   }
  },
  "items": [
+  {
+   "id": "216499487",
+   "type": "CATCH",
+   "title": "양도끼가 만든 춤추는 호발 / 호발: 귀엽지~ 도끼 언니가 만들어 줬어",
+   "streamer_id": "hong5312",
+   "streamer_nick": "진수곡괭이",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261227/427/a6607896-06c5-4307-b185-ab217247602c/22603427_r.jpg",
+   "date": "2026-12-27 19:44:39",
+   "views": "0",
+   "duration": "0:48",
+   "url": "https://vod.afreecatv.com/player/216499487",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "hobal115end"
+   ],
+   "origin_nick": "호발",
+   "org_title_no": "",
+   "org_timestamp": "1798368279",
+   "broad_no": "299605479",
+   "b_title": "양도끼가 만든 춤추는 호발 / 호발: 귀엽지~ 도끼 언니가 만들어 줬어",
+   "title_history": [],
+   "broad_title": "8시) 레드윙즈 연말 모임 술 먹방",
+   "unedited": false
+  },
   {
    "id": "216493635",
    "type": "CLIP",
@@ -2268,7 +2300,7 @@
    "streamer_nick": "감각_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261227/099/aa6bcae7-c537-4b1a-910a-b32c707703d8/45625099_r.jpg",
    "date": "2026-12-27 01:27:06",
-   "views": "107",
+   "views": "108",
    "duration": "0:26",
    "url": "https://vod.afreecatv.com/player/216443401",
    "keywords": [
@@ -2476,7 +2508,7 @@
    "streamer_nick": "천사레이",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261226_22577791_1_r",
    "date": "2026-12-26 13:05:14",
-   "views": "2",
+   "views": "3",
    "duration": "0:55",
    "url": "https://vod.afreecatv.com/player/216372753",
    "keywords": [
@@ -3282,7 +3314,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261225_22548241_1_r&column=2&t=1798158843",
    "date": "2026-12-25 09:26:14",
-   "views": "492",
+   "views": "493",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216241309",
    "keywords": [
