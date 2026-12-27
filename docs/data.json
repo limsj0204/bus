@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27 23:40",
+ "updated_at": "2026-12-27 23:45",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-27 23:37:55",
+   "newest": "2026-12-27 23:42:01",
    "backfill_days": 7,
    "last_rescan": "2026-12-27 21:00:47"
   },
@@ -2201,7 +2201,7 @@
    "titles": [
     "[머독] 8시) 레드윙즈 연말 술먹방"
    ],
-   "checked": "2026-12-27 23:30:34"
+   "checked": "2026-12-27 23:45:37"
   },
   "299608853": {
    "titles": [
@@ -2235,10 +2235,62 @@
   },
   "299612113": {
    "titles": [],
-   "checked": "2026-12-27 23:40:25"
+   "checked": "2026-12-27 23:45:37"
   }
  },
  "items": [
+  {
+   "id": "216525675",
+   "type": "CLIP",
+   "title": "양도끼 현실 발셀 못봐서 아쉬운 머독",
+   "streamer_id": "szn510799",
+   "streamer_nick": "챠롱...?",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
+   "date": "2026-12-27 23:42:01",
+   "views": "1",
+   "duration": "4:05",
+   "url": "https://vod.afreecatv.com/player/216525675",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "spbabobj"
+   ],
+   "origin_nick": "머독",
+   "org_title_no": "",
+   "org_timestamp": "1798382521",
+   "broad_no": "299607793",
+   "b_title": "양도끼 현실 발셀 못봐서 아쉬운 머독",
+   "title_history": [],
+   "broad_title": "[머독] 8시) 레드윙즈 연말 술먹방",
+   "unedited": false
+  },
+  {
+   "id": "216525597",
+   "type": "CLIP",
+   "title": "양도끼님 술먹고 빨게진 다리 사진 못 본 머독 ㅋㅋㅋㅋㅋ",
+   "streamer_id": "nbazzi1245",
+   "streamer_nick": "뚱냐링배찌",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
+   "date": "2026-12-27 23:41:05",
+   "views": "5",
+   "duration": "4:26",
+   "url": "https://vod.afreecatv.com/player/216525597",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "spbabobj"
+   ],
+   "origin_nick": "머독",
+   "org_title_no": "",
+   "org_timestamp": "1798382465",
+   "broad_no": "299607793",
+   "b_title": "양도끼님 술먹고 빨게진 다리 사진 못 본 머독 ㅋㅋㅋㅋㅋ",
+   "title_history": [],
+   "broad_title": "[머독] 8시) 레드윙즈 연말 술먹방",
+   "unedited": false
+  },
   {
    "id": "216519591",
    "type": "CLIP",
@@ -2247,7 +2299,7 @@
    "streamer_nick": "감성꼬마._.",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 22:46:01",
-   "views": "21",
+   "views": "23",
    "duration": "1:21",
    "url": "https://vod.afreecatv.com/player/216519591",
    "keywords": [
@@ -2351,7 +2403,7 @@
    "streamer_nick": "꿈틀냄비._.",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 22:24:05",
-   "views": "13",
+   "views": "14",
    "duration": "1:46",
    "url": "https://vod.afreecatv.com/player/216517245",
    "keywords": [
@@ -2403,7 +2455,7 @@
    "streamer_nick": "뚱냐링배찌",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-27 22:21:27",
-   "views": "34",
+   "views": "36",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216516949",
    "keywords": [
@@ -2609,7 +2661,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 22:17:06",
-   "views": "2",
+   "views": "3",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216516449",
    "keywords": [
@@ -2737,7 +2789,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 22:12:12",
-   "views": "4",
+   "views": "5",
    "duration": "1:18",
    "url": "https://vod.afreecatv.com/player/216515887",
    "keywords": [
@@ -2945,7 +2997,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 22:07:50",
-   "views": "9",
+   "views": "10",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216515361",
    "keywords": [
@@ -2971,7 +3023,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 22:07:38",
-   "views": "10",
+   "views": "11",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216515329",
    "keywords": [
@@ -3205,7 +3257,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 21:37:53",
-   "views": "1",
+   "views": "2",
    "duration": "0:51",
    "url": "https://vod.afreecatv.com/player/216511787",
    "keywords": [
