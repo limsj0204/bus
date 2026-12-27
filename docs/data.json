@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27 18:40",
+ "updated_at": "2026-12-27 18:45",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-27 18:27:44",
+   "newest": "2026-12-27 18:44:25",
    "backfill_days": 7,
    "last_rescan": "2026-12-27 18:00:34"
   },
@@ -18,7 +18,7 @@
    "last_rescan": "2026-12-27 18:00:34"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-27 15:54:55",
+   "newest": "2026-12-27 18:43:06",
    "backfill_days": 7,
    "last_rescan": "2026-12-27 18:00:34"
   },
@@ -2172,9 +2172,41 @@
     "산타렐리 대기방 D-1"
    ],
    "checked": "2026-12-27 18:30:31"
+  },
+  "299601477": {
+   "titles": [
+    "흠.."
+   ],
+   "checked": "2026-12-27 18:45:25"
   }
  },
  "items": [
+  {
+   "id": "216493635",
+   "type": "CLIP",
+   "title": "[단즈 반응] 영국은 영어 쓰냐는 양도끼를 봐버린 빙밍, 천양",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261227/951/c161caf9-f32a-434e-80e0-28c8f9f47aaa/45636951_r.jpg",
+   "date": "2026-12-27 18:44:25",
+   "views": "0",
+   "duration": "1:33",
+   "url": "https://vod.afreecatv.com/player/216493635",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "danz59"
+   ],
+   "origin_nick": "단즈_",
+   "org_title_no": "",
+   "org_timestamp": "1798364665",
+   "broad_no": "299601477",
+   "b_title": "[단즈 반응] 영국은 영어 쓰냐는 양도끼를 봐버린 빙밍, 천양",
+   "title_history": [],
+   "broad_title": "흠..",
+   "unedited": false
+  },
   {
    "id": "216491975",
    "type": "CLIP",
@@ -2183,7 +2215,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261227/555/0b8d1300-62d1-439c-9cb8-6b1d4bdca511/45636555_r.jpg",
    "date": "2026-12-27 18:27:44",
-   "views": "6",
+   "views": "9",
    "duration": "1:45",
    "url": "https://vod.afreecatv.com/player/216491975",
    "keywords": [
@@ -2209,7 +2241,7 @@
    "streamer_nick": "누구라이",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261227_45633685_1_r",
    "date": "2026-12-27 16:25:26",
-   "views": "8",
+   "views": "9",
    "duration": "3:55",
    "url": "https://vod.afreecatv.com/player/216481533",
    "keywords": [
@@ -2235,7 +2267,7 @@
    "streamer_nick": "감각_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261227/099/aa6bcae7-c537-4b1a-910a-b32c707703d8/45625099_r.jpg",
    "date": "2026-12-27 01:27:06",
-   "views": "104",
+   "views": "105",
    "duration": "0:26",
    "url": "https://vod.afreecatv.com/player/216443401",
    "keywords": [
