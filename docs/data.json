@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27 19:46",
+ "updated_at": "2026-12-27 19:50",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-27 18:44:25",
+   "newest": "2026-12-27 19:48:53",
    "backfill_days": 7,
    "last_rescan": "2026-12-27 18:00:34"
   },
@@ -2185,9 +2185,73 @@
     "8시) 레드윙즈 연말 모임 술 먹방"
    ],
    "checked": "2026-12-27 19:45:40"
+  },
+  "299607401": {
+   "titles": [
+    "눈이 오자나 [머리퍼리]"
+   ],
+   "checked": "2026-12-27 19:50:25"
+  },
+  "299607793": {
+   "titles": [
+    "[머독] 8시) 레드윙즈 연말 술먹방"
+   ],
+   "checked": "2026-12-27 19:50:25"
   }
  },
  "items": [
+  {
+   "id": "216499911",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 머독에게 다음 MT는 일본으로 가자는 강희또ㅋㅋㅋㅋ / MT 안 온 양도끼, 민결희, 따린 갈자고 작당모의하는 머독ㅋㅋ",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261227/935/14e14c09-f9e9-42e6-ba40-04be3f416458/45638935_r.jpg",
+   "date": "2026-12-27 19:48:53",
+   "views": "3",
+   "duration": "2:15",
+   "url": "https://vod.afreecatv.com/player/216499911",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "heeddo0910"
+   ],
+   "origin_nick": "강희또",
+   "org_title_no": "",
+   "org_timestamp": "1798368533",
+   "broad_no": "299607401",
+   "b_title": "[레드윙즈 송년회] 머독에게 다음 MT는 일본으로 가자는 강희또ㅋㅋㅋㅋ / MT 안 온 양도끼, 민결희, 따린 갈자고 작당모의하는 머독ㅋㅋ",
+   "title_history": [],
+   "broad_title": "눈이 오자나 [머리퍼리]",
+   "unedited": false
+  },
+  {
+   "id": "216499869",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 머독에게 다음 MT는 일본으로 가자는 강희또ㅋㅋㅋㅋ / MT 안 온 양도끼, 민결희, 따린 갈자고 작당모의하는 머독ㅋㅋ",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261227/913/ff976d9b-9a69-49e2-ad78-3c7a890e6417/45638913_r.jpg",
+   "date": "2026-12-27 19:48:31",
+   "views": "5",
+   "duration": "2:07",
+   "url": "https://vod.afreecatv.com/player/216499869",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "spbabobj"
+   ],
+   "origin_nick": "머독",
+   "org_title_no": "",
+   "org_timestamp": "1798368511",
+   "broad_no": "299607793",
+   "b_title": "[레드윙즈 송년회] 머독에게 다음 MT는 일본으로 가자는 강희또ㅋㅋㅋㅋ / MT 안 온 양도끼, 민결희, 따린 갈자고 작당모의하는 머독ㅋㅋ",
+   "title_history": [],
+   "broad_title": "[머독] 8시) 레드윙즈 연말 술먹방",
+   "unedited": false
+  },
   {
    "id": "216499487",
    "type": "CATCH",
@@ -2196,7 +2260,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261227/427/a6607896-06c5-4307-b185-ab217247602c/22603427_r.jpg",
    "date": "2026-12-27 19:44:39",
-   "views": "0",
+   "views": "4",
    "duration": "0:48",
    "url": "https://vod.afreecatv.com/player/216499487",
    "keywords": [
@@ -2248,7 +2312,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261227/555/0b8d1300-62d1-439c-9cb8-6b1d4bdca511/45636555_r.jpg",
    "date": "2026-12-27 18:27:44",
-   "views": "35",
+   "views": "36",
    "duration": "1:45",
    "url": "https://vod.afreecatv.com/player/216491975",
    "keywords": [
@@ -2768,7 +2832,7 @@
    "streamer_nick": "자연스러워따",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261226_22576127_1_r",
    "date": "2026-12-26 08:50:15",
-   "views": "314",
+   "views": "315",
    "duration": "0:45",
    "url": "https://vod.afreecatv.com/player/216364671",
    "keywords": [
