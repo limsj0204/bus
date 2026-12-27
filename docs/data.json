@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27 21:30",
+ "updated_at": "2026-12-27 21:35",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-27 21:27:15",
+   "newest": "2026-12-27 21:33:42",
    "backfill_days": 7,
    "last_rescan": "2026-12-27 21:00:47"
   },
@@ -18,7 +18,7 @@
    "last_rescan": "2026-12-27 21:00:47"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-27 21:26:03",
+   "newest": "2026-12-27 21:32:14",
    "backfill_days": 7,
    "last_rescan": "2026-12-27 21:00:47"
   },
@@ -2235,6 +2235,240 @@
  },
  "items": [
   {
+   "id": "216511231",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 부산의 운전 규칙을 알려주는 미르와 공감하는 따린에게 겁먹은 강희또ㅋㅋㅋㅋㅋ / 양도끼 : 비틱하는줄? / 머독 : 반대쪽 보고 훼이크 해서 가야한대ㅋㅋ",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-27 21:33:42",
+   "views": "0",
+   "duration": "3:24",
+   "url": "https://vod.afreecatv.com/player/216511231",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "freeter19999"
+   ],
+   "origin_nick": "프리터_",
+   "org_title_no": "",
+   "org_timestamp": "1798374822",
+   "broad_no": "299608853",
+   "b_title": "[레드윙즈 송년회] 부산의 운전 규칙을 알려주는 미르와 공감하는 따린에게 겁먹은 강희또ㅋㅋㅋㅋㅋ / 양도끼 : 비틱하는줄? / 머독 : 반대쪽 보고 훼이크 해서 가야한대ㅋㅋ",
+   "title_history": [],
+   "broad_title": "8시) 미안하다 고카상사! 레드윙즈 연말 술먹뱅",
+   "unedited": false
+  },
+  {
+   "id": "216511195",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 부산의 운전 규칙을 알려주는 미르와 공감하는 따린에게 겁먹은 강희또ㅋㅋㅋㅋㅋ / 양도끼 : 비틱하는줄? / 머독 : 반대쪽 보고 훼이크 해서 가야한대ㅋㅋ",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-27 21:33:23",
+   "views": "0",
+   "duration": "3:25",
+   "url": "https://vod.afreecatv.com/player/216511195",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "heeddo0910"
+   ],
+   "origin_nick": "강희또",
+   "org_title_no": "",
+   "org_timestamp": "1798374803",
+   "broad_no": "299607401",
+   "b_title": "[레드윙즈 송년회] 부산의 운전 규칙을 알려주는 미르와 공감하는 따린에게 겁먹은 강희또ㅋㅋㅋㅋㅋ / 양도끼 : 비틱하는줄? / 머독 : 반대쪽 보고 훼이크 해서 가야한대ㅋㅋ",
+   "title_history": [],
+   "broad_title": "레드윙즈 술먹방!! [머리퍼리]",
+   "unedited": false
+  },
+  {
+   "id": "216511169",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 부산의 운전 규칙을 알려주는 미르와 공감하는 따린에게 겁먹은 강희또ㅋㅋㅋㅋㅋ / 양도끼 : 비틱하는줄? / 머독 : 반대쪽 보고 훼이크 해서 가야한대ㅋㅋ",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-27 21:33:10",
+   "views": "0",
+   "duration": "3:25",
+   "url": "https://vod.afreecatv.com/player/216511169",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "htvv2i"
+   ],
+   "origin_nick": "햇비",
+   "org_title_no": "",
+   "org_timestamp": "1798374790",
+   "broad_no": "299607127",
+   "b_title": "[레드윙즈 송년회] 부산의 운전 규칙을 알려주는 미르와 공감하는 따린에게 겁먹은 강희또ㅋㅋㅋㅋㅋ / 양도끼 : 비틱하는줄? / 머독 : 반대쪽 보고 훼이크 해서 가야한대ㅋㅋ",
+   "title_history": [],
+   "broad_title": "레드윙즈 술먹방 ^-^",
+   "unedited": false
+  },
+  {
+   "id": "216511147",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 부산의 운전 규칙을 알려주는 미르와 공감하는 따린에게 겁먹은 강희또ㅋㅋㅋㅋㅋ / 양도끼 : 비틱하는줄? / 머독 : 반대쪽 보고 훼이크 해서 가야한대ㅋㅋ",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-27 21:32:57",
+   "views": "2",
+   "duration": "3:25",
+   "url": "https://vod.afreecatv.com/player/216511147",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "mingyeolhee"
+   ],
+   "origin_nick": "민결희",
+   "org_title_no": "",
+   "org_timestamp": "1798374777",
+   "broad_no": "299605627",
+   "b_title": "[레드윙즈 송년회] 부산의 운전 규칙을 알려주는 미르와 공감하는 따린에게 겁먹은 강희또ㅋㅋㅋㅋㅋ / 양도끼 : 비틱하는줄? / 머독 : 반대쪽 보고 훼이크 해서 가야한대ㅋㅋ",
+   "title_history": [],
+   "broad_title": "레드윙즈 송별회 술먹방",
+   "unedited": false
+  },
+  {
+   "id": "216511123",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 부산의 운전 규칙을 알려주는 미르와 공감하는 따린에게 겁먹은 강희또ㅋㅋㅋㅋㅋ / 양도끼 : 비틱하는줄? / 머독 : 반대쪽 보고 훼이크 해서 가야한대ㅋㅋ",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-27 21:32:45",
+   "views": "0",
+   "duration": "3:25",
+   "url": "https://vod.afreecatv.com/player/216511123",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "insome0319"
+   ],
+   "origin_nick": "따린",
+   "org_title_no": "",
+   "org_timestamp": "1798374765",
+   "broad_no": "299607491",
+   "b_title": "[레드윙즈 송년회] 부산의 운전 규칙을 알려주는 미르와 공감하는 따린에게 겁먹은 강희또ㅋㅋㅋㅋㅋ / 양도끼 : 비틱하는줄? / 머독 : 반대쪽 보고 훼이크 해서 가야한대ㅋㅋ",
+   "title_history": [],
+   "broad_title": "8시 레윙 합방",
+   "unedited": false
+  },
+  {
+   "id": "216511101",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 부산의 운전 규칙을 알려주는 미르와 공감하는 따린에게 겁먹은 강희또ㅋㅋㅋㅋㅋ / 양도끼 : 비틱하는줄? / 머독 : 반대쪽 보고 훼이크 해서 가야한대ㅋㅋ",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-27 21:32:28",
+   "views": "0",
+   "duration": "3:25",
+   "url": "https://vod.afreecatv.com/player/216511101",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "hobal115end"
+   ],
+   "origin_nick": "호발",
+   "org_title_no": "",
+   "org_timestamp": "1798374748",
+   "broad_no": "299605479",
+   "b_title": "[레드윙즈 송년회] 부산의 운전 규칙을 알려주는 미르와 공감하는 따린에게 겁먹은 강희또ㅋㅋㅋㅋㅋ / 양도끼 : 비틱하는줄? / 머독 : 반대쪽 보고 훼이크 해서 가야한대ㅋㅋ",
+   "title_history": [],
+   "broad_title": "8시) 레드윙즈 연말 모임 술 먹방",
+   "unedited": false
+  },
+  {
+   "id": "216511037",
+   "type": "CLIP",
+   "title": "레드윙즈 연말 술먹방/ 뚜껑이 혼자서 날아가는 머독님과 얼음소리로 테러하는 양도끼님",
+   "streamer_id": "tyhm2424",
+   "streamer_nick": "핏클",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-27 21:31:57",
+   "views": "1",
+   "duration": "0:38",
+   "url": "https://vod.afreecatv.com/player/216511037",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "hobal115end"
+   ],
+   "origin_nick": "호발",
+   "org_title_no": "",
+   "org_timestamp": "1798374717",
+   "broad_no": "299605479",
+   "b_title": "레드윙즈 연말 술먹방/ 뚜껑이 혼자서 날아가는 머독님과 얼음소리로 테러하는 양도끼님",
+   "title_history": [],
+   "broad_title": "8시) 레드윙즈 연말 모임 술 먹방",
+   "unedited": false
+  },
+  {
+   "id": "216511031",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 부산의 운전 규칙을 알려주는 미르와 공감하는 따린에게 겁먹은 강희또ㅋㅋㅋㅋㅋ / 양도끼 : 비틱하는줄? / 머독 : 반대쪽 보고 훼이크 해서 가야한대ㅋㅋ",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-27 21:31:49",
+   "views": "1",
+   "duration": "3:25",
+   "url": "https://vod.afreecatv.com/player/216511031",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "alice427"
+   ],
+   "origin_nick": "미르_MIR",
+   "org_title_no": "",
+   "org_timestamp": "1798374709",
+   "broad_no": "299606311",
+   "b_title": "[레드윙즈 송년회] 부산의 운전 규칙을 알려주는 미르와 공감하는 따린에게 겁먹은 강희또ㅋㅋㅋㅋㅋ / 양도끼 : 비틱하는줄? / 머독 : 반대쪽 보고 훼이크 해서 가야한대ㅋㅋ",
+   "title_history": [],
+   "broad_title": "레드윙즈 송년회!💙[술먹방!💙]",
+   "unedited": false
+  },
+  {
+   "id": "216511005",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 부산의 운전 규칙을 알려주는 미르와 공감하는 따린에게 겁먹은 강희또ㅋㅋㅋㅋㅋ / 양도끼 : 비틱하는줄? / 머독 : 반대쪽 보고 훼이크 해서 가야한대ㅋㅋ",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
+   "date": "2026-12-27 21:31:33",
+   "views": "0",
+   "duration": "3:25",
+   "url": "https://vod.afreecatv.com/player/216511005",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "spbabobj"
+   ],
+   "origin_nick": "머독",
+   "org_title_no": "",
+   "org_timestamp": "1798374693",
+   "broad_no": "299607793",
+   "b_title": "[레드윙즈 송년회] 부산의 운전 규칙을 알려주는 미르와 공감하는 따린에게 겁먹은 강희또ㅋㅋㅋㅋㅋ / 양도끼 : 비틱하는줄? / 머독 : 반대쪽 보고 훼이크 해서 가야한대ㅋㅋ",
+   "title_history": [],
+   "broad_title": "[머독] 8시) 레드윙즈 연말 술먹방",
+   "unedited": false
+  },
+  {
    "id": "216510573",
    "type": "CLIP",
    "title": "[레드윙즈 송년회] 운전면허시험 합격한 양발운전의 양도끼와 레이싱에서 안전운전하는 미르ㅋㅋㅋㅋ / 실기 떨어진 썰 푸는 머독, 따린",
@@ -2242,7 +2476,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 21:27:15",
-   "views": "1",
+   "views": "2",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216510573",
    "keywords": [
@@ -2320,7 +2554,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 21:26:42",
-   "views": "0",
+   "views": "1",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216510521",
    "keywords": [
@@ -2346,7 +2580,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 21:26:27",
-   "views": "0",
+   "views": "1",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216510483",
    "keywords": [
@@ -2398,7 +2632,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-27 21:25:51",
-   "views": "1",
+   "views": "2",
    "duration": "4:36",
    "url": "https://vod.afreecatv.com/player/216510379",
    "keywords": [
@@ -2424,7 +2658,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 21:25:29",
-   "views": "0",
+   "views": "1",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216510347",
    "keywords": [
@@ -2528,7 +2762,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 21:12:41",
-   "views": "0",
+   "views": "1",
    "duration": "2:27",
    "url": "https://vod.afreecatv.com/player/216508999",
    "keywords": [
@@ -2658,7 +2892,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-27 21:10:32",
-   "views": "5",
+   "views": "7",
    "duration": "2:27",
    "url": "https://vod.afreecatv.com/player/216508751",
    "keywords": [
@@ -2684,7 +2918,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 21:01:58",
-   "views": "9",
+   "views": "10",
    "duration": "1:38",
    "url": "https://vod.afreecatv.com/player/216507655",
    "keywords": [
@@ -2736,7 +2970,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 21:01:41",
-   "views": "4",
+   "views": "5",
    "duration": "1:40",
    "url": "https://vod.afreecatv.com/player/216507593",
    "keywords": [
@@ -2788,7 +3022,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-27 21:01:06",
-   "views": "2",
+   "views": "4",
    "duration": "1:42",
    "url": "https://vod.afreecatv.com/player/216507521",
    "keywords": [
@@ -2996,7 +3230,7 @@
    "streamer_nick": "뚱냐링배찌",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-27 20:51:32",
-   "views": "12",
+   "views": "13",
    "duration": "2:07",
    "url": "https://vod.afreecatv.com/player/216506453",
    "keywords": [
@@ -3204,7 +3438,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-27 20:47:43",
-   "views": "4",
+   "views": "5",
    "duration": "2:38",
    "url": "https://vod.afreecatv.com/player/216506017",
    "keywords": [
@@ -3282,7 +3516,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 20:38:10",
-   "views": "19",
+   "views": "20",
    "duration": "1:14",
    "url": "https://vod.afreecatv.com/player/216505071",
    "keywords": [
@@ -4140,7 +4374,7 @@
    "streamer_nick": "자연스러워따",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261226_22576127_1_r",
    "date": "2026-12-26 08:50:15",
-   "views": "333",
+   "views": "334",
    "duration": "0:45",
    "url": "https://vod.afreecatv.com/player/216364671",
    "keywords": [
