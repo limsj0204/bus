@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27 18:25",
+ "updated_at": "2026-12-27 18:30",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-27 16:25:26",
+   "newest": "2026-12-27 18:27:44",
    "backfill_days": 7,
    "last_rescan": "2026-12-27 18:00:34"
   },
@@ -2166,9 +2166,41 @@
     "타요 감사합니다!!!!!!!!!!!!!"
    ],
    "checked": "2026-12-27 07:25:24"
+  },
+  "299604045": {
+   "titles": [
+    "산타렐리 대기방 D-1"
+   ],
+   "checked": "2026-12-27 18:30:31"
   }
  },
  "items": [
+  {
+   "id": "216491975",
+   "type": "CLIP",
+   "title": "눙지x도끼 술배틀 심판 봐준다는 금자 눙지 반응 / \"지면 로니하고..\"",
+   "streamer_id": "wnsdud4206",
+   "streamer_nick": "개랑놀은자",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261227/555/0b8d1300-62d1-439c-9cb8-6b1d4bdca511/45636555_r.jpg",
+   "date": "2026-12-27 18:27:44",
+   "views": "2",
+   "duration": "1:45",
+   "url": "https://vod.afreecatv.com/player/216491975",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "kgoyangyeeee"
+   ],
+   "origin_nick": "누눙지",
+   "org_title_no": "",
+   "org_timestamp": "1798363664",
+   "broad_no": "299604045",
+   "b_title": "눙지x도끼 술배틀 심판 봐준다는 금자 눙지 반응 / \"지면 로니하고..\"",
+   "title_history": [],
+   "broad_title": "산타렐리 대기방 D-1",
+   "unedited": false
+  },
   {
    "id": "216481533",
    "type": "CLIP",
@@ -2255,7 +2287,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261226/825/19c0b831-7f6d-40b6-8459-ec562f615650/45602825_r.jpg",
    "date": "2026-12-26 15:36:49",
-   "views": "115",
+   "views": "117",
    "duration": "2:47",
    "url": "https://vod.afreecatv.com/player/216381375",
    "keywords": [
@@ -2281,7 +2313,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261226/197/40b6cf12-d56a-41cf-8a52-0beb7f9e4f77/45602197_r.jpg",
    "date": "2026-12-26 15:03:57",
-   "views": "182",
+   "views": "183",
    "duration": "4:26",
    "url": "https://vod.afreecatv.com/player/216379181",
    "keywords": [
@@ -2671,7 +2703,7 @@
    "streamer_nick": "자연스러워따",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261226_22576127_1_r",
    "date": "2026-12-26 08:50:15",
-   "views": "305",
+   "views": "307",
    "duration": "0:45",
    "url": "https://vod.afreecatv.com/player/216364671",
    "keywords": [
@@ -2723,7 +2755,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261226/759/ac585f5b-e502-47df-a500-550d1e217d03/22569759_r.jpg",
    "date": "2026-12-26 00:05:24",
-   "views": "439",
+   "views": "440",
    "duration": "0:48",
    "url": "https://vod.afreecatv.com/player/216329017",
    "keywords": [
