@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28 02:01",
+ "updated_at": "2026-12-28 02:05",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-28 02:00:07",
+   "newest": "2026-12-28 02:04:00",
    "backfill_days": 7,
    "last_rescan": "2026-12-28 00:00:47"
   },
@@ -18,7 +18,7 @@
    "last_rescan": "2026-12-28 00:00:47"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-28 01:59:08",
+   "newest": "2026-12-28 02:04:00",
    "backfill_days": 7,
    "last_rescan": "2026-12-28 00:00:47"
   },
@@ -234,11 +234,36 @@
    ],
    "checked": ""
   },
-  "297335261": "후열 결따끼 방탈출2 새로나온 DLC 먹기",
-  "297241551": "선셋서밋 합방ㅣ결희x단즈x도끼x타요x얼그레x또오냥",
-  "297230175": "어제 너무 달려서 오늘은 느긋허이",
-  "297140655": "뽀뽀한 따냥과 돈독한 결코의 합방 [how to fish]",
-  "297121185": "[머독] 도난당한 택배 랜덤박스 20kg 언박싱",
+  "297335261": {
+   "titles": [
+    "후열 결따끼 방탈출2 새로나온 DLC 먹기"
+   ],
+   "checked": "2026-12-28 02:05:20"
+  },
+  "297241551": {
+   "titles": [
+    "선셋서밋 합방ㅣ결희x단즈x도끼x타요x얼그레x또오냥"
+   ],
+   "checked": "2026-12-28 02:05:20"
+  },
+  "297230175": {
+   "titles": [
+    "어제 너무 달려서 오늘은 느긋허이"
+   ],
+   "checked": "2026-12-28 02:05:20"
+  },
+  "297140655": {
+   "titles": [
+    "뽀뽀한 따냥과 돈독한 결코의 합방 [how to fish]"
+   ],
+   "checked": "2026-12-28 02:05:20"
+  },
+  "297121185": {
+   "titles": [
+    "[머독] 도난당한 택배 랜덤박스 20kg 언박싱"
+   ],
+   "checked": "2026-12-28 02:05:20"
+  },
   "297088717": {
    "titles": [
     "귀무자 체험 + 메이플스토리 익검 벨로나 뿌시기"
@@ -2260,6 +2285,108 @@
  },
  "items": [
   {
+   "id": "216538889",
+   "type": "CLIP",
+   "title": "[햇비] 양도끼의 햇비 샤라웃에 햇쿵한 햇비",
+   "streamer_id": "rnskrns",
+   "streamer_nick": "띵띵땅땅땅",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-28 02:01:16",
+   "views": "1",
+   "duration": "1:42",
+   "url": "https://vod.afreecatv.com/player/216538889",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "htvv2i"
+   ],
+   "origin_nick": "햇비",
+   "org_title_no": "",
+   "org_timestamp": "1798390876",
+   "broad_no": "299607127",
+   "b_title": "[햇비] 양도끼의 햇비 샤라웃에 햇쿵한 햇비",
+   "title_history": [],
+   "broad_title": "레드윙즈 술먹방 ^-^",
+   "unedited": false
+  },
+  {
+   "id": "216538847",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 타요에게 이유없는 똥등감 느껴버린 머독 / 양도끼 데뷔방송으로 꺼드럭대는 머독",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-28 02:00:42",
+   "views": "5",
+   "duration": "2:08",
+   "url": "https://vod.afreecatv.com/player/216538847",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "freeter19999"
+   ],
+   "origin_nick": "프리터_",
+   "org_title_no": "",
+   "org_timestamp": "1798390842",
+   "broad_no": "299608853",
+   "b_title": "[레드윙즈 송년회] 타요에게 이유없는 똥등감 느껴버린 머독 / 양도끼 데뷔방송으로 꺼드럭대는 머독",
+   "title_history": [],
+   "broad_title": "8시) 미안하다 고카상사! 레드윙즈 연말 술먹뱅",
+   "unedited": false
+  },
+  {
+   "id": "216538833",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 타요에게 이유없는 똥등감 느껴버린 머독 / 양도끼 데뷔방송으로 꺼드럭대는 머독",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-28 02:00:31",
+   "views": "0",
+   "duration": "2:08",
+   "url": "https://vod.afreecatv.com/player/216538833",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "heeddo0910"
+   ],
+   "origin_nick": "강희또",
+   "org_title_no": "",
+   "org_timestamp": "1798390831",
+   "broad_no": "299607401",
+   "b_title": "[레드윙즈 송년회] 타요에게 이유없는 똥등감 느껴버린 머독 / 양도끼 데뷔방송으로 꺼드럭대는 머독",
+   "title_history": [],
+   "broad_title": "레드윙즈 술먹방!! [머리퍼리]",
+   "unedited": false
+  },
+  {
+   "id": "216538813",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 타요에게 이유없는 똥등감 느껴버린 머독 / 양도끼 데뷔방송으로 꺼드럭대는 머독",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-28 02:00:20",
+   "views": "1",
+   "duration": "2:08",
+   "url": "https://vod.afreecatv.com/player/216538813",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "choiagain"
+   ],
+   "origin_nick": "최또",
+   "org_title_no": "",
+   "org_timestamp": "1798390820",
+   "broad_no": "299612113",
+   "b_title": "[레드윙즈 송년회] 타요에게 이유없는 똥등감 느껴버린 머독 / 양도끼 데뷔방송으로 꺼드럭대는 머독",
+   "title_history": []
+  },
+  {
    "id": "216538803",
    "type": "CLIP",
    "title": "[레드윙즈 송년회] 타요에게 이유없는 똥등감 느껴버린 머독 / 양도끼 데뷔방송으로 꺼드럭대는 머독",
@@ -2267,7 +2394,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-28 02:00:07",
-   "views": "0",
+   "views": "2",
    "duration": "2:08",
    "url": "https://vod.afreecatv.com/player/216538803",
    "keywords": [
@@ -2293,7 +2420,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-28 01:59:49",
-   "views": "0",
+   "views": "4",
    "duration": "2:08",
    "url": "https://vod.afreecatv.com/player/216538779",
    "keywords": [
@@ -2319,7 +2446,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-28 01:59:35",
-   "views": "0",
+   "views": "1",
    "duration": "2:08",
    "url": "https://vod.afreecatv.com/player/216538767",
    "keywords": [
@@ -2345,7 +2472,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-28 01:59:20",
-   "views": "2",
+   "views": "3",
    "duration": "2:08",
    "url": "https://vod.afreecatv.com/player/216538743",
    "keywords": [
@@ -2371,7 +2498,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-28 01:58:54",
-   "views": "0",
+   "views": "6",
    "duration": "2:08",
    "url": "https://vod.afreecatv.com/player/216538707",
    "keywords": [
@@ -2397,7 +2524,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-28 01:55:14",
-   "views": "1",
+   "views": "3",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216538465",
    "keywords": [
@@ -2473,7 +2600,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-28 01:54:46",
-   "views": "1",
+   "views": "2",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216538419",
    "keywords": [
@@ -2551,7 +2678,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-28 01:54:06",
-   "views": "0",
+   "views": "1",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216538373",
    "keywords": [
@@ -2577,7 +2704,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-28 01:53:52",
-   "views": "2",
+   "views": "3",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216538357",
    "keywords": [
@@ -2655,7 +2782,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-28 01:44:46",
-   "views": "2",
+   "views": "3",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216537727",
    "keywords": [
@@ -2679,7 +2806,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-28 01:43:46",
-   "views": "3",
+   "views": "4",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216537667",
    "keywords": [
@@ -2705,7 +2832,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-28 01:43:19",
-   "views": "4",
+   "views": "6",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216537625",
    "keywords": [
@@ -2783,7 +2910,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-28 01:40:50",
-   "views": "11",
+   "views": "14",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216537445",
    "keywords": [
@@ -2911,7 +3038,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-28 00:39:14",
-   "views": "10",
+   "views": "11",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216531669",
    "keywords": [
@@ -3068,7 +3195,7 @@
    "streamer_nick": "뚱냐링배찌",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-28 00:27:23",
-   "views": "14",
+   "views": "15",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216530593",
    "keywords": [
@@ -3326,7 +3453,7 @@
    "streamer_nick": "뚱냐링배찌",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-28 00:09:31",
-   "views": "11",
+   "views": "12",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216528723",
    "keywords": [
@@ -4384,7 +4511,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 22:17:46",
-   "views": "6",
+   "views": "7",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216516525",
    "keywords": [
@@ -4954,7 +5081,7 @@
    "streamer_nick": "뚱냐링배찌",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-27 21:47:28",
-   "views": "14",
+   "views": "15",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216512953",
    "keywords": [
@@ -53495,110 +53622,6 @@
    "b_title": "[단츄] 100개 역팬 이벤트 - 43개 쏴서 1등 탈환 (함장 다음 역팬 언제지..?)",
    "title_history": [],
    "broad_title": "분좋카 / 벤치에서 발롱도르",
-   "unedited": false
-  },
-  {
-   "id": "210175285",
-   "type": "CATCH",
-   "title": "【얼그레】 얼그레)도끼, 우주선 보유중입니다. 함장이라서. 타요)얼그레, 나 진지하게 적는 중이라고. 그레)저도 진지하게 말하고 있어요.",
-   "streamer_id": "zkdhtm777",
-   "streamer_nick": "고려_",
-   "thumbnail": "https://iflv14.sooplive.com/clip/20261018/907/7846e99d-03dd-4645-b2dc-f36f6cecaf2c/21391907_r.jpg",
-   "date": "2026-10-18 21:22:26",
-   "views": "654",
-   "duration": "0:25",
-   "url": "https://vod.afreecatv.com/player/210175285",
-   "keywords": [
-    "함장"
-   ],
-   "origin_ids": [
-    "earlgre0u0"
-   ],
-   "origin_nick": "얼그레",
-   "org_title_no": "210192857",
-   "org_timestamp": "1792326146",
-   "broad_no": "297936905",
-   "b_title": "【얼그레】 얼그레)도끼, 우주선 보유중입니다. 함장이라서. 타요)얼그레, 나 진지하게 적는 중이라고. 그레)저도 진지하게 말하고 있어요.",
-   "title_history": [],
-   "broad_title": "후열",
-   "unedited": false
-  },
-  {
-   "id": "209826781",
-   "type": "CATCH",
-   "title": "[캐치]쇼츠 마무리는 막는 사람 함장ㅡㅡ",
-   "streamer_id": "bbb0123",
-   "streamer_nick": "백팔업업업",
-   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261015_21324191_1_r",
-   "date": "2026-10-15 00:24:52",
-   "views": "28",
-   "duration": "0:25",
-   "url": "https://vod.afreecatv.com/player/209826781",
-   "keywords": [
-    "함장"
-   ],
-   "origin_ids": [
-    "bbb0123"
-   ],
-   "origin_nick": "백팔업업업",
-   "org_title_no": "209778181",
-   "org_timestamp": "1791991492",
-   "broad_no": "297830959",
-   "b_title": "[캐치]쇼츠 마무리는 막는 사람 함장ㅡㅡ",
-   "title_history": [],
-   "broad_title": "1014  1차 스나",
-   "unedited": false
-  },
-  {
-   "id": "209437859",
-   "type": "CATCH",
-   "title": "[캐치] 함장군",
-   "streamer_id": "k11dkxl",
-   "streamer_nick": "함밀크",
-   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261010_21244765_1_r",
-   "date": "2026-10-10 20:45:11",
-   "views": "11",
-   "duration": "1:00",
-   "url": "https://vod.afreecatv.com/player/209437859",
-   "keywords": [
-    "함장"
-   ],
-   "origin_ids": [
-    "rox0x0x"
-   ],
-   "origin_nick": "함지아♥",
-   "org_title_no": "209381793",
-   "org_timestamp": "1791632711",
-   "broad_no": "297720071",
-   "b_title": "[캐치] 함장군",
-   "title_history": [],
-   "broad_title": "[광우상사] 미도 ♥ 아이 ♥ 밥전쟁 !!!!",
-   "unedited": false
-  },
-  {
-   "id": "208353999",
-   "type": "CLIP",
-   "title": "[타요] 단호한 야구 철학과 함장에게 관심없다는 타요",
-   "streamer_id": "bug1839",
-   "streamer_nick": "AfterHours",
-   "thumbnail": "https://iflv14.sooplive.com/clip/20260928/509/c0ebf391-c00d-4630-a47e-83d4b3cf7fbe/43472509_r.jpg",
-   "date": "2026-09-28 23:03:27",
-   "views": "166",
-   "duration": "2:20",
-   "url": "https://vod.afreecatv.com/player/208353999",
-   "keywords": [
-    "함장"
-   ],
-   "origin_ids": [
-    "b13246"
-   ],
-   "origin_nick": "타요~",
-   "org_title_no": "208372927",
-   "org_timestamp": "1790604207",
-   "broad_no": "297450365",
-   "b_title": "[타요] 단호한 야구 철학과 함장에게 관심없다는 타요",
-   "title_history": [],
-   "broad_title": "타요 서바이벌로그 좀비생존로그라이크 60초같은 죽으면 첨부터하는 좀비게임",
    "unedited": false
   }
  ]
