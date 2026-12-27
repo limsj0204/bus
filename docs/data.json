@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27 21:15",
+ "updated_at": "2026-12-27 21:20",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-27 21:13:19",
+   "newest": "2026-12-27 21:18:31",
    "backfill_days": 7,
    "last_rescan": "2026-12-27 21:00:47"
   },
@@ -18,7 +18,7 @@
    "last_rescan": "2026-12-27 21:00:47"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-27 21:11:33",
+   "newest": "2026-12-27 21:18:30",
    "backfill_days": 7,
    "last_rescan": "2026-12-27 21:00:47"
   },
@@ -2109,7 +2109,7 @@
     "블루점프 엉망진창 미니 콘서트",
     "진짜 술 먹으면서 하는 얀데레 벅샷 게임 [50/500 룰렛 1225 확정]"
    ],
-   "checked": "2026-12-27 20:50:25"
+   "checked": "2026-12-27 21:20:32"
   },
   "299556149": {
    "titles": [
@@ -2170,9 +2170,10 @@
   "299604045": {
    "titles": [
     "산타렐리 대기방 D-1",
-    "이삭 눙순채"
+    "이삭 눙순채",
+    "쇼츠 그게임"
    ],
-   "checked": "2026-12-27 20:45:25"
+   "checked": "2026-12-27 21:20:32"
   },
   "299601477": {
    "titles": [
@@ -2198,7 +2199,7 @@
    "titles": [
     "[머독] 8시) 레드윙즈 연말 술먹방"
    ],
-   "checked": "2026-12-27 21:15:24"
+   "checked": "2026-12-27 21:20:32"
   },
   "299608853": {
    "titles": [
@@ -2233,6 +2234,32 @@
  },
  "items": [
   {
+   "id": "216509643",
+   "type": "CLIP",
+   "title": "결국 면허 따버린 양도끼님/ 2종 면허 머독 ㅋㅋㅋㅋㅋ",
+   "streamer_id": "nbazzi1245",
+   "streamer_nick": "뚱냐링배찌",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
+   "date": "2026-12-27 21:18:31",
+   "views": "0",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/216509643",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "spbabobj"
+   ],
+   "origin_nick": "머독",
+   "org_title_no": "",
+   "org_timestamp": "1798373911",
+   "broad_no": "299607793",
+   "b_title": "결국 면허 따버린 양도끼님/ 2종 면허 머독 ㅋㅋㅋㅋㅋ",
+   "title_history": [],
+   "broad_title": "[머독] 8시) 레드윙즈 연말 술먹방",
+   "unedited": false
+  },
+  {
    "id": "216509091",
    "type": "CLIP",
    "title": "[레드윙즈 송년회] 하체 부실 머독 / 머독에게 올해 재밌는 컨텐츠가 뭐였냐는 민결희와 저격하는 양도끼ㅋㅋㅋ",
@@ -2240,7 +2267,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 21:13:19",
-   "views": "0",
+   "views": "1",
    "duration": "2:27",
    "url": "https://vod.afreecatv.com/player/216509091",
    "keywords": [
@@ -2370,7 +2397,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 21:11:57",
-   "views": "1",
+   "views": "2",
    "duration": "2:27",
    "url": "https://vod.afreecatv.com/player/216508887",
    "keywords": [
@@ -2422,7 +2449,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-27 21:10:32",
-   "views": "2",
+   "views": "4",
    "duration": "2:27",
    "url": "https://vod.afreecatv.com/player/216508751",
    "keywords": [
@@ -2448,7 +2475,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 21:01:58",
-   "views": "6",
+   "views": "7",
    "duration": "1:38",
    "url": "https://vod.afreecatv.com/player/216507655",
    "keywords": [
@@ -2474,7 +2501,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 21:01:51",
-   "views": "2",
+   "views": "3",
    "duration": "1:40",
    "url": "https://vod.afreecatv.com/player/216507625",
    "keywords": [
@@ -2838,7 +2865,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 20:49:04",
-   "views": "1",
+   "views": "2",
    "duration": "2:38",
    "url": "https://vod.afreecatv.com/player/216506181",
    "keywords": [
@@ -3332,7 +3359,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261227/427/a6607896-06c5-4307-b185-ab217247602c/22603427_r.jpg",
    "date": "2026-12-27 19:44:39",
-   "views": "18",
+   "views": "19",
    "duration": "0:48",
    "url": "https://vod.afreecatv.com/player/216499487",
    "keywords": [
@@ -3399,7 +3426,7 @@
    "broad_no": "299604045",
    "b_title": "눙지x도끼 술배틀 심판 봐준다는 금자 눙지 반응 / \"지면 로니하고..\"",
    "title_history": [],
-   "broad_title": "이삭 눙순채",
+   "broad_title": "쇼츠 그게임",
    "unedited": false
   },
   {
@@ -3644,7 +3671,7 @@
    "streamer_nick": "천사레이",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261226_22577791_1_r",
    "date": "2026-12-26 13:05:14",
-   "views": "4",
+   "views": "5",
    "duration": "0:55",
    "url": "https://vod.afreecatv.com/player/216372753",
    "keywords": [
