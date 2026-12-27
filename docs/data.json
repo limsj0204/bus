@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28 00:35",
+ "updated_at": "2026-12-28 00:40",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-28 00:32:20",
+   "newest": "2026-12-28 00:39:47",
    "backfill_days": 7,
    "last_rescan": "2026-12-28 00:00:47"
   },
@@ -18,12 +18,12 @@
    "last_rescan": "2026-12-28 00:00:47"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-28 00:32:20",
+   "newest": "2026-12-28 00:38:31",
    "backfill_days": 7,
    "last_rescan": "2026-12-28 00:00:47"
   },
   "단코한끼|CATCH": {
-   "newest": "2026-12-27 23:48:49",
+   "newest": "2026-12-28 00:36:18",
    "backfill_days": 7,
    "last_rescan": "2026-12-28 00:00:47"
   },
@@ -2188,20 +2188,20 @@
    "titles": [
     "8시) 레드윙즈 연말 모임 술 먹방"
    ],
-   "checked": "2026-12-28 00:20:22"
+   "checked": "2026-12-28 00:40:23"
   },
   "299607401": {
    "titles": [
     "눈이 오자나 [머리퍼리]",
     "레드윙즈 술먹방!! [머리퍼리]"
    ],
-   "checked": "2026-12-28 00:25:37"
+   "checked": "2026-12-28 00:40:23"
   },
   "299607793": {
    "titles": [
     "[머독] 8시) 레드윙즈 연말 술먹방"
    ],
-   "checked": "2026-12-28 00:30:27"
+   "checked": "2026-12-28 00:40:23"
   },
   "299608853": {
    "titles": [
@@ -2213,32 +2213,238 @@
    "titles": [
     "레드윙즈 술먹방 ^-^"
    ],
-   "checked": "2026-12-28 00:25:37"
+   "checked": "2026-12-28 00:40:23"
   },
   "299605627": {
    "titles": [
     "레드윙즈 송별회 술먹방"
    ],
-   "checked": "2026-12-28 00:25:37"
+   "checked": "2026-12-28 00:40:23"
   },
   "299607491": {
    "titles": [
     "8시 레윙 합방"
    ],
-   "checked": "2026-12-28 00:20:22"
+   "checked": "2026-12-28 00:40:23"
   },
   "299606311": {
    "titles": [
     "레드윙즈 송년회!💙[술먹방!💙]"
    ],
-   "checked": "2026-12-28 00:20:22"
+   "checked": "2026-12-28 00:40:23"
   },
   "299612113": {
    "titles": [],
-   "checked": "2026-12-28 00:35:20"
+   "checked": "2026-12-28 00:40:23"
   }
  },
  "items": [
+  {
+   "id": "216531735",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 올해를 돌아보는 레드윙즈 - 외로운 양도끼 / 파인다이닝 가고싶었던 민결희 - 예약 데이트 요청하는 머독 / 나쁘지 않았다는 프리터",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-28 00:39:47",
+   "views": "0",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/216531735",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "heeddo0910"
+   ],
+   "origin_nick": "강희또",
+   "org_title_no": "",
+   "org_timestamp": "1798385987",
+   "broad_no": "299607401",
+   "b_title": "[레드윙즈 송년회] 올해를 돌아보는 레드윙즈 - 외로운 양도끼 / 파인다이닝 가고싶었던 민결희 - 예약 데이트 요청하는 머독 / 나쁘지 않았다는 프리터",
+   "title_history": [],
+   "broad_title": "레드윙즈 술먹방!! [머리퍼리]",
+   "unedited": false
+  },
+  {
+   "id": "216531703",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 올해를 돌아보는 레드윙즈 - 외로운 양도끼 / 파인다이닝 가고싶었던 민결희 - 예약 데이트 요청하는 머독 / 나쁘지 않았다는 프리터",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-28 00:39:34",
+   "views": "0",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/216531703",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "choiagain"
+   ],
+   "origin_nick": "최또",
+   "org_title_no": "",
+   "org_timestamp": "1798385974",
+   "broad_no": "299612113",
+   "b_title": "[레드윙즈 송년회] 올해를 돌아보는 레드윙즈 - 외로운 양도끼 / 파인다이닝 가고싶었던 민결희 - 예약 데이트 요청하는 머독 / 나쁘지 않았다는 프리터",
+   "title_history": []
+  },
+  {
+   "id": "216531687",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 올해를 돌아보는 레드윙즈 - 외로운 양도끼 / 파인다이닝 가고싶었던 민결희 - 예약 데이트 요청하는 머독 / 나쁘지 않았다는 프리터",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-28 00:39:23",
+   "views": "0",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/216531687",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "htvv2i"
+   ],
+   "origin_nick": "햇비",
+   "org_title_no": "",
+   "org_timestamp": "1798385963",
+   "broad_no": "299607127",
+   "b_title": "[레드윙즈 송년회] 올해를 돌아보는 레드윙즈 - 외로운 양도끼 / 파인다이닝 가고싶었던 민결희 - 예약 데이트 요청하는 머독 / 나쁘지 않았다는 프리터",
+   "title_history": [],
+   "broad_title": "레드윙즈 술먹방 ^-^",
+   "unedited": false
+  },
+  {
+   "id": "216531669",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 올해를 돌아보는 레드윙즈 - 외로운 양도끼 / 파인다이닝 가고싶었던 민결희 - 예약 데이트 요청하는 머독 / 나쁘지 않았다는 프리터",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-28 00:39:14",
+   "views": "0",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/216531669",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "mingyeolhee"
+   ],
+   "origin_nick": "민결희",
+   "org_title_no": "",
+   "org_timestamp": "1798385954",
+   "broad_no": "299605627",
+   "b_title": "[레드윙즈 송년회] 올해를 돌아보는 레드윙즈 - 외로운 양도끼 / 파인다이닝 가고싶었던 민결희 - 예약 데이트 요청하는 머독 / 나쁘지 않았다는 프리터",
+   "title_history": [],
+   "broad_title": "레드윙즈 송별회 술먹방",
+   "unedited": false
+  },
+  {
+   "id": "216531657",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 올해를 돌아보는 레드윙즈 - 외로운 양도끼 / 파인다이닝 가고싶었던 민결희 - 예약 데이트 요청하는 머독 / 나쁘지 않았다는 프리터",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-28 00:38:59",
+   "views": "0",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/216531657",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "insome0319"
+   ],
+   "origin_nick": "따린",
+   "org_title_no": "",
+   "org_timestamp": "1798385939",
+   "broad_no": "299607491",
+   "b_title": "[레드윙즈 송년회] 올해를 돌아보는 레드윙즈 - 외로운 양도끼 / 파인다이닝 가고싶었던 민결희 - 예약 데이트 요청하는 머독 / 나쁘지 않았다는 프리터",
+   "title_history": [],
+   "broad_title": "8시 레윙 합방",
+   "unedited": false
+  },
+  {
+   "id": "216531639",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 올해를 돌아보는 레드윙즈 - 외로운 양도끼 / 파인다이닝 가고싶었던 민결희 - 예약 데이트 요청하는 머독 / 나쁘지 않았다는 프리터",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-28 00:38:49",
+   "views": "0",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/216531639",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "hobal115end"
+   ],
+   "origin_nick": "호발",
+   "org_title_no": "",
+   "org_timestamp": "1798385929",
+   "broad_no": "299605479",
+   "b_title": "[레드윙즈 송년회] 올해를 돌아보는 레드윙즈 - 외로운 양도끼 / 파인다이닝 가고싶었던 민결희 - 예약 데이트 요청하는 머독 / 나쁘지 않았다는 프리터",
+   "title_history": [],
+   "broad_title": "8시) 레드윙즈 연말 모임 술 먹방",
+   "unedited": false
+  },
+  {
+   "id": "216531597",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 올해를 돌아보는 레드윙즈 - 외로운 양도끼 / 파인다이닝 가고싶었던 민결희 - 예약 데이트 요청하는 머독 / 나쁘지 않았다는 프리터",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
+   "date": "2026-12-28 00:38:22",
+   "views": "0",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/216531597",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "spbabobj"
+   ],
+   "origin_nick": "머독",
+   "org_title_no": "",
+   "org_timestamp": "1798385902",
+   "broad_no": "299607793",
+   "b_title": "[레드윙즈 송년회] 올해를 돌아보는 레드윙즈 - 외로운 양도끼 / 파인다이닝 가고싶었던 민결희 - 예약 데이트 요청하는 머독 / 나쁘지 않았다는 프리터",
+   "title_history": [],
+   "broad_title": "[머독] 8시) 레드윙즈 연말 술먹방",
+   "unedited": false
+  },
+  {
+   "id": "216531581",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 올해를 돌아보는 레드윙즈 - 외로운 양도끼 / 파인다이닝 가고싶었던 민결희 - 예약 데이트 요청하는 머독 / 나쁘지 않았다는 프리터",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-28 00:38:12",
+   "views": "3",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/216531581",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "alice427"
+   ],
+   "origin_nick": "미르_MIR",
+   "org_title_no": "",
+   "org_timestamp": "1798385892",
+   "broad_no": "299606311",
+   "b_title": "[레드윙즈 송년회] 올해를 돌아보는 레드윙즈 - 외로운 양도끼 / 파인다이닝 가고싶었던 민결희 - 예약 데이트 요청하는 머독 / 나쁘지 않았다는 프리터",
+   "title_history": [],
+   "broad_title": "레드윙즈 송년회!💙[술먹방!💙]",
+   "unedited": false
+  },
   {
    "id": "216530617",
    "type": "CLIP",
@@ -2247,7 +2453,7 @@
    "streamer_nick": "소세지빵사와",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-28 00:27:43",
-   "views": "9",
+   "views": "13",
    "duration": "1:24",
    "url": "https://vod.afreecatv.com/player/216530617",
    "keywords": [
@@ -2274,7 +2480,7 @@
    "streamer_nick": "뚱냐링배찌",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-28 00:27:23",
-   "views": "1",
+   "views": "3",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216530593",
    "keywords": [
@@ -2300,7 +2506,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-28 00:20:53",
-   "views": "6",
+   "views": "7",
    "duration": "1:24",
    "url": "https://vod.afreecatv.com/player/216529907",
    "keywords": [
@@ -2376,7 +2582,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-28 00:20:12",
-   "views": "3",
+   "views": "4",
    "duration": "1:24",
    "url": "https://vod.afreecatv.com/player/216529831",
    "keywords": [
@@ -2506,7 +2712,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-28 00:18:31",
-   "views": "6",
+   "views": "7",
    "duration": "1:24",
    "url": "https://vod.afreecatv.com/player/216529673",
    "keywords": [
@@ -2532,7 +2738,7 @@
    "streamer_nick": "뚱냐링배찌",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-28 00:09:31",
-   "views": "8",
+   "views": "9",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216528723",
    "keywords": [
@@ -2558,7 +2764,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-28 00:07:40",
-   "views": "4",
+   "views": "5",
    "duration": "2:33",
    "url": "https://vod.afreecatv.com/player/216528485",
    "keywords": [
@@ -2584,7 +2790,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-28 00:07:26",
-   "views": "3",
+   "views": "4",
    "duration": "2:33",
    "url": "https://vod.afreecatv.com/player/216528449",
    "keywords": [
@@ -3048,7 +3254,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 23:49:05",
-   "views": "2",
+   "views": "3",
    "duration": "4:37",
    "url": "https://vod.afreecatv.com/player/216526399",
    "keywords": [
@@ -3098,7 +3304,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 23:48:41",
-   "views": "7",
+   "views": "8",
    "duration": "4:37",
    "url": "https://vod.afreecatv.com/player/216526347",
    "keywords": [
@@ -3280,7 +3486,7 @@
    "streamer_nick": "뚱냐링배찌",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-27 23:41:05",
-   "views": "12",
+   "views": "13",
    "duration": "4:26",
    "url": "https://vod.afreecatv.com/player/216525597",
    "keywords": [
@@ -3306,7 +3512,7 @@
    "streamer_nick": "감성꼬마._.",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 22:46:01",
-   "views": "29",
+   "views": "30",
    "duration": "1:21",
    "url": "https://vod.afreecatv.com/player/216519591",
    "keywords": [
@@ -3332,7 +3538,7 @@
    "streamer_nick": "뚱냐링배찌",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-27 22:26:29",
-   "views": "21",
+   "views": "22",
    "duration": "3:28",
    "url": "https://vod.afreecatv.com/player/216517485",
    "keywords": [
@@ -3384,7 +3590,7 @@
    "streamer_nick": "토토이끼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 22:24:13",
-   "views": "7",
+   "views": "8",
    "duration": "0:39",
    "url": "https://vod.afreecatv.com/player/216517261",
    "keywords": [
@@ -53375,184 +53581,6 @@
    "b_title": "[클립]#결하 오늘 결따돆 모임스",
    "title_history": [],
    "broad_title": "#결하 오늘 결따돆 보스돌이 + 후닝님에게 악세상담받기",
-   "unedited": false
-  },
-  {
-   "id": "203932989",
-   "type": "CLIP",
-   "title": "[클립]결돆엶곰밤  RUDE - 밍턴님 반응",
-   "streamer_id": "yurichang2",
-   "streamer_nick": "유리창이",
-   "thumbnail": "https://iflv14.sooplive.com/clip/20260810/959/2a607d3e-b0b3-4616-b32d-e4b0fc3c3607/42291959_r.jpg",
-   "date": "2026-08-10 19:55:59",
-   "views": "55",
-   "duration": "5:00",
-   "url": "https://vod.afreecatv.com/player/203932989",
-   "keywords": [
-    "돆"
-   ],
-   "origin_ids": [
-    "mingturn97"
-   ],
-   "origin_nick": "밍턴_",
-   "org_title_no": "203934163",
-   "org_timestamp": "1786359359",
-   "broad_no": "296254127",
-   "b_title": "[클립]결돆엶곰밤  RUDE - 밍턴님 반응",
-   "title_history": [],
-   "broad_title": "8시) 나히아 같이보기",
-   "unedited": false
-  },
-  {
-   "id": "203931933",
-   "type": "CLIP",
-   "title": "[클립]RUDE!(하츠투하츠) 커버곡 / 마이곰이(w.결돆엶밤) 2회차 반응",
-   "streamer_id": "chastity40",
-   "streamer_nick": "민트파이_",
-   "thumbnail": "https://iflv14.sooplive.com/clip/20260810/659/f00273cd-32b5-4ad6-9343-80db909d5ce3/42291659_r.jpg",
-   "date": "2026-08-10 19:45:39",
-   "views": "53",
-   "duration": "3:35",
-   "url": "https://vod.afreecatv.com/player/203931933",
-   "keywords": [
-    "돆"
-   ],
-   "origin_ids": [
-    "mygomiee"
-   ],
-   "origin_nick": "마이곰이",
-   "org_title_no": "203959625",
-   "org_timestamp": "1786358739",
-   "broad_no": "296252837",
-   "b_title": "[클립]RUDE!(하츠투하츠) 커버곡 / 마이곰이(w.결돆엶밤) 2회차 반응",
-   "title_history": [],
-   "broad_title": "7시) ???? 커버곡 공개 ",
-   "unedited": false
-  },
-  {
-   "id": "203926991",
-   "type": "CATCH",
-   "title": "[캐치]1부) new 숲 버츄얼 이상형 월드컵 2부) 결돆엶곰밤 커버곡 공개와 빅워크 [이브닛]",
-   "streamer_id": "ikm0911",
-   "streamer_nick": "jlkll",
-   "thumbnail": "https://iflv14.sooplive.com/clip/20260810/265/f4afc477-760b-4ee6-b649-bc47d4342b6c/20153265_r.jpg",
-   "date": "2026-08-10 18:54:38",
-   "views": "481",
-   "duration": "0:17",
-   "url": "https://vod.afreecatv.com/player/203926991",
-   "keywords": [
-    "돆"
-   ],
-   "origin_ids": [
-    "kaksjak0730"
-   ],
-   "origin_nick": "한결___",
-   "org_title_no": "203951763",
-   "org_timestamp": "1786355678",
-   "broad_no": "296250573",
-   "b_title": "[캐치]1부) new 숲 버츄얼 이상형 월드컵 2부) 결돆엶곰밤 커버곡 공개와 빅워크 [이브닛]",
-   "title_history": [],
-   "broad_title": "2부) 결돆엶곰밤 커버곡 공개와 빅워크 [이브닛] ",
-   "unedited": false
-  },
-  {
-   "id": "203047639",
-   "type": "CATCH",
-   "title": "[캐치]릴파님 공포게임 또 시킬려고하는 타결돆",
-   "streamer_id": "doght",
-   "streamer_nick": "잔잔벼리♬",
-   "thumbnail": "https://iflv14.sooplive.com/clip/20260801/029/9a39cbcb-e7a1-4b5e-8b19-8203b7e48ed3/19975029_r.jpg",
-   "date": "2026-08-01 03:16:34",
-   "views": "382",
-   "duration": "0:30",
-   "url": "https://vod.afreecatv.com/player/203047639",
-   "keywords": [
-    "돆"
-   ],
-   "origin_ids": [
-    "lilpa0309"
-   ],
-   "origin_nick": "릴파♬",
-   "org_title_no": "203047899",
-   "org_timestamp": "1785521794",
-   "broad_no": "295995567",
-   "b_title": "[캐치]릴파님 공포게임 또 시킬려고하는 타결돆",
-   "title_history": [],
-   "unedited": false
-  },
-  {
-   "id": "201292387",
-   "type": "CATCH",
-   "title": "[캐치]미 머 돆 : 헤로롱~",
-   "streamer_id": "wjdalsdud02",
-   "streamer_nick": "일로진",
-   "thumbnail": "https://iflv14.sooplive.com/clip/20260712/869/797aa56c-6df7-4edd-853f-0a56a823d1a3/19617869_r.jpg",
-   "date": "2026-07-12 22:02:05",
-   "views": "44",
-   "duration": "0:30",
-   "url": "https://vod.afreecatv.com/player/201292387",
-   "keywords": [
-    "돆"
-   ],
-   "origin_ids": [
-    "alice427"
-   ],
-   "origin_nick": "미르_MIR",
-   "org_title_no": "201331055",
-   "org_timestamp": "1783861325",
-   "broad_no": "295521243",
-   "b_title": "[캐치]미 머 돆 : 헤로롱~",
-   "title_history": [],
-   "unedited": false
-  },
-  {
-   "id": "199510623",
-   "type": "CATCH",
-   "title": "[캐치]믿고 있었습니다 돆머니",
-   "streamer_id": "rachaaa02",
-   "streamer_nick": "참새였던둘기",
-   "thumbnail": "https://iflv14.sooplive.com/clip/20260624/223/7636e5de-a871-4ef1-8690-e1f4facf9230/19262223_r.jpg",
-   "date": "2026-06-24 00:34:39",
-   "views": "634",
-   "duration": "0:49",
-   "url": "https://vod.afreecatv.com/player/199510623",
-   "keywords": [
-    "돆"
-   ],
-   "origin_ids": [
-    "collet11"
-   ],
-   "origin_nick": "코렛트",
-   "org_title_no": "199521107",
-   "org_timestamp": "1782228879",
-   "broad_no": "295055293",
-   "b_title": "[캐치]믿고 있었습니다 돆머니",
-   "title_history": [],
-   "unedited": false
-  },
-  {
-   "id": "192000729",
-   "type": "CATCH",
-   "title": "[캐치]\"또 데뷔하는 양돆함장(양도끼)\"/제갈금자\"애 너무 느려 진짜로... 아... 제발 그만해~\"반응",
-   "streamer_id": "mingdwich",
-   "streamer_nick": "밍드위치",
-   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20260407_17780837_1_r",
-   "date": "2026-04-07 01:52:18",
-   "views": "393",
-   "duration": "0:57",
-   "url": "https://vod.afreecatv.com/player/192000729",
-   "keywords": [
-    "돆"
-   ],
-   "origin_ids": [
-    "dlsn9911"
-   ],
-   "origin_nick": "제갈금자",
-   "org_title_no": "191990157",
-   "org_timestamp": "1775494338",
-   "broad_no": "293000689",
-   "b_title": "[캐치]\"또 데뷔하는 양돆함장(양도끼)\"/제갈금자\"애 너무 느려 진짜로... 아... 제발 그만해~\"반응",
-   "title_history": [],
    "unedited": false
   }
  ]
