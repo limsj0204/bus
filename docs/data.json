@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28 07:50",
+ "updated_at": "2026-12-28 07:55",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -13,7 +13,7 @@
    "last_rescan": "2026-12-28 06:00:32"
   },
   "도끼|CATCH": {
-   "newest": "2026-12-28 03:28:05",
+   "newest": "2026-12-28 07:51:46",
    "backfill_days": 7,
    "last_rescan": "2026-12-28 06:00:32"
   },
@@ -114,9 +114,10 @@
     "양도끼님한테 메소로 방셀 사는 강만식",
     "[만이봤] 배그에서 박준수 뭐하냐고! 하는 양도끼님 보는 강만식 반응",
     "[만이봤] 양도끼x박사장 보는 강만식: 도끼님 이렇게 (말) 들어본 적은 없는거 같은데? 많이 친해서 그런가본데 형들",
-    "[만이봤] 맹든링때 양도끼님의 뒤질래? 보는 강만식 반응"
+    "[만이봤] 맹든링때 양도끼님의 뒤질래? 보는 강만식 반응",
+    "[금이봤] 메소로 타요방셀 사는 강만식 보는 제갈금자 반응(feat.양도끼)"
    ],
-   "checked": "2026-12-25 16:55:19"
+   "checked": "2026-12-28 07:55:20"
   },
   "298134123": "악몽을 치료해줄 사람 어디없나",
   "298146241": "블루점프 인보키어 합방",
@@ -2234,7 +2235,7 @@
     "8시) 레드윙즈 연말 모임 술 먹방",
     "레드윙즈 연말 송년회 술 먹방"
    ],
-   "checked": "2026-12-28 07:20:42"
+   "checked": "2026-12-28 07:55:20"
   },
   "299607401": {
    "titles": [
@@ -2255,13 +2256,13 @@
     "8시) 레드윙즈 연말 술먹뱅",
     "레드윙즈 송년회 감사합니다"
    ],
-   "checked": "2026-12-28 07:20:42"
+   "checked": "2026-12-28 07:55:20"
   },
   "299607127": {
    "titles": [
     "레드윙즈 술먹방 ^-^"
    ],
-   "checked": "2026-12-28 07:20:42"
+   "checked": "2026-12-28 07:55:20"
   },
   "299605627": {
    "titles": [
@@ -2269,14 +2270,14 @@
     "술먹방 재미가있었다",
     "레드윙즈 송년회 술먹방 ㅋㅋ"
    ],
-   "checked": "2026-12-28 07:20:42"
+   "checked": "2026-12-28 07:55:20"
   },
   "299607491": {
    "titles": [
     "8시 레윙 합방",
     "레윙 송년회 재밌었읍니당"
    ],
-   "checked": "2026-12-28 07:20:42"
+   "checked": "2026-12-28 07:55:20"
   },
   "299606311": {
    "titles": [
@@ -2288,10 +2289,36 @@
    "titles": [
     "레즈윙즈 송년회"
    ],
-   "checked": "2026-12-28 07:20:42"
+   "checked": "2026-12-28 07:55:20"
   }
  },
  "items": [
+  {
+   "id": "216552449",
+   "type": "CATCH",
+   "title": "[금이봤] 메소로 타요방셀 사는 강만식 보는 제갈금자 반응(feat. 양도끼)",
+   "streamer_id": "denope",
+   "streamer_nick": "드높이denope",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261228_22613361_1_r",
+   "date": "2026-12-28 07:51:46",
+   "views": "0",
+   "duration": "1:00",
+   "url": "https://vod.afreecatv.com/player/216552449",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "dlsn9911"
+   ],
+   "origin_nick": "제갈금자",
+   "org_title_no": "216379809",
+   "org_timestamp": "1798411906",
+   "broad_no": "0",
+   "b_title": "[금이봤] 메소로 타요방셀 사는 강만식 보는 제갈금자 반응(feat. 양도끼)",
+   "title_history": [],
+   "broad_title": "[금이봤] 메소로 타요방셀 사는 강만식 보는 제갈금자 반응(feat.양도끼)",
+   "unedited": false
+  },
   {
    "id": "216544547",
    "type": "CATCH",
@@ -2326,7 +2353,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-28 02:47:24",
-   "views": "86",
+   "views": "87",
    "duration": "2:52",
    "url": "https://vod.afreecatv.com/player/216542217",
    "keywords": [
@@ -2898,7 +2925,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-28 02:09:54",
-   "views": "8",
+   "views": "9",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216539589",
    "keywords": [
@@ -3080,7 +3107,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-28 02:00:20",
-   "views": "16",
+   "views": "17",
    "duration": "2:08",
    "url": "https://vod.afreecatv.com/player/216538813",
    "keywords": [
@@ -3106,7 +3133,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-28 02:00:07",
-   "views": "28",
+   "views": "29",
    "duration": "2:08",
    "url": "https://vod.afreecatv.com/player/216538803",
    "keywords": [
@@ -5109,7 +5136,7 @@
    "streamer_nick": "뚱냐링배찌",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-27 22:21:27",
-   "views": "86",
+   "views": "88",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216516949",
    "keywords": [
@@ -5161,7 +5188,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 22:18:25",
-   "views": "8",
+   "views": "9",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216516617",
    "keywords": [
@@ -5213,7 +5240,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 22:17:59",
-   "views": "20",
+   "views": "21",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216516549",
    "keywords": [
@@ -5863,7 +5890,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 21:38:23",
-   "views": "65",
+   "views": "67",
    "duration": "0:50",
    "url": "https://vod.afreecatv.com/player/216511853",
    "keywords": [
@@ -5889,7 +5916,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 21:38:04",
-   "views": "36",
+   "views": "37",
    "duration": "0:51",
    "url": "https://vod.afreecatv.com/player/216511811",
    "keywords": [
@@ -5993,7 +6020,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 21:36:38",
-   "views": "74",
+   "views": "75",
    "duration": "0:50",
    "url": "https://vod.afreecatv.com/player/216511611",
    "keywords": [
@@ -53786,25 +53813,6 @@
    "views": "67",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/210609265",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "gosegu2"
-   ],
-   "origin_nick": "고세구!"
-  },
-  {
-   "id": "210609065",
-   "type": "CLIP",
-   "title": "[클립]SBO 2일차 2경기 1회초 달타 삼구삼진 잡는 양도끼 / 중계시점 반응",
-   "streamer_id": "chastity40",
-   "streamer_nick": "민트파이_",
-   "thumbnail": "https://iflv14.sooplive.com/clip/20261023/785/7cdb2ac9-2324-4844-bd92-90c688e53114/44073785_r.jpg",
-   "date": "2026-10-23 21:43:19",
-   "views": "60",
-   "duration": "1:05",
-   "url": "https://vod.afreecatv.com/player/210609065",
    "keywords": [
     "도끼"
    ],
