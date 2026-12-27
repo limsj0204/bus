@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27 22:05",
+ "updated_at": "2026-12-27 22:10",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-27 21:59:15",
+   "newest": "2026-12-27 22:08:07",
    "backfill_days": 7,
    "last_rescan": "2026-12-27 21:00:47"
   },
@@ -18,7 +18,7 @@
    "last_rescan": "2026-12-27 21:00:47"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-27 21:59:15",
+   "newest": "2026-12-27 22:07:03",
    "backfill_days": 7,
    "last_rescan": "2026-12-27 21:00:47"
   },
@@ -2187,53 +2187,261 @@
    "titles": [
     "8시) 레드윙즈 연말 모임 술 먹방"
    ],
-   "checked": "2026-12-27 21:40:25"
+   "checked": "2026-12-27 22:10:26"
   },
   "299607401": {
    "titles": [
     "눈이 오자나 [머리퍼리]",
     "레드윙즈 술먹방!! [머리퍼리]"
    ],
-   "checked": "2026-12-27 21:40:25"
+   "checked": "2026-12-27 22:10:26"
   },
   "299607793": {
    "titles": [
     "[머독] 8시) 레드윙즈 연말 술먹방"
    ],
-   "checked": "2026-12-27 21:50:27"
+   "checked": "2026-12-27 22:10:26"
   },
   "299608853": {
    "titles": [
     "8시) 미안하다 고카상사! 레드윙즈 연말 술먹뱅"
    ],
-   "checked": "2026-12-27 21:40:25"
+   "checked": "2026-12-27 22:10:26"
   },
   "299607127": {
    "titles": [
     "레드윙즈 술먹방 ^-^"
    ],
-   "checked": "2026-12-27 21:40:25"
+   "checked": "2026-12-27 22:10:26"
   },
   "299605627": {
    "titles": [
     "레드윙즈 송별회 술먹방"
    ],
-   "checked": "2026-12-27 21:40:25"
+   "checked": "2026-12-27 22:10:26"
   },
   "299607491": {
    "titles": [
     "8시 레윙 합방"
    ],
-   "checked": "2026-12-27 21:40:25"
+   "checked": "2026-12-27 22:10:26"
   },
   "299606311": {
    "titles": [
     "레드윙즈 송년회!💙[술먹방!💙]"
    ],
-   "checked": "2026-12-27 21:40:25"
+   "checked": "2026-12-27 22:10:26"
   }
  },
  "items": [
+  {
+   "id": "216515405",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 양도끼, 민결희에게 레드윙즈 사랑이 식었냐고 갈굼당하는 머독ㅋㅋㅋㅋ / 따린 : 우리 레드윙즈, 그냥 레투다에요? / 미르 : 나는 노노미르야 (w.디아블로스)",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-27 22:08:07",
+   "views": "2",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/216515405",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "freeter19999"
+   ],
+   "origin_nick": "프리터_",
+   "org_title_no": "",
+   "org_timestamp": "1798376887",
+   "broad_no": "299608853",
+   "b_title": "[레드윙즈 송년회] 양도끼, 민결희에게 레드윙즈 사랑이 식었냐고 갈굼당하는 머독ㅋㅋㅋㅋ / 따린 : 우리 레드윙즈, 그냥 레투다에요? / 미르 : 나는 노노미르야 (w.디아블로스)",
+   "title_history": [],
+   "broad_title": "8시) 미안하다 고카상사! 레드윙즈 연말 술먹뱅",
+   "unedited": false
+  },
+  {
+   "id": "216515379",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 양도끼, 민결희에게 레드윙즈 사랑이 식었냐고 갈굼당하는 머독ㅋㅋㅋㅋ / 따린 : 우리 레드윙즈, 그냥 레투다에요? / 미르 : 나는 노노미르야 (w.디아블로스)",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-27 22:07:58",
+   "views": "0",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/216515379",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "heeddo0910"
+   ],
+   "origin_nick": "강희또",
+   "org_title_no": "",
+   "org_timestamp": "1798376878",
+   "broad_no": "299607401",
+   "b_title": "[레드윙즈 송년회] 양도끼, 민결희에게 레드윙즈 사랑이 식었냐고 갈굼당하는 머독ㅋㅋㅋㅋ / 따린 : 우리 레드윙즈, 그냥 레투다에요? / 미르 : 나는 노노미르야 (w.디아블로스)",
+   "title_history": [],
+   "broad_title": "레드윙즈 술먹방!! [머리퍼리]",
+   "unedited": false
+  },
+  {
+   "id": "216515361",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 양도끼, 민결희에게 레드윙즈 사랑이 식었냐고 갈굼당하는 머독ㅋㅋㅋㅋ / 따린 : 우리 레드윙즈, 그냥 레투다에요? / 미르 : 나는 노노미르야 (w.디아블로스)",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-27 22:07:50",
+   "views": "0",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/216515361",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "htvv2i"
+   ],
+   "origin_nick": "햇비",
+   "org_title_no": "",
+   "org_timestamp": "1798376870",
+   "broad_no": "299607127",
+   "b_title": "[레드윙즈 송년회] 양도끼, 민결희에게 레드윙즈 사랑이 식었냐고 갈굼당하는 머독ㅋㅋㅋㅋ / 따린 : 우리 레드윙즈, 그냥 레투다에요? / 미르 : 나는 노노미르야 (w.디아블로스)",
+   "title_history": [],
+   "broad_title": "레드윙즈 술먹방 ^-^",
+   "unedited": false
+  },
+  {
+   "id": "216515329",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 양도끼, 민결희에게 레드윙즈 사랑이 식었냐고 갈굼당하는 머독ㅋㅋㅋㅋ / 따린 : 우리 레드윙즈, 그냥 레투다에요? / 미르 : 나는 노노미르야 (w.디아블로스)",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-27 22:07:38",
+   "views": "1",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/216515329",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "mingyeolhee"
+   ],
+   "origin_nick": "민결희",
+   "org_title_no": "",
+   "org_timestamp": "1798376858",
+   "broad_no": "299605627",
+   "b_title": "[레드윙즈 송년회] 양도끼, 민결희에게 레드윙즈 사랑이 식었냐고 갈굼당하는 머독ㅋㅋㅋㅋ / 따린 : 우리 레드윙즈, 그냥 레투다에요? / 미르 : 나는 노노미르야 (w.디아블로스)",
+   "title_history": [],
+   "broad_title": "레드윙즈 송별회 술먹방",
+   "unedited": false
+  },
+  {
+   "id": "216515315",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 양도끼, 민결희에게 레드윙즈 사랑이 식었냐고 갈굼당하는 머독ㅋㅋㅋㅋ / 따린 : 우리 레드윙즈, 그냥 레투다에요? / 미르 : 나는 노노미르야 (w.디아블로스)",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-27 22:07:28",
+   "views": "0",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/216515315",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "insome0319"
+   ],
+   "origin_nick": "따린",
+   "org_title_no": "",
+   "org_timestamp": "1798376848",
+   "broad_no": "299607491",
+   "b_title": "[레드윙즈 송년회] 양도끼, 민결희에게 레드윙즈 사랑이 식었냐고 갈굼당하는 머독ㅋㅋㅋㅋ / 따린 : 우리 레드윙즈, 그냥 레투다에요? / 미르 : 나는 노노미르야 (w.디아블로스)",
+   "title_history": [],
+   "broad_title": "8시 레윙 합방",
+   "unedited": false
+  },
+  {
+   "id": "216515301",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 양도끼, 민결희에게 레드윙즈 사랑이 식었냐고 갈굼당하는 머독ㅋㅋㅋㅋ / 따린 : 우리 레드윙즈, 그냥 레투다에요? / 미르 : 나는 노노미르야 (w.디아블로스)",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-27 22:07:14",
+   "views": "0",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/216515301",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "hobal115end"
+   ],
+   "origin_nick": "호발",
+   "org_title_no": "",
+   "org_timestamp": "1798376834",
+   "broad_no": "299605479",
+   "b_title": "[레드윙즈 송년회] 양도끼, 민결희에게 레드윙즈 사랑이 식었냐고 갈굼당하는 머독ㅋㅋㅋㅋ / 따린 : 우리 레드윙즈, 그냥 레투다에요? / 미르 : 나는 노노미르야 (w.디아블로스)",
+   "title_history": [],
+   "broad_title": "8시) 레드윙즈 연말 모임 술 먹방",
+   "unedited": false
+  },
+  {
+   "id": "216515269",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 양도끼, 민결희에게 레드윙즈 사랑이 식었냐고 갈굼당하는 머독ㅋㅋㅋㅋ / 따린 : 우리 레드윙즈, 그냥 레투다에요? / 미르 : 나는 노노미르야 (w.디아블로스)",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-27 22:06:55",
+   "views": "0",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/216515269",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "alice427"
+   ],
+   "origin_nick": "미르_MIR",
+   "org_title_no": "",
+   "org_timestamp": "1798376815",
+   "broad_no": "299606311",
+   "b_title": "[레드윙즈 송년회] 양도끼, 민결희에게 레드윙즈 사랑이 식었냐고 갈굼당하는 머독ㅋㅋㅋㅋ / 따린 : 우리 레드윙즈, 그냥 레투다에요? / 미르 : 나는 노노미르야 (w.디아블로스)",
+   "title_history": [],
+   "broad_title": "레드윙즈 송년회!💙[술먹방!💙]",
+   "unedited": false
+  },
+  {
+   "id": "216515255",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 양도끼, 민결희에게 레드윙즈 사랑이 식었냐고 갈굼당하는 머독ㅋㅋㅋㅋ / 따린 : 우리 레드윙즈, 그냥 레투다에요? / 미르 : 나는 노노미르야 (w.디아블로스)",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
+   "date": "2026-12-27 22:06:45",
+   "views": "2",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/216515255",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "spbabobj"
+   ],
+   "origin_nick": "머독",
+   "org_title_no": "",
+   "org_timestamp": "1798376805",
+   "broad_no": "299607793",
+   "b_title": "[레드윙즈 송년회] 양도끼, 민결희에게 레드윙즈 사랑이 식었냐고 갈굼당하는 머독ㅋㅋㅋㅋ / 따린 : 우리 레드윙즈, 그냥 레투다에요? / 미르 : 나는 노노미르야 (w.디아블로스)",
+   "title_history": [],
+   "broad_title": "[머독] 8시) 레드윙즈 연말 술먹방",
+   "unedited": false
+  },
   {
    "id": "216512953",
    "type": "CATCH",
@@ -2450,7 +2658,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-27 21:36:25",
-   "views": "3",
+   "views": "4",
    "duration": "0:50",
    "url": "https://vod.afreecatv.com/player/216511581",
    "keywords": [
@@ -2528,7 +2736,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 21:33:10",
-   "views": "0",
+   "views": "1",
    "duration": "3:25",
    "url": "https://vod.afreecatv.com/player/216511169",
    "keywords": [
@@ -3152,7 +3360,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 21:01:58",
-   "views": "15",
+   "views": "16",
    "duration": "1:38",
    "url": "https://vod.afreecatv.com/player/216507655",
    "keywords": [
@@ -3334,7 +3542,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 20:53:52",
-   "views": "8",
+   "views": "9",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216506669",
    "keywords": [
@@ -3672,7 +3880,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-27 20:47:43",
-   "views": "8",
+   "views": "9",
    "duration": "2:38",
    "url": "https://vod.afreecatv.com/player/216506017",
    "keywords": [
@@ -3750,7 +3958,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 20:38:10",
-   "views": "26",
+   "views": "27",
    "duration": "1:14",
    "url": "https://vod.afreecatv.com/player/216505071",
    "keywords": [
@@ -3802,7 +4010,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261227/067/7de865ae-4a79-4aa3-a787-15ba623b8958/45640067_r.jpg",
    "date": "2026-12-27 20:22:51",
-   "views": "6",
+   "views": "7",
    "duration": "1:12",
    "url": "https://vod.afreecatv.com/player/216503431",
    "keywords": [
@@ -3854,7 +4062,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261227/039/7db0d150-49ce-4445-aafd-e2429b2a3299/45640039_r.jpg",
    "date": "2026-12-27 20:22:25",
-   "views": "9",
+   "views": "10",
    "duration": "1:13",
    "url": "https://vod.afreecatv.com/player/216503373",
    "keywords": [
@@ -4608,7 +4816,7 @@
    "streamer_nick": "자연스러워따",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261226_22576127_1_r",
    "date": "2026-12-26 08:50:15",
-   "views": "334",
+   "views": "337",
    "duration": "0:45",
    "url": "https://vod.afreecatv.com/player/216364671",
    "keywords": [
@@ -4660,7 +4868,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261226/759/ac585f5b-e502-47df-a500-550d1e217d03/22569759_r.jpg",
    "date": "2026-12-26 00:05:24",
-   "views": "458",
+   "views": "459",
    "duration": "0:48",
    "url": "https://vod.afreecatv.com/player/216329017",
    "keywords": [
@@ -40713,7 +40921,7 @@
    "streamer_nick": "초코레빗",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261111_44516259_1_r",
    "date": "2026-11-11 02:37:23",
-   "views": "227",
+   "views": "228",
    "duration": "2:13",
    "url": "https://vod.afreecatv.com/player/212285877",
    "keywords": [
