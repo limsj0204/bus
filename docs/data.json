@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27 23:45",
+ "updated_at": "2026-12-27 23:51",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-27 23:42:01",
+   "newest": "2026-12-27 23:49:13",
    "backfill_days": 7,
    "last_rescan": "2026-12-27 21:00:47"
   },
@@ -18,12 +18,12 @@
    "last_rescan": "2026-12-27 21:00:47"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-27 23:37:55",
+   "newest": "2026-12-27 23:47:37",
    "backfill_days": 7,
    "last_rescan": "2026-12-27 21:00:47"
   },
   "단코한끼|CATCH": {
-   "newest": "2026-12-27 23:34:18",
+   "newest": "2026-12-27 23:48:49",
    "backfill_days": 7,
    "last_rescan": "2026-12-27 21:00:47"
   },
@@ -2188,57 +2188,289 @@
    "titles": [
     "8시) 레드윙즈 연말 모임 술 먹방"
    ],
-   "checked": "2026-12-27 23:20:29"
+   "checked": "2026-12-27 23:50:43"
   },
   "299607401": {
    "titles": [
     "눈이 오자나 [머리퍼리]",
     "레드윙즈 술먹방!! [머리퍼리]"
    ],
-   "checked": "2026-12-27 23:20:29"
+   "checked": "2026-12-27 23:50:43"
   },
   "299607793": {
    "titles": [
     "[머독] 8시) 레드윙즈 연말 술먹방"
    ],
-   "checked": "2026-12-27 23:45:37"
+   "checked": "2026-12-27 23:50:43"
   },
   "299608853": {
    "titles": [
     "8시) 미안하다 고카상사! 레드윙즈 연말 술먹뱅"
    ],
-   "checked": "2026-12-27 23:20:29"
+   "checked": "2026-12-27 23:50:43"
   },
   "299607127": {
    "titles": [
     "레드윙즈 술먹방 ^-^"
    ],
-   "checked": "2026-12-27 23:20:29"
+   "checked": "2026-12-27 23:50:43"
   },
   "299605627": {
    "titles": [
     "레드윙즈 송별회 술먹방"
    ],
-   "checked": "2026-12-27 23:20:29"
+   "checked": "2026-12-27 23:50:43"
   },
   "299607491": {
    "titles": [
     "8시 레윙 합방"
    ],
-   "checked": "2026-12-27 23:30:34"
+   "checked": "2026-12-27 23:50:43"
   },
   "299606311": {
    "titles": [
     "레드윙즈 송년회!💙[술먹방!💙]"
    ],
-   "checked": "2026-12-27 23:20:29"
+   "checked": "2026-12-27 23:50:43"
   },
   "299612113": {
    "titles": [],
-   "checked": "2026-12-27 23:45:37"
+   "checked": "2026-12-27 23:50:43"
   }
  },
  "items": [
+  {
+   "id": "216526411",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 술 마셔서 빨개진 자기 발 단톡에 공유하는 양도끼와 못 본 머독ㅋㅋㅋㅋ / 최또 : 제발 다리 좀 보여줘ㅋㅋ / 호발 : 나 얼굴 인식이 안 됐어ㅋㅋ",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-27 23:49:13",
+   "views": "0",
+   "duration": "4:36",
+   "url": "https://vod.afreecatv.com/player/216526411",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "freeter19999"
+   ],
+   "origin_nick": "프리터_",
+   "org_title_no": "",
+   "org_timestamp": "1798382953",
+   "broad_no": "299608853",
+   "b_title": "[레드윙즈 송년회] 술 마셔서 빨개진 자기 발 단톡에 공유하는 양도끼와 못 본 머독ㅋㅋㅋㅋ / 최또 : 제발 다리 좀 보여줘ㅋㅋ / 호발 : 나 얼굴 인식이 안 됐어ㅋㅋ",
+   "title_history": [],
+   "broad_title": "8시) 미안하다 고카상사! 레드윙즈 연말 술먹뱅",
+   "unedited": false
+  },
+  {
+   "id": "216526399",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 술 마셔서 빨개진 자기 발 단톡에 공유하는 양도끼와 못 본 머독ㅋㅋㅋㅋ / 최또 : 제발 다리 좀 보여줘ㅋㅋ / 호발 : 나 얼굴 인식이 안 됐어ㅋㅋ",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-27 23:49:05",
+   "views": "0",
+   "duration": "4:37",
+   "url": "https://vod.afreecatv.com/player/216526399",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "heeddo0910"
+   ],
+   "origin_nick": "강희또",
+   "org_title_no": "",
+   "org_timestamp": "1798382945",
+   "broad_no": "299607401",
+   "b_title": "[레드윙즈 송년회] 술 마셔서 빨개진 자기 발 단톡에 공유하는 양도끼와 못 본 머독ㅋㅋㅋㅋ / 최또 : 제발 다리 좀 보여줘ㅋㅋ / 호발 : 나 얼굴 인식이 안 됐어ㅋㅋ",
+   "title_history": [],
+   "broad_title": "레드윙즈 술먹방!! [머리퍼리]",
+   "unedited": false
+  },
+  {
+   "id": "216526373",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 술 마셔서 빨개진 자기 발 단톡에 공유하는 양도끼와 못 본 머독ㅋㅋㅋㅋ / 최또 : 제발 다리 좀 보여줘ㅋㅋ / 호발 : 나 얼굴 인식이 안 됐어ㅋㅋ",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-27 23:48:52",
+   "views": "0",
+   "duration": "4:37",
+   "url": "https://vod.afreecatv.com/player/216526373",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "choiagain"
+   ],
+   "origin_nick": "최또",
+   "org_title_no": "",
+   "org_timestamp": "1798382932",
+   "broad_no": "299612113",
+   "b_title": "[레드윙즈 송년회] 술 마셔서 빨개진 자기 발 단톡에 공유하는 양도끼와 못 본 머독ㅋㅋㅋㅋ / 최또 : 제발 다리 좀 보여줘ㅋㅋ / 호발 : 나 얼굴 인식이 안 됐어ㅋㅋ",
+   "title_history": []
+  },
+  {
+   "id": "216526347",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 술 마셔서 빨개진 자기 발 단톡에 공유하는 양도끼와 못 본 머독ㅋㅋㅋㅋ / 최또 : 제발 다리 좀 보여줘ㅋㅋ / 호발 : 나 얼굴 인식이 안 됐어ㅋㅋ",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-27 23:48:41",
+   "views": "0",
+   "duration": "4:37",
+   "url": "https://vod.afreecatv.com/player/216526347",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "htvv2i"
+   ],
+   "origin_nick": "햇비",
+   "org_title_no": "",
+   "org_timestamp": "1798382921",
+   "broad_no": "299607127",
+   "b_title": "[레드윙즈 송년회] 술 마셔서 빨개진 자기 발 단톡에 공유하는 양도끼와 못 본 머독ㅋㅋㅋㅋ / 최또 : 제발 다리 좀 보여줘ㅋㅋ / 호발 : 나 얼굴 인식이 안 됐어ㅋㅋ",
+   "title_history": [],
+   "broad_title": "레드윙즈 술먹방 ^-^",
+   "unedited": false
+  },
+  {
+   "id": "216526315",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 술 마셔서 빨개진 자기 발 단톡에 공유하는 양도끼와 못 본 머독ㅋㅋㅋㅋ / 최또 : 제발 다리 좀 보여줘ㅋㅋ / 호발 : 나 얼굴 인식이 안 됐어ㅋㅋ",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-27 23:48:16",
+   "views": "4",
+   "duration": "4:37",
+   "url": "https://vod.afreecatv.com/player/216526315",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "mingyeolhee"
+   ],
+   "origin_nick": "민결희",
+   "org_title_no": "",
+   "org_timestamp": "1798382896",
+   "broad_no": "299605627",
+   "b_title": "[레드윙즈 송년회] 술 마셔서 빨개진 자기 발 단톡에 공유하는 양도끼와 못 본 머독ㅋㅋㅋㅋ / 최또 : 제발 다리 좀 보여줘ㅋㅋ / 호발 : 나 얼굴 인식이 안 됐어ㅋㅋ",
+   "title_history": [],
+   "broad_title": "레드윙즈 송별회 술먹방",
+   "unedited": false
+  },
+  {
+   "id": "216526295",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 술 마셔서 빨개진 자기 발 단톡에 공유하는 양도끼와 못 본 머독ㅋㅋㅋㅋ / 최또 : 제발 다리 좀 보여줘ㅋㅋ / 호발 : 나 얼굴 인식이 안 됐어ㅋㅋ",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-27 23:48:06",
+   "views": "0",
+   "duration": "4:37",
+   "url": "https://vod.afreecatv.com/player/216526295",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "insome0319"
+   ],
+   "origin_nick": "따린",
+   "org_title_no": "",
+   "org_timestamp": "1798382886",
+   "broad_no": "299607491",
+   "b_title": "[레드윙즈 송년회] 술 마셔서 빨개진 자기 발 단톡에 공유하는 양도끼와 못 본 머독ㅋㅋㅋㅋ / 최또 : 제발 다리 좀 보여줘ㅋㅋ / 호발 : 나 얼굴 인식이 안 됐어ㅋㅋ",
+   "title_history": [],
+   "broad_title": "8시 레윙 합방",
+   "unedited": false
+  },
+  {
+   "id": "216526279",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 술 마셔서 빨개진 자기 발 단톡에 공유하는 양도끼와 못 본 머독ㅋㅋㅋㅋ / 최또 : 제발 다리 좀 보여줘ㅋㅋ / 호발 : 나 얼굴 인식이 안 됐어ㅋㅋ",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-27 23:47:53",
+   "views": "1",
+   "duration": "4:37",
+   "url": "https://vod.afreecatv.com/player/216526279",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "hobal115end"
+   ],
+   "origin_nick": "호발",
+   "org_title_no": "",
+   "org_timestamp": "1798382873",
+   "broad_no": "299605479",
+   "b_title": "[레드윙즈 송년회] 술 마셔서 빨개진 자기 발 단톡에 공유하는 양도끼와 못 본 머독ㅋㅋㅋㅋ / 최또 : 제발 다리 좀 보여줘ㅋㅋ / 호발 : 나 얼굴 인식이 안 됐어ㅋㅋ",
+   "title_history": [],
+   "broad_title": "8시) 레드윙즈 연말 모임 술 먹방",
+   "unedited": false
+  },
+  {
+   "id": "216526193",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 술 마셔서 빨개진 자기 발 단톡에 공유하는 양도끼와 못 본 머독ㅋㅋㅋㅋ / 최또 : 제발 다리 좀 보여줘ㅋㅋ / 호발 : 나 얼굴 인식이 안 됐어ㅋㅋ",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-27 23:46:56",
+   "views": "0",
+   "duration": "4:37",
+   "url": "https://vod.afreecatv.com/player/216526193",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "alice427"
+   ],
+   "origin_nick": "미르_MIR",
+   "org_title_no": "",
+   "org_timestamp": "1798382816",
+   "broad_no": "299606311",
+   "b_title": "[레드윙즈 송년회] 술 마셔서 빨개진 자기 발 단톡에 공유하는 양도끼와 못 본 머독ㅋㅋㅋㅋ / 최또 : 제발 다리 좀 보여줘ㅋㅋ / 호발 : 나 얼굴 인식이 안 됐어ㅋㅋ",
+   "title_history": [],
+   "broad_title": "레드윙즈 송년회!💙[술먹방!💙]",
+   "unedited": false
+  },
+  {
+   "id": "216526045",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 술 마셔서 빨개진 자기 발 단톡에 공유하는 양도끼와 못 본 머독ㅋㅋㅋㅋ / 최또 : 제발 다리 좀 보여줘ㅋㅋ / 호발 : 나 얼굴 인식이 안 됐어ㅋㅋ",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
+   "date": "2026-12-27 23:45:49",
+   "views": "2",
+   "duration": "4:37",
+   "url": "https://vod.afreecatv.com/player/216526045",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "spbabobj"
+   ],
+   "origin_nick": "머독",
+   "org_title_no": "",
+   "org_timestamp": "1798382749",
+   "broad_no": "299607793",
+   "b_title": "[레드윙즈 송년회] 술 마셔서 빨개진 자기 발 단톡에 공유하는 양도끼와 못 본 머독ㅋㅋㅋㅋ / 최또 : 제발 다리 좀 보여줘ㅋㅋ / 호발 : 나 얼굴 인식이 안 됐어ㅋㅋ",
+   "title_history": [],
+   "broad_title": "[머독] 8시) 레드윙즈 연말 술먹방",
+   "unedited": false
+  },
   {
    "id": "216525675",
    "type": "CLIP",
@@ -2247,7 +2479,7 @@
    "streamer_nick": "챠롱...?",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-27 23:42:01",
-   "views": "1",
+   "views": "2",
    "duration": "4:05",
    "url": "https://vod.afreecatv.com/player/216525675",
    "keywords": [
@@ -2273,7 +2505,7 @@
    "streamer_nick": "뚱냐링배찌",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-27 23:41:05",
-   "views": "5",
+   "views": "7",
    "duration": "4:26",
    "url": "https://vod.afreecatv.com/player/216525597",
    "keywords": [
@@ -2325,7 +2557,7 @@
    "streamer_nick": "뚱냐링배찌",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-27 22:26:29",
-   "views": "15",
+   "views": "16",
    "duration": "3:28",
    "url": "https://vod.afreecatv.com/player/216517485",
    "keywords": [
@@ -2351,7 +2583,7 @@
    "streamer_nick": "토토이끼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 22:26:15",
-   "views": "12",
+   "views": "13",
    "duration": "0:29",
    "url": "https://vod.afreecatv.com/player/216517457",
    "keywords": [
@@ -2403,7 +2635,7 @@
    "streamer_nick": "꿈틀냄비._.",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 22:24:05",
-   "views": "14",
+   "views": "16",
    "duration": "1:46",
    "url": "https://vod.afreecatv.com/player/216517245",
    "keywords": [
@@ -2429,7 +2661,7 @@
    "streamer_nick": "플라이장",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 22:22:09",
-   "views": "4",
+   "views": "5",
    "duration": "0:44",
    "url": "https://vod.afreecatv.com/player/216517017",
    "keywords": [
@@ -2455,7 +2687,7 @@
    "streamer_nick": "뚱냐링배찌",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-27 22:21:27",
-   "views": "36",
+   "views": "37",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216516949",
    "keywords": [
@@ -2557,7 +2789,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 22:17:59",
-   "views": "2",
+   "views": "3",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216516549",
    "keywords": [
@@ -2687,7 +2919,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-27 22:16:24",
-   "views": "9",
+   "views": "10",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216516353",
    "keywords": [
@@ -2945,7 +3177,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 22:08:07",
-   "views": "10",
+   "views": "11",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216515405",
    "keywords": [
@@ -2997,7 +3229,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 22:07:50",
-   "views": "10",
+   "views": "11",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216515361",
    "keywords": [
@@ -3023,7 +3255,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 22:07:38",
-   "views": "11",
+   "views": "12",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216515329",
    "keywords": [
@@ -3361,7 +3593,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-27 21:36:25",
-   "views": "7",
+   "views": "8",
    "duration": "0:50",
    "url": "https://vod.afreecatv.com/player/216511581",
    "keywords": [
