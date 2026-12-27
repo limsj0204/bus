@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28 01:55",
+ "updated_at": "2026-12-28 02:01",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-28 01:54:46",
+   "newest": "2026-12-28 02:00:07",
    "backfill_days": 7,
    "last_rescan": "2026-12-28 00:00:47"
   },
@@ -18,7 +18,7 @@
    "last_rescan": "2026-12-28 00:00:47"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-28 01:54:24",
+   "newest": "2026-12-28 01:59:08",
    "backfill_days": 7,
    "last_rescan": "2026-12-28 00:00:47"
   },
@@ -239,7 +239,12 @@
   "297230175": "어제 너무 달려서 오늘은 느긋허이",
   "297140655": "뽀뽀한 따냥과 돈독한 결코의 합방 [how to fish]",
   "297121185": "[머독] 도난당한 택배 랜덤박스 20kg 언박싱",
-  "297088717": "귀무자 체험 + 메이플스토리 익검 벨로나 뿌시기",
+  "297088717": {
+   "titles": [
+    "귀무자 체험 + 메이플스토리 익검 벨로나 뿌시기"
+   ],
+   "checked": "2026-12-28 02:00:34"
+  },
   "296574015": "[머독] 3시) 레드윙즈 전원 소집 (양도끼 민결희 따린 햇비 최또 강희또 아르바 미르 호발 유현규)",
   "296451065": "[08/18] difficult 합방+후열 롤내전",
   "296250573": {
@@ -252,20 +257,20 @@
    "titles": [
     "메이플샤타포스 민결희 500억 증발"
    ],
-   "checked": "2026-12-28 01:55:19"
+   "checked": "2026-12-28 02:00:34"
   },
   "296278441": {
    "titles": [
     "#결하 오늘 결따돆 보스돌이 + 후닝님에게 악세상담받기"
    ],
-   "checked": "2026-12-28 01:50:22"
+   "checked": "2026-12-28 02:00:34"
   },
   "296349229": "스탈존 릴파팀 응원단장 미현영입니다! (w.릴파,난워니,주드,리냐,황정민)",
   "296321149": {
    "titles": [
     "[08/13] 잔디찍먹+신스멀 워터파크 합방"
    ],
-   "checked": "2026-12-28 01:50:22"
+   "checked": "2026-12-28 02:00:34"
   },
   "296254127": "8시) 나히아 같이보기",
   "296252837": "7시) ???? 커버곡 공개 ",
@@ -2203,44 +2208,44 @@
    "titles": [
     "8시) 레드윙즈 연말 모임 술 먹방"
    ],
-   "checked": "2026-12-28 01:55:19"
+   "checked": "2026-12-28 02:00:34"
   },
   "299607401": {
    "titles": [
     "눈이 오자나 [머리퍼리]",
     "레드윙즈 술먹방!! [머리퍼리]"
    ],
-   "checked": "2026-12-28 01:50:22"
+   "checked": "2026-12-28 02:00:34"
   },
   "299607793": {
    "titles": [
     "[머독] 8시) 레드윙즈 연말 술먹방"
    ],
-   "checked": "2026-12-28 01:55:19"
+   "checked": "2026-12-28 02:00:34"
   },
   "299608853": {
    "titles": [
     "8시) 미안하다 고카상사! 레드윙즈 연말 술먹뱅"
    ],
-   "checked": "2026-12-28 01:45:30"
+   "checked": "2026-12-28 02:00:34"
   },
   "299607127": {
    "titles": [
     "레드윙즈 술먹방 ^-^"
    ],
-   "checked": "2026-12-28 01:55:19"
+   "checked": "2026-12-28 02:00:34"
   },
   "299605627": {
    "titles": [
     "레드윙즈 송별회 술먹방"
    ],
-   "checked": "2026-12-28 01:55:19"
+   "checked": "2026-12-28 02:00:34"
   },
   "299607491": {
    "titles": [
     "8시 레윙 합방"
    ],
-   "checked": "2026-12-28 01:55:19"
+   "checked": "2026-12-28 02:00:34"
   },
   "299606311": {
    "titles": [
@@ -2250,10 +2255,216 @@
   },
   "299612113": {
    "titles": [],
-   "checked": "2026-12-28 01:55:19"
+   "checked": "2026-12-28 02:00:34"
   }
  },
  "items": [
+  {
+   "id": "216538803",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 타요에게 이유없는 똥등감 느껴버린 머독 / 양도끼 데뷔방송으로 꺼드럭대는 머독",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-28 02:00:07",
+   "views": "0",
+   "duration": "2:08",
+   "url": "https://vod.afreecatv.com/player/216538803",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "htvv2i"
+   ],
+   "origin_nick": "햇비",
+   "org_title_no": "",
+   "org_timestamp": "1798390807",
+   "broad_no": "299607127",
+   "b_title": "[레드윙즈 송년회] 타요에게 이유없는 똥등감 느껴버린 머독 / 양도끼 데뷔방송으로 꺼드럭대는 머독",
+   "title_history": [],
+   "broad_title": "레드윙즈 술먹방 ^-^",
+   "unedited": false
+  },
+  {
+   "id": "216538779",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 타요에게 이유없는 똥등감 느껴버린 머독 / 양도끼 데뷔방송으로 꺼드럭대는 머독",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-28 01:59:49",
+   "views": "0",
+   "duration": "2:08",
+   "url": "https://vod.afreecatv.com/player/216538779",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "mingyeolhee"
+   ],
+   "origin_nick": "민결희",
+   "org_title_no": "",
+   "org_timestamp": "1798390789",
+   "broad_no": "299605627",
+   "b_title": "[레드윙즈 송년회] 타요에게 이유없는 똥등감 느껴버린 머독 / 양도끼 데뷔방송으로 꺼드럭대는 머독",
+   "title_history": [],
+   "broad_title": "레드윙즈 송별회 술먹방",
+   "unedited": false
+  },
+  {
+   "id": "216538767",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 타요에게 이유없는 똥등감 느껴버린 머독 / 양도끼 데뷔방송으로 꺼드럭대는 머독",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-28 01:59:35",
+   "views": "0",
+   "duration": "2:08",
+   "url": "https://vod.afreecatv.com/player/216538767",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "insome0319"
+   ],
+   "origin_nick": "따린",
+   "org_title_no": "",
+   "org_timestamp": "1798390775",
+   "broad_no": "299607491",
+   "b_title": "[레드윙즈 송년회] 타요에게 이유없는 똥등감 느껴버린 머독 / 양도끼 데뷔방송으로 꺼드럭대는 머독",
+   "title_history": [],
+   "broad_title": "8시 레윙 합방",
+   "unedited": false
+  },
+  {
+   "id": "216538743",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 타요에게 이유없는 똥등감 느껴버린 머독 / 양도끼 데뷔방송으로 꺼드럭대는 머독",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-28 01:59:20",
+   "views": "2",
+   "duration": "2:08",
+   "url": "https://vod.afreecatv.com/player/216538743",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "hobal115end"
+   ],
+   "origin_nick": "호발",
+   "org_title_no": "",
+   "org_timestamp": "1798390760",
+   "broad_no": "299605479",
+   "b_title": "[레드윙즈 송년회] 타요에게 이유없는 똥등감 느껴버린 머독 / 양도끼 데뷔방송으로 꺼드럭대는 머독",
+   "title_history": [],
+   "broad_title": "8시) 레드윙즈 연말 모임 술 먹방",
+   "unedited": false
+  },
+  {
+   "id": "216538707",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] 타요에게 이유없는 똥등감 느껴버린 머독 / 양도끼 데뷔방송으로 꺼드럭대는 머독",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
+   "date": "2026-12-28 01:58:54",
+   "views": "0",
+   "duration": "2:08",
+   "url": "https://vod.afreecatv.com/player/216538707",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "spbabobj"
+   ],
+   "origin_nick": "머독",
+   "org_title_no": "",
+   "org_timestamp": "1798390734",
+   "broad_no": "299607793",
+   "b_title": "[레드윙즈 송년회] 타요에게 이유없는 똥등감 느껴버린 머독 / 양도끼 데뷔방송으로 꺼드럭대는 머독",
+   "title_history": [],
+   "broad_title": "[머독] 8시) 레드윙즈 연말 술먹방",
+   "unedited": false
+  },
+  {
+   "id": "216538465",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] Chapion 노래 썰 푸는 양도끼 - 타요에게 똥등감 느껴버린 머독 / 민결희 : 누구 생일에 노래 부르는거 처음이야",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-28 01:55:14",
+   "views": "1",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/216538465",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "freeter19999"
+   ],
+   "origin_nick": "프리터_",
+   "org_title_no": "",
+   "org_timestamp": "1798390514",
+   "broad_no": "299608853",
+   "b_title": "[레드윙즈 송년회] Chapion 노래 썰 푸는 양도끼 - 타요에게 똥등감 느껴버린 머독 / 민결희 : 누구 생일에 노래 부르는거 처음이야",
+   "title_history": [],
+   "broad_title": "8시) 미안하다 고카상사! 레드윙즈 연말 술먹뱅",
+   "unedited": false
+  },
+  {
+   "id": "216538453",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] Chapion 노래 썰 푸는 양도끼 - 타요에게 똥등감 느껴버린 머독 / 민결희 : 누구 생일에 노래 부르는거 처음이야",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-28 01:55:04",
+   "views": "0",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/216538453",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "heeddo0910"
+   ],
+   "origin_nick": "강희또",
+   "org_title_no": "",
+   "org_timestamp": "1798390504",
+   "broad_no": "299607401",
+   "b_title": "[레드윙즈 송년회] Chapion 노래 썰 푸는 양도끼 - 타요에게 똥등감 느껴버린 머독 / 민결희 : 누구 생일에 노래 부르는거 처음이야",
+   "title_history": [],
+   "broad_title": "레드윙즈 술먹방!! [머리퍼리]",
+   "unedited": false
+  },
+  {
+   "id": "216538431",
+   "type": "CLIP",
+   "title": "[레드윙즈 송년회] Chapion 노래 썰 푸는 양도끼 - 타요에게 똥등감 느껴버린 머독 / 민결희 : 누구 생일에 노래 부르는거 처음이야",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-28 01:54:55",
+   "views": "0",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/216538431",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "choiagain"
+   ],
+   "origin_nick": "최또",
+   "org_title_no": "",
+   "org_timestamp": "1798390495",
+   "broad_no": "299612113",
+   "b_title": "[레드윙즈 송년회] Chapion 노래 썰 푸는 양도끼 - 타요에게 똥등감 느껴버린 머독 / 민결희 : 누구 생일에 노래 부르는거 처음이야",
+   "title_history": []
+  },
   {
    "id": "216538419",
    "type": "CLIP",
@@ -2262,7 +2473,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-28 01:54:46",
-   "views": "0",
+   "views": "1",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216538419",
    "keywords": [
@@ -2288,7 +2499,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-28 01:54:32",
-   "views": "0",
+   "views": "3",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216538405",
    "keywords": [
@@ -2366,7 +2577,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-28 01:53:52",
-   "views": "0",
+   "views": "2",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216538357",
    "keywords": [
@@ -2392,7 +2603,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-28 01:45:15",
-   "views": "1",
+   "views": "2",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216537759",
    "keywords": [
@@ -2494,7 +2705,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-28 01:43:19",
-   "views": "2",
+   "views": "4",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216537625",
    "keywords": [
@@ -2520,7 +2731,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-28 01:42:23",
-   "views": "0",
+   "views": "1",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216537585",
    "keywords": [
@@ -2572,7 +2783,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-28 01:40:50",
-   "views": "9",
+   "views": "11",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216537445",
    "keywords": [
@@ -2857,7 +3068,7 @@
    "streamer_nick": "뚱냐링배찌",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-28 00:27:23",
-   "views": "13",
+   "views": "14",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216530593",
    "keywords": [
@@ -4925,7 +5136,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 21:36:38",
-   "views": "2",
+   "views": "3",
    "duration": "0:50",
    "url": "https://vod.afreecatv.com/player/216511611",
    "keywords": [
@@ -4935,7 +5146,7 @@
     "alice427"
    ],
    "origin_nick": "미르_MIR",
-   "org_title_no": "",
+   "org_title_no": "216533719",
    "org_timestamp": "1798374998",
    "broad_no": "299606311",
    "b_title": "[레드윙즈 송년회] 레드윙즈 송년회 축포 쏘는 머독과 소음공해 뿌리는 양도끼ㅋㅋㅋㅋ",
@@ -4951,7 +5162,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-27 21:36:25",
-   "views": "10",
+   "views": "11",
    "duration": "0:50",
    "url": "https://vod.afreecatv.com/player/216511581",
    "keywords": [
@@ -53388,214 +53599,6 @@
    "b_title": "[타요] 단호한 야구 철학과 함장에게 관심없다는 타요",
    "title_history": [],
    "broad_title": "타요 서바이벌로그 좀비생존로그라이크 60초같은 죽으면 첨부터하는 좀비게임",
-   "unedited": false
-  },
-  {
-   "id": "207935007",
-   "type": "CLIP",
-   "title": "[클립]서로 껴안고 있는 결돆 - 따린시점",
-   "streamer_id": "ovheejune",
-   "streamer_nick": "감성꼬마",
-   "thumbnail": "https://iflv14.sooplive.com/clip/20260924/283/55ec4cd5-f1f0-438c-8a7b-5cc7cad8ac61/43352283_r.jpg",
-   "date": "2026-09-24 01:42:24",
-   "views": "110",
-   "duration": "0:20",
-   "url": "https://vod.afreecatv.com/player/207935007",
-   "keywords": [
-    "돆"
-   ],
-   "origin_ids": [
-    "insome0319"
-   ],
-   "origin_nick": "따린",
-   "org_title_no": "207947271",
-   "org_timestamp": "1790181744",
-   "broad_no": "297335261",
-   "b_title": "[클립]서로 껴안고 있는 결돆 - 따린시점",
-   "title_history": [],
-   "broad_title": "후열 결따끼 방탈출2 새로나온 DLC 먹기",
-   "unedited": false
-  },
-  {
-   "id": "207557355",
-   "type": "CLIP",
-   "title": "레드윙즈 MT가서 계산한 이유와 햇결따돆 팬들 스코프 쬐는 머독 / 따린 반응",
-   "streamer_id": "tedd6975",
-   "streamer_nick": "안척추",
-   "thumbnail": "https://iflv14.sooplive.com/clip/20260919/287/043f7f29-0259-4eb5-88f6-04af450c3ce0/43251287_r.jpg",
-   "date": "2026-09-19 20:14:02",
-   "views": "137",
-   "duration": "2:16",
-   "url": "https://vod.afreecatv.com/player/207557355",
-   "keywords": [
-    "돆"
-   ],
-   "origin_ids": [
-    "insome0319"
-   ],
-   "origin_nick": "따린",
-   "org_title_no": "207603123",
-   "org_timestamp": "1789816442",
-   "broad_no": "297241551",
-   "b_title": "레드윙즈 MT가서 계산한 이유와 햇결따돆 팬들 스코프 쬐는 머독 / 따린 반응",
-   "title_history": [],
-   "broad_title": "선셋서밋 합방ㅣ결희x단즈x도끼x타요x얼그레x또오냥",
-   "unedited": false
-  },
-  {
-   "id": "207520939",
-   "type": "CLIP",
-   "title": "[클립]방음부스에서 벌레 발견 한 양도끼의 돆이렌 / 마왕 반응",
-   "streamer_id": "kid147147",
-   "streamer_nick": "boraJoa●",
-   "thumbnail": "https://iflv14.sooplive.com/clip/20260919/161/48d8cdc4-964a-4459-96e3-284133d53d87/43241161_r.jpg",
-   "date": "2026-09-19 10:57:20",
-   "views": "123",
-   "duration": "2:37",
-   "url": "https://vod.afreecatv.com/player/207520939",
-   "keywords": [
-    "돆"
-   ],
-   "origin_ids": [
-    "mawang0216"
-   ],
-   "origin_nick": "마왕0216",
-   "org_title_no": "207561769",
-   "org_timestamp": "1789783040",
-   "broad_no": "297230175",
-   "b_title": "[클립]방음부스에서 벌레 발견 한 양도끼의 돆이렌 / 마왕 반응",
-   "title_history": [],
-   "broad_title": "어제 너무 달려서 오늘은 느긋허이",
-   "unedited": false
-  },
-  {
-   "id": "207205065",
-   "type": "CLIP",
-   "title": "[클립][민결희] 햇결따돆 팬들 스코프 쬐는 머독 / 민결희 반응",
-   "streamer_id": "wkdwn427",
-   "streamer_nick": "주장._.",
-   "thumbnail": "https://iflv14.sooplive.com/clip/20260915/257/85bb2e61-acdb-4360-9be5-96469f98e68c/43158257_r.jpg",
-   "date": "2026-09-15 19:52:22",
-   "views": "228",
-   "duration": "4:53",
-   "url": "https://vod.afreecatv.com/player/207205065",
-   "keywords": [
-    "돆"
-   ],
-   "origin_ids": [
-    "mingyeolhee"
-   ],
-   "origin_nick": "민결희",
-   "org_title_no": "207253469",
-   "org_timestamp": "1789469542",
-   "broad_no": "297140655",
-   "b_title": "[클립][민결희] 햇결따돆 팬들 스코프 쬐는 머독 / 민결희 반응",
-   "title_history": [],
-   "broad_title": "뽀뽀한 따냥과 돈독한 결코의 합방 [how to fish]",
-   "unedited": false
-  },
-  {
-   "id": "207142073",
-   "type": "CLIP",
-   "title": "[클립]햇결따돆 못봐서 서운했던 속마음 말하는 머독 ㅋㅋ",
-   "streamer_id": "nbazzi1245",
-   "streamer_nick": "뚱냐링배찌",
-   "thumbnail": "https://iflv14.sooplive.com/clip/20260914/623/7c81ce90-3bfc-4ae0-9b4c-ef59dfc63bb7/43142623_r.jpg",
-   "date": "2026-09-14 23:01:56",
-   "views": "152",
-   "duration": "2:26",
-   "url": "https://vod.afreecatv.com/player/207142073",
-   "keywords": [
-    "돆"
-   ],
-   "origin_ids": [
-    "spbabobj"
-   ],
-   "origin_nick": "머독",
-   "org_title_no": "207162429",
-   "org_timestamp": "1789394516",
-   "broad_no": "297121185",
-   "b_title": "[클립]햇결따돆 못봐서 서운했던 속마음 말하는 머독 ㅋㅋ",
-   "title_history": [],
-   "broad_title": "[머독] 도난당한 택배 랜덤박스 20kg 언박싱",
-   "unedited": false
-  },
-  {
-   "id": "207138679",
-   "type": "CLIP",
-   "title": "[클립]건배사로 햇결따돆 말하려다 미르한테 실수한 머독",
-   "streamer_id": "nbazzi1245",
-   "streamer_nick": "뚱냐링배찌",
-   "thumbnail": "https://iflv14.sooplive.com/clip/20260914/645/aba93632-12a4-4bf8-8f53-dad7bc110bb6/43141645_r.jpg",
-   "date": "2026-09-14 22:31:06",
-   "views": "92",
-   "duration": "1:39",
-   "url": "https://vod.afreecatv.com/player/207138679",
-   "keywords": [
-    "돆"
-   ],
-   "origin_ids": [
-    "spbabobj"
-   ],
-   "origin_nick": "머독",
-   "org_title_no": "207162429",
-   "org_timestamp": "1789392666",
-   "broad_no": "297121185",
-   "b_title": "[클립]건배사로 햇결따돆 말하려다 미르한테 실수한 머독",
-   "title_history": [],
-   "broad_title": "[머독] 도난당한 택배 랜덤박스 20kg 언박싱",
-   "unedited": false
-  },
-  {
-   "id": "207133855",
-   "type": "CLIP",
-   "title": "[클립]계산한 이유와 햇결따돆 팬들 스코프 하는 머독",
-   "streamer_id": "nbazzi1245",
-   "streamer_nick": "뚱냐링배찌",
-   "thumbnail": "https://iflv14.sooplive.com/clip/20260914/347/06149c10-d84b-459d-b862-525a5ac2dc6b/43140347_r.jpg",
-   "date": "2026-09-14 21:45:41",
-   "views": "217",
-   "duration": "1:36",
-   "url": "https://vod.afreecatv.com/player/207133855",
-   "keywords": [
-    "돆"
-   ],
-   "origin_ids": [
-    "spbabobj"
-   ],
-   "origin_nick": "머독",
-   "org_title_no": "207162429",
-   "org_timestamp": "1789389941",
-   "broad_no": "297121185",
-   "b_title": "[클립]계산한 이유와 햇결따돆 팬들 스코프 하는 머독",
-   "title_history": [],
-   "broad_title": "[머독] 도난당한 택배 랜덤박스 20kg 언박싱",
-   "unedited": false
-  },
-  {
-   "id": "207128739",
-   "type": "CATCH",
-   "title": "[캐치]썰풀이 전 햇결따돆 메모장 박제하는 머독",
-   "streamer_id": "nbazzi1245",
-   "streamer_nick": "뚱냐링배찌",
-   "thumbnail": "https://iflv14.sooplive.com/clip/20260914/415/c78b0754-7ab1-4703-9b6a-1a2c5af0fe8f/20791415_r.jpg",
-   "date": "2026-09-14 20:53:44",
-   "views": "397",
-   "duration": "1:00",
-   "url": "https://vod.afreecatv.com/player/207128739",
-   "keywords": [
-    "돆"
-   ],
-   "origin_ids": [
-    "spbabobj"
-   ],
-   "origin_nick": "머독",
-   "org_title_no": "207162429",
-   "org_timestamp": "1789386824",
-   "broad_no": "297121185",
-   "b_title": "[캐치]썰풀이 전 햇결따돆 메모장 박제하는 머독",
-   "title_history": [],
-   "broad_title": "[머독] 도난당한 택배 랜덤박스 20kg 언박싱",
    "unedited": false
   }
  ]
