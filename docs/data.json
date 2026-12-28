@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28 23:10",
+ "updated_at": "2026-12-28 23:15",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,12 +8,12 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-28 20:56:40",
+   "newest": "2026-12-28 23:12:01",
    "backfill_days": 7,
    "last_rescan": "2026-12-28 21:00:36"
   },
   "도끼|CATCH": {
-   "newest": "2026-12-28 22:07:57",
+   "newest": "2026-12-28 23:11:58",
    "backfill_days": 7,
    "last_rescan": "2026-12-28 21:00:36"
   },
@@ -2298,7 +2298,7 @@
     "범죄와의 전쟁 (안본눈 레츠고)",
     "나자신 정신차려"
    ],
-   "checked": "2026-12-28 22:40:42"
+   "checked": "2026-12-28 23:15:22"
   },
   "299622019": {
    "titles": [
@@ -2324,10 +2324,68 @@
     "도태녀의 카페 398237페이지 털기",
     "점심에도 눕고 저녁에도 눕는 것은?"
    ],
-   "checked": "2026-12-28 22:40:42"
+   "checked": "2026-12-28 23:15:22"
+  },
+  "299631833": {
+   "titles": [
+    "[머독] 2026년 돌아보기"
+   ],
+   "checked": "2026-12-28 23:15:22"
   }
  },
  "items": [
+  {
+   "id": "216602951",
+   "type": "CLIP",
+   "title": "올해 발셀 중 가장 기억에 남는 발셀은? / 머독: 땡글땡글포포님 ( w. 양도끼 )",
+   "streamer_id": "hong5312",
+   "streamer_nick": "진수곡괭이",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261228/457/556b8de1-b89d-4433-a5df-e86b6d4f0e14/45666457_r.jpg",
+   "date": "2026-12-28 23:12:01",
+   "views": "6",
+   "duration": "1:05",
+   "url": "https://vod.afreecatv.com/player/216602951",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "spbabobj"
+   ],
+   "origin_nick": "머독",
+   "org_title_no": "",
+   "org_timestamp": "1798467121",
+   "broad_no": "299631833",
+   "b_title": "올해 발셀 중 가장 기억에 남는 발셀은? / 머독: 땡글땡글포포님 ( w. 양도끼 )",
+   "title_history": [],
+   "broad_title": "[머독] 2026년 돌아보기",
+   "unedited": false
+  },
+  {
+   "id": "216602945",
+   "type": "CATCH",
+   "title": "[머독 프로젝트 2026] 올해 가장 기억에 남는 발셀 - 땡글땡글포포, 양도끼",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261228/047/b1bbe96f-db59-4123-9799-15d94f8f07b9/22623047_r.jpg",
+   "date": "2026-12-28 23:11:58",
+   "views": "0",
+   "duration": "1:00",
+   "url": "https://vod.afreecatv.com/player/216602945",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "spbabobj"
+   ],
+   "origin_nick": "머독",
+   "org_title_no": "",
+   "org_timestamp": "1798467118",
+   "broad_no": "299631833",
+   "b_title": "[머독 프로젝트 2026] 올해 가장 기억에 남는 발셀 - 땡글땡글포포, 양도끼",
+   "title_history": [],
+   "broad_title": "[머독] 2026년 돌아보기",
+   "unedited": false
+  },
   {
    "id": "216589545",
    "type": "CLIP",
@@ -2440,7 +2498,7 @@
    "streamer_nick": "빵안사온단츄",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1228/13/thumb/1798431907673062_R_7.jpg",
    "date": "2026-12-28 13:19:43",
-   "views": "425",
+   "views": "429",
    "duration": "0:50",
    "url": "https://vod.afreecatv.com/player/216561155",
    "keywords": [
@@ -4105,7 +4163,7 @@
    "streamer_nick": "뚱냐링배찌",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-28 00:27:23",
-   "views": "150",
+   "views": "152",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216530593",
    "keywords": [
@@ -4365,7 +4423,7 @@
    "streamer_nick": "뚱냐링배찌",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-28 00:09:31",
-   "views": "143",
+   "views": "144",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216528723",
    "keywords": [
@@ -5353,7 +5411,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 22:18:25",
-   "views": "121",
+   "views": "122",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216516617",
    "keywords": [
@@ -5379,7 +5437,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 22:18:13",
-   "views": "218",
+   "views": "219",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216516571",
    "keywords": [
@@ -5431,7 +5489,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 22:17:46",
-   "views": "161",
+   "views": "162",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216516525",
    "keywords": [
@@ -5483,7 +5541,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 22:17:17",
-   "views": "148",
+   "views": "149",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216516479",
    "keywords": [
@@ -5509,7 +5567,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 22:17:06",
-   "views": "131",
+   "views": "132",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216516449",
    "keywords": [
@@ -6003,7 +6061,7 @@
    "streamer_nick": "뚱냐링배찌",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-27 21:47:28",
-   "views": "114",
+   "views": "115",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216512953",
    "keywords": [
@@ -53859,44 +53917,6 @@
     "khm11903"
    ],
    "origin_nick": "봉준"
-  },
-  {
-   "id": "210612567",
-   "type": "CLIP",
-   "title": "[클립]누눙지님한테 솔로홈런 맞는 도끼님 ㄷㄷ",
-   "streamer_id": "hita0930",
-   "streamer_nick": "Chan_찬",
-   "thumbnail": "https://iflv14.sooplive.com/clip/20261023/881/c815418d-f18c-4423-aac0-0a4951c75f0c/44074881_r.jpg",
-   "date": "2026-10-23 22:15:16",
-   "views": "329",
-   "duration": "0:42",
-   "url": "https://vod.afreecatv.com/player/210612567",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "ecvhao"
-   ],
-   "origin_nick": "우왁굳"
-  },
-  {
-   "id": "210612547",
-   "type": "CLIP",
-   "title": "[클립]양도끼 독침수거",
-   "streamer_id": "korimo780",
-   "streamer_nick": "에이치샤크",
-   "thumbnail": "https://iflv14.sooplive.com/clip/20261023/875/bee6aac3-897d-4a1b-bf23-b4124182e16a/44074875_r.jpg",
-   "date": "2026-10-23 22:15:09",
-   "views": "227",
-   "duration": "0:40",
-   "url": "https://vod.afreecatv.com/player/210612547",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "gosegu2"
-   ],
-   "origin_nick": "고세구!"
   }
  ]
 }
