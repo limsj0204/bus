@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28 23:26",
+ "updated_at": "2026-12-28 23:30",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-28 23:12:01",
+   "newest": "2026-12-28 23:25:39",
    "backfill_days": 7,
    "last_rescan": "2026-12-28 21:00:36"
   },
@@ -23,7 +23,7 @@
    "last_rescan": "2026-12-28 21:00:36"
   },
   "단코한끼|CATCH": {
-   "newest": "2026-12-28 22:48:19",
+   "newest": "2026-12-28 23:27:46",
    "backfill_days": 7,
    "last_rescan": "2026-12-28 21:00:36"
   },
@@ -2331,9 +2331,41 @@
     "[머독] 2026년 돌아보기"
    ],
    "checked": "2026-12-28 23:15:22"
+  },
+  "299630381": {
+   "titles": [
+    "타요 1월 22일 릴파솔로앨범"
+   ],
+   "checked": "2026-12-28 23:30:31"
   }
  },
  "items": [
+  {
+   "id": "216604453",
+   "type": "CLIP",
+   "title": "민결희 : 이정도면 멘헤라버스 챠니 떔빵 아니야 / 타요 : 도끼가 누구지?ㅋㅋㅋㅋ",
+   "streamer_id": "realguti80",
+   "streamer_nick": "플라즈마단",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261228/897/33257729-9d58-4b21-99b4-906297996244/45666897_r.jpg",
+   "date": "2026-12-28 23:25:39",
+   "views": "13",
+   "duration": "2:00",
+   "url": "https://vod.afreecatv.com/player/216604453",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "b13246"
+   ],
+   "origin_nick": "타요~",
+   "org_title_no": "",
+   "org_timestamp": "1798467939",
+   "broad_no": "299630381",
+   "b_title": "민결희 : 이정도면 멘헤라버스 챠니 떔빵 아니야 / 타요 : 도끼가 누구지?ㅋㅋㅋㅋ",
+   "title_history": [],
+   "broad_title": "타요 1월 22일 릴파솔로앨범",
+   "unedited": false
+  },
   {
    "id": "216602951",
    "type": "CLIP",
@@ -2342,7 +2374,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261228/457/556b8de1-b89d-4433-a5df-e86b6d4f0e14/45666457_r.jpg",
    "date": "2026-12-28 23:12:01",
-   "views": "16",
+   "views": "18",
    "duration": "1:05",
    "url": "https://vod.afreecatv.com/player/216602951",
    "keywords": [
@@ -2394,7 +2426,7 @@
    "streamer_nick": "민트파이_",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261228_325_b68422f9-5044-4053-95cd-aed779ae18cc_45662325_r&column=2&t=1798460249",
    "date": "2026-12-28 20:56:40",
-   "views": "33",
+   "views": "34",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216589545",
    "keywords": [
@@ -2498,7 +2530,7 @@
    "streamer_nick": "빵안사온단츄",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1228/13/thumb/1798431907673062_R_7.jpg",
    "date": "2026-12-28 13:19:43",
-   "views": "431",
+   "views": "435",
    "duration": "0:50",
    "url": "https://vod.afreecatv.com/player/216561155",
    "keywords": [
@@ -2524,7 +2556,7 @@
    "streamer_nick": "드높이denope",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261228_22613361_1_r",
    "date": "2026-12-28 07:51:46",
-   "views": "355",
+   "views": "358",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216552449",
    "keywords": [
@@ -4163,7 +4195,7 @@
    "streamer_nick": "뚱냐링배찌",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-28 00:27:23",
-   "views": "152",
+   "views": "153",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216530593",
    "keywords": [
@@ -5411,7 +5443,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 22:18:25",
-   "views": "122",
+   "views": "123",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216516617",
    "keywords": [
@@ -27855,7 +27887,7 @@
    "streamer_nick": "양그라양",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261130/155/2fb54449-37c5-41e0-93a0-e61563825f2d/44975155_r.jpg",
    "date": "2026-11-30 23:57:18",
-   "views": "121",
+   "views": "122",
    "duration": "0:33",
    "url": "https://vod.afreecatv.com/player/214038069",
    "keywords": [
@@ -53898,25 +53930,6 @@
     "ecvhao"
    ],
    "origin_nick": "우왁굳"
-  },
-  {
-   "id": "210613203",
-   "type": "CLIP",
-   "title": "[클립]SBO 2일차 2경기 3회초 좌완 파이어볼러 양도끼 + 와우 포에버즈 좋은 수비에 감탄한 봉준님 반응",
-   "streamer_id": "chastity40",
-   "streamer_nick": "민트파이_",
-   "thumbnail": "https://iflv14.sooplive.com/clip/20261023/125/56b9ce89-b098-4053-b4c3-037ec067b3f9/44075125_r.jpg",
-   "date": "2026-10-23 22:20:13",
-   "views": "225",
-   "duration": "1:56",
-   "url": "https://vod.afreecatv.com/player/210613203",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "khm11903"
-   ],
-   "origin_nick": "봉준"
   }
  ]
 }
