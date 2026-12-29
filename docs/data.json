@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29 11:50",
+ "updated_at": "2026-12-29 11:55",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-29 08:26:35",
+   "newest": "2026-12-29 11:51:35",
    "backfill_days": 7,
    "last_rescan": "2026-12-29 09:00:33"
   },
@@ -2339,9 +2339,10 @@
     "타요 1월 22일 릴파솔로앨범",
     "타요 1월 22일 릴파솔로앨범님과 민결희와 미스테리",
     "타요 메스테리",
-    "타요 재획하며 미스테리"
+    "타요 재획하며 미스테리",
+    "타요 주보돌이"
    ],
-   "checked": "2026-12-29 04:55:22"
+   "checked": "2026-12-29 11:55:23"
   },
   "299630555": {
    "titles": [
@@ -2352,6 +2353,32 @@
   }
  },
  "items": [
+  {
+   "id": "216640407",
+   "type": "CLIP",
+   "title": "타요: 그치만 양도끼 못 왔죠?",
+   "streamer_id": "creator215",
+   "streamer_nick": "비행선♭",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261229_45674961_1_r",
+   "date": "2026-12-29 11:51:35",
+   "views": "4",
+   "duration": "0:42",
+   "url": "https://vod.afreecatv.com/player/216640407",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "b13246"
+   ],
+   "origin_nick": "타요~",
+   "org_title_no": "216636397",
+   "org_timestamp": "1798512695",
+   "broad_no": "299630381",
+   "b_title": "타요: 그치만 양도끼 못 왔죠?",
+   "title_history": [],
+   "broad_title": "타요 주보돌이",
+   "unedited": false
+  },
   {
    "id": "216635047",
    "type": "CLIP",
@@ -2438,7 +2465,7 @@
    "streamer_nick": "메론사이다",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261229/641/c7e30c13-fc64-4c61-9d41-381c41c82e28/22624641_r.jpg",
    "date": "2026-12-29 00:26:48",
-   "views": "871",
+   "views": "888",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216611109",
    "keywords": [
@@ -2464,7 +2491,7 @@
    "streamer_nick": "라안서카리스",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261229/385/43e15227-151c-4f74-be79-6756931320ec/22624385_r.jpg",
    "date": "2026-12-29 00:12:23",
-   "views": "114",
+   "views": "115",
    "duration": "0:27",
    "url": "https://vod.afreecatv.com/player/216609573",
    "keywords": [
@@ -2620,7 +2647,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261228_22618003_1_r",
    "date": "2026-12-28 19:13:30",
-   "views": "149",
+   "views": "150",
    "duration": "0:56",
    "url": "https://vod.afreecatv.com/player/216580049",
    "keywords": [
@@ -2672,7 +2699,7 @@
    "streamer_nick": "빵안사온단츄",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1228/13/thumb/1798431907673062_R_7.jpg",
    "date": "2026-12-28 13:19:43",
-   "views": "631",
+   "views": "632",
    "duration": "0:50",
    "url": "https://vod.afreecatv.com/player/216561155",
    "keywords": [
@@ -2724,7 +2751,7 @@
    "streamer_nick": "토토이끼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-28 03:28:05",
-   "views": "374",
+   "views": "375",
    "duration": "0:53",
    "url": "https://vod.afreecatv.com/player/216544547",
    "keywords": [
@@ -4337,7 +4364,7 @@
    "streamer_nick": "뚱냐링배찌",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-28 00:27:23",
-   "views": "169",
+   "views": "170",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216530593",
    "keywords": [
@@ -53965,25 +53992,6 @@
     "khm11903"
    ],
    "origin_nick": "봉준"
-  },
-  {
-   "id": "210667105",
-   "type": "CLIP",
-   "title": "[클립]양도끼의 독침수거 / 고세구, 정재찬 캐스터 반응",
-   "streamer_id": "jdj4832000",
-   "streamer_nick": "진비__",
-   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261024_44087767_1_r",
-   "date": "2026-10-24 15:05:45",
-   "views": "117",
-   "duration": "0:24",
-   "url": "https://vod.afreecatv.com/player/210667105",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "gosegu2"
-   ],
-   "origin_nick": "고세구!"
   }
  ]
 }
