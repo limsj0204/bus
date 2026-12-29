@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30 01:01",
+ "updated_at": "2026-12-30 01:05",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-30 00:58:31",
+   "newest": "2026-12-30 01:00:47",
    "backfill_days": 7,
    "last_rescan": "2026-12-30 00:00:39"
   },
@@ -2371,7 +2371,7 @@
    "titles": [
     "제갈금자 방송 3주년 블루점프 다이아 서버 브왁빵"
    ],
-   "checked": "2026-12-30 00:55:24"
+   "checked": "2026-12-30 01:05:25"
   },
   "299649647": {
    "titles": [
@@ -2401,6 +2401,32 @@
   }
  },
  "items": [
+  {
+   "id": "216699641",
+   "type": "CLIP",
+   "title": "[제갈금자] 블루점프 다이아 서버 - 양도끼 애교 (3성급 1개, 2성급 1개)",
+   "streamer_id": "kty724",
+   "streamer_nick": "소세지빵사와",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261230_773_be0dd63b-bbf3-4be5-a580-37ff24a7f45c_45691773_r&column=2&t=1798560255",
+   "date": "2026-12-30 01:00:47",
+   "views": "4",
+   "duration": "1:50",
+   "url": "https://vod.afreecatv.com/player/216699641",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "dlsn9911"
+   ],
+   "origin_nick": "제갈금자",
+   "org_title_no": "",
+   "org_timestamp": "1798560047",
+   "broad_no": "299644091",
+   "b_title": "[제갈금자] 블루점프 다이아 서버 - 양도끼 애교 (3성급 1개, 2성급 1개)",
+   "title_history": [],
+   "broad_title": "제갈금자 방송 3주년 블루점프 다이아 서버 브왁빵",
+   "unedited": false
+  },
   {
    "id": "216686129",
    "type": "CATCH",
@@ -2513,7 +2539,7 @@
    "streamer_nick": "참새였던둘기",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261229/991/708d981e-647e-4878-ab91-a70646f533e6/22636991_r.jpg",
    "date": "2026-12-29 21:58:49",
-   "views": "268",
+   "views": "274",
    "duration": "0:48",
    "url": "https://vod.afreecatv.com/player/216679415",
    "keywords": [
@@ -2565,7 +2591,7 @@
    "streamer_nick": "주장._.",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261229/411/e81d7d4c-46ee-4426-ad92-e6306ec1ee36/45681411_r.jpg",
    "date": "2026-12-29 19:35:50",
-   "views": "29",
+   "views": "30",
    "duration": "2:00",
    "url": "https://vod.afreecatv.com/player/216665701",
    "keywords": [
@@ -2617,7 +2643,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261229/815/d4b9a9f7-a3e8-4f46-94f8-4ac6ba0f3da1/22633815_r.jpg",
    "date": "2026-12-29 19:21:10",
-   "views": "72",
+   "views": "73",
    "duration": "0:37",
    "url": "https://vod.afreecatv.com/player/216664511",
    "keywords": [
@@ -2643,7 +2669,7 @@
    "streamer_nick": "민트파이_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261229/009/285e5622-4126-4a57-b933-c72e74cb0714/45680009_r.jpg",
    "date": "2026-12-29 18:43:06",
-   "views": "232",
+   "views": "234",
    "duration": "3:11",
    "url": "https://vod.afreecatv.com/player/216661255",
    "keywords": [
@@ -2799,7 +2825,7 @@
    "streamer_nick": "메론사이다",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261229/641/c7e30c13-fc64-4c61-9d41-381c41c82e28/22624641_r.jpg",
    "date": "2026-12-29 00:26:48",
-   "views": "3267",
+   "views": "3279",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216611109",
    "keywords": [
@@ -2825,7 +2851,7 @@
    "streamer_nick": "라안서카리스",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261229/385/43e15227-151c-4f74-be79-6756931320ec/22624385_r.jpg",
    "date": "2026-12-29 00:12:23",
-   "views": "314",
+   "views": "315",
    "duration": "0:27",
    "url": "https://vod.afreecatv.com/player/216609573",
    "keywords": [
@@ -2955,7 +2981,7 @@
    "streamer_nick": "주장._.",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261228/963/0e2afbf8-185b-42bf-9f6c-f2a461800cd1/22619963_r.jpg",
    "date": "2026-12-28 20:45:59",
-   "views": "428",
+   "views": "429",
    "duration": "0:42",
    "url": "https://vod.afreecatv.com/player/216588459",
    "keywords": [
@@ -3033,7 +3059,7 @@
    "streamer_nick": "빵안사온단츄",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1228/13/thumb/1798431907673062_R_7.jpg",
    "date": "2026-12-28 13:19:43",
-   "views": "832",
+   "views": "833",
    "duration": "0:50",
    "url": "https://vod.afreecatv.com/player/216561155",
    "keywords": [
@@ -3085,7 +3111,7 @@
    "streamer_nick": "토토이끼",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-28 03:28:05",
-   "views": "459",
+   "views": "461",
    "duration": "0:53",
    "url": "https://vod.afreecatv.com/player/216544547",
    "keywords": [
@@ -54105,25 +54131,6 @@
     "hachi97"
    ],
    "origin_nick": "하치_HACHI"
-  },
-  {
-   "id": "210679599",
-   "type": "CATCH",
-   "title": "[캐치]양도끼에게 대문자 T 공감을 해주는 우왁굳",
-   "streamer_id": "donkis",
-   "streamer_nick": "메론사이다",
-   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261024_21490957_1_r",
-   "date": "2026-10-24 17:55:34",
-   "views": "271",
-   "duration": "1:00",
-   "url": "https://vod.afreecatv.com/player/210679599",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "ecvhao"
-   ],
-   "origin_nick": "우왁굳"
   }
  ]
 }
