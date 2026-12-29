@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29 19:31",
+ "updated_at": "2026-12-29 19:36",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-29 19:21:26",
+   "newest": "2026-12-29 19:33:38",
    "backfill_days": 7,
    "last_rescan": "2026-12-29 18:00:50"
   },
@@ -239,37 +239,37 @@
    "titles": [
     "후열 결따끼 방탈출2 새로나온 DLC 먹기"
    ],
-   "checked": "2026-12-29 19:30:32"
+   "checked": "2026-12-29 19:35:40"
   },
   "297241551": {
    "titles": [
     "선셋서밋 합방ㅣ결희x단즈x도끼x타요x얼그레x또오냥"
    ],
-   "checked": "2026-12-29 19:30:32"
+   "checked": "2026-12-29 19:35:40"
   },
   "297230175": {
    "titles": [
     "어제 너무 달려서 오늘은 느긋허이"
    ],
-   "checked": "2026-12-29 19:30:32"
+   "checked": "2026-12-29 19:35:40"
   },
   "297140655": {
    "titles": [
     "뽀뽀한 따냥과 돈독한 결코의 합방 [how to fish]"
    ],
-   "checked": "2026-12-29 19:30:32"
+   "checked": "2026-12-29 19:35:40"
   },
   "297121185": {
    "titles": [
     "[머독] 도난당한 택배 랜덤박스 20kg 언박싱"
    ],
-   "checked": "2026-12-29 19:30:32"
+   "checked": "2026-12-29 19:35:40"
   },
   "297088717": {
    "titles": [
     "귀무자 체험 + 메이플스토리 익검 벨로나 뿌시기"
    ],
-   "checked": "2026-12-29 19:30:32"
+   "checked": "2026-12-29 19:35:40"
   },
   "296574015": "[머독] 3시) 레드윙즈 전원 소집 (양도끼 민결희 따린 햇비 최또 강희또 아르바 미르 호발 유현규)",
   "296451065": "[08/18] difficult 합방+후열 롤내전",
@@ -283,20 +283,20 @@
    "titles": [
     "메이플샤타포스 민결희 500억 증발"
    ],
-   "checked": "2026-12-29 19:30:32"
+   "checked": "2026-12-29 19:35:40"
   },
   "296278441": {
    "titles": [
     "#결하 오늘 결따돆 보스돌이 + 후닝님에게 악세상담받기"
    ],
-   "checked": "2026-12-29 19:30:32"
+   "checked": "2026-12-29 19:35:40"
   },
   "296349229": "스탈존 릴파팀 응원단장 미현영입니다! (w.릴파,난워니,주드,리냐,황정민)",
   "296321149": {
    "titles": [
     "[08/13] 잔디찍먹+신스멀 워터파크 합방"
    ],
-   "checked": "2026-12-29 19:30:32"
+   "checked": "2026-12-29 19:35:40"
   },
   "296254127": "8시) 나히아 같이보기",
   "296252837": "7시) ???? 커버곡 공개 ",
@@ -2354,9 +2354,10 @@
   "299642907": {
    "titles": [
     "직접 만든 신의상과 폰모캡 베타버전",
-    "메린이의 메이플 맵 탐방"
+    "메린이의 메이플 맵 탐방",
+    "8시) 세구님 버숲페 참여합니다!"
    ],
-   "checked": "2026-12-29 19:00:33"
+   "checked": "2026-12-29 19:35:40"
   },
   "299645997": {
    "titles": [
@@ -2369,9 +2370,41 @@
     "제갈금자 방송 3주년 블루점프 다이아 서버 브왁빵"
    ],
    "checked": "2026-12-29 19:25:21"
+  },
+  "299649647": {
+   "titles": [
+    "안뇽하세용 8시 버숲페 참가합니당"
+   ],
+   "checked": "2026-12-29 19:35:40"
   }
  },
  "items": [
+  {
+   "id": "216665495",
+   "type": "CLIP",
+   "title": "[민결희] 결도끼 팬아트 보는 양도끼 / 민결희 반응",
+   "streamer_id": "wkdwn427",
+   "streamer_nick": "주장._.",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261229/353/66f86d26-623e-4eda-b483-4bee2456314b/45681353_r.jpg",
+   "date": "2026-12-29 19:33:38",
+   "views": "0",
+   "duration": "1:36",
+   "url": "https://vod.afreecatv.com/player/216665495",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "mingyeolhee"
+   ],
+   "origin_nick": "민결희",
+   "org_title_no": "",
+   "org_timestamp": "1798540418",
+   "broad_no": "299649647",
+   "b_title": "[민결희] 결도끼 팬아트 보는 양도끼 / 민결희 반응",
+   "title_history": [],
+   "broad_title": "안뇽하세용 8시 버숲페 참가합니당",
+   "unedited": false
+  },
   {
    "id": "216664511",
    "type": "CATCH",
@@ -2380,7 +2413,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261229/815/d4b9a9f7-a3e8-4f46-94f8-4ac6ba0f3da1/22633815_r.jpg",
    "date": "2026-12-29 19:21:10",
-   "views": "3",
+   "views": "4",
    "duration": "0:37",
    "url": "https://vod.afreecatv.com/player/216664511",
    "keywords": [
@@ -2406,7 +2439,7 @@
    "streamer_nick": "민트파이_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261229/009/285e5622-4126-4a57-b933-c72e74cb0714/45680009_r.jpg",
    "date": "2026-12-29 18:43:06",
-   "views": "72",
+   "views": "78",
    "duration": "3:11",
    "url": "https://vod.afreecatv.com/player/216661255",
    "keywords": [
@@ -2432,7 +2465,7 @@
    "streamer_nick": "축구도사여",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261229/197/0733b667-1a8b-419a-83d0-37751344b642/45677197_r.jpg",
    "date": "2026-12-29 15:46:07",
-   "views": "58",
+   "views": "59",
    "duration": "3:25",
    "url": "https://vod.afreecatv.com/player/216650025",
    "keywords": [
@@ -2447,7 +2480,7 @@
    "broad_no": "299642907",
    "b_title": "블루점프 미니 콘서트 제갈금자x누눙지x하로하x양도끼x모구구x마로니 - 키싱유 / 힌콕 반응",
    "title_history": [],
-   "broad_title": "메린이의 메이플 맵 탐방",
+   "broad_title": "8시) 세구님 버숲페 참여합니다!",
    "unedited": false
   },
   {
@@ -2510,7 +2543,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261229_22627291_1_r",
    "date": "2026-12-29 03:39:05",
-   "views": "247",
+   "views": "248",
    "duration": "1:01",
    "url": "https://vod.afreecatv.com/player/216625941",
    "keywords": [
@@ -2536,7 +2569,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261229/637/51a167a7-5ba9-4b3a-b0c3-79945c4aa6c6/22626637_r.jpg",
    "date": "2026-12-29 02:26:10",
-   "views": "269",
+   "views": "272",
    "duration": "0:37",
    "url": "https://vod.afreecatv.com/player/216621531",
    "keywords": [
@@ -2562,7 +2595,7 @@
    "streamer_nick": "메론사이다",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261229/641/c7e30c13-fc64-4c61-9d41-381c41c82e28/22624641_r.jpg",
    "date": "2026-12-29 00:26:48",
-   "views": "2417",
+   "views": "2434",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216611109",
    "keywords": [
@@ -2588,7 +2621,7 @@
    "streamer_nick": "라안서카리스",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261229/385/43e15227-151c-4f74-be79-6756931320ec/22624385_r.jpg",
    "date": "2026-12-29 00:12:23",
-   "views": "236",
+   "views": "238",
    "duration": "0:27",
    "url": "https://vod.afreecatv.com/player/216609573",
    "keywords": [
@@ -2666,7 +2699,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261228/047/b1bbe96f-db59-4123-9799-15d94f8f07b9/22623047_r.jpg",
    "date": "2026-12-28 23:11:58",
-   "views": "83",
+   "views": "84",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216602945",
    "keywords": [
@@ -2770,7 +2803,7 @@
    "streamer_nick": "머도기철가루",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261228_45656355_1_r",
    "date": "2026-12-28 15:19:59",
-   "views": "509",
+   "views": "512",
    "duration": "1:47",
    "url": "https://vod.afreecatv.com/player/216565767",
    "keywords": [
@@ -2796,7 +2829,7 @@
    "streamer_nick": "빵안사온단츄",
    "thumbnail": "https://iflv14.sooplive.com/save/afreeca/station/2026/1228/13/thumb/1798431907673062_R_7.jpg",
    "date": "2026-12-28 13:19:43",
-   "views": "746",
+   "views": "748",
    "duration": "0:50",
    "url": "https://vod.afreecatv.com/player/216561155",
    "keywords": [
@@ -54013,25 +54046,6 @@
     "mingyeolhee"
    ],
    "origin_nick": "민결희"
-  },
-  {
-   "id": "210673475",
-   "type": "CLIP",
-   "title": "22시 2분 2회 2아웃 2스트라이크 2볼에서 삼진 잡는 22번 투수 양도끼",
-   "streamer_id": "mjss5204",
-   "streamer_nick": "SBO월드컵",
-   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261024_44089461_1_r",
-   "date": "2026-10-24 16:40:49",
-   "views": "66",
-   "duration": "0:20",
-   "url": "https://vod.afreecatv.com/player/210673475",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "gosegu2"
-   ],
-   "origin_nick": "고세구!"
   }
  ]
 }
