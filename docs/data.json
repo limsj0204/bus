@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31 21:30",
+ "updated_at": "2026-12-31 21:35",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -10,7 +10,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-31 21:24:48",
+   "newest": "2026-12-31 21:34:53",
    "backfill_days": 7,
    "last_rescan": "2026-12-31 21:00:30"
   },
@@ -20,7 +20,7 @@
    "last_rescan": "2026-12-31 21:00:30"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-31 21:24:48",
+   "newest": "2026-12-31 21:34:53",
    "backfill_days": 7,
    "last_rescan": "2026-12-31 21:00:30"
   },
@@ -2485,7 +2485,7 @@
     "[아이딜] 갑분 버추얼 콘서트 구경 ₍ᐢ. .ᐢ₎ ",
     "[아이딜] 세상이 좋아졌네... ₍ᐢ. .ᐢ₎ "
    ],
-   "checked": "2026-12-31 21:05:20"
+   "checked": "2026-12-31 21:35:23"
   },
   "299689001": {
    "titles": [
@@ -2512,9 +2512,67 @@
     "절대 에픽던전을 지금하지마 n커넥트 응원 해주면 내년도 잘풀림"
    ],
    "checked": "2026-12-31 21:20:26"
+  },
+  "299697989": {
+   "titles": [
+    "타요 2026년 타요어워즈"
+   ],
+   "checked": "2026-12-31 21:35:23"
   }
  },
  "items": [
+  {
+   "id": "216861103",
+   "type": "CLIP",
+   "title": "타요 2026년 타요어워즈) 최다 합방 시간상-양도끼",
+   "streamer_id": "jdj4832000",
+   "streamer_nick": "진비__",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261231/585/4ffa366e-3833-4b3b-b827-ad4851f46333/45732585_r.jpg",
+   "date": "2026-12-31 21:34:48",
+   "views": "0",
+   "duration": "1:51",
+   "url": "https://vod.afreecatv.com/player/216861103",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "b13246"
+   ],
+   "origin_nick": "타요~",
+   "org_title_no": "",
+   "org_timestamp": "1798720488",
+   "broad_no": "299697989",
+   "b_title": "타요 2026년 타요어워즈) 최다 합방 시간상-양도끼",
+   "title_history": [],
+   "broad_title": "타요 2026년 타요어워즈",
+   "unedited": false
+  },
+  {
+   "id": "216860939",
+   "type": "CLIP",
+   "title": "타요어워즈 최다 합방 시간상 : 양도끼",
+   "streamer_id": "kmjun0223",
+   "streamer_nick": "친친라",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261231/529/ba61e130-d599-4c87-bcda-7f832c0eb0dd/45732529_r.jpg",
+   "date": "2026-12-31 21:33:40",
+   "views": "2",
+   "duration": "1:54",
+   "url": "https://vod.afreecatv.com/player/216860939",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "b13246"
+   ],
+   "origin_nick": "타요~",
+   "org_title_no": "",
+   "org_timestamp": "1798720420",
+   "broad_no": "299697989",
+   "b_title": "타요어워즈 최다 합방 시간상 : 양도끼",
+   "title_history": [],
+   "broad_title": "타요 2026년 타요어워즈",
+   "unedited": false
+  },
   {
    "id": "216854849",
    "type": "CATCH",
@@ -2679,7 +2737,7 @@
    "streamer_nick": "민트파이_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261231/361/6c3042fe-d741-4add-9d37-c3dd0002955c/45725361_r.jpg",
    "date": "2026-12-31 17:48:46",
-   "views": "37",
+   "views": "40",
    "duration": "4:33",
    "url": "https://vod.afreecatv.com/player/216836869",
    "keywords": [
@@ -2705,7 +2763,7 @@
    "streamer_nick": "자연스러워따",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261231/343/9429bc09-9406-446d-b21f-db88a700d818/45725343_r.jpg",
    "date": "2026-12-31 17:47:37",
-   "views": "19",
+   "views": "20",
    "duration": "4:31",
    "url": "https://vod.afreecatv.com/player/216836787",
    "keywords": [
@@ -2731,7 +2789,7 @@
    "streamer_nick": "자연스러워따",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261231/561/5eef7975-71c3-4033-ae24-9d09f6b3124e/45723561_r.jpg",
    "date": "2026-12-31 16:28:35",
-   "views": "43",
+   "views": "44",
    "duration": "4:45",
    "url": "https://vod.afreecatv.com/player/216830695",
    "keywords": [
@@ -2861,7 +2919,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261231_735_207ad367-120d-4bc5-9b50-45faf1d73e58_45712735_r&column=2&t=1798645383",
    "date": "2026-12-31 00:40:26",
-   "views": "451",
+   "views": "453",
    "duration": "0:32",
    "url": "https://vod.afreecatv.com/player/216783901",
    "keywords": [
@@ -2939,7 +2997,7 @@
    "streamer_nick": "동그란펭귄_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261230/407/c4329b5a-c1c7-4bfb-bb51-6ee223b08481/45696407_r.jpg",
    "date": "2026-12-30 09:58:29",
-   "views": "146",
+   "views": "147",
    "duration": "3:29",
    "url": "https://vod.afreecatv.com/player/216722269",
    "keywords": [
