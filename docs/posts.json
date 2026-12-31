@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31 19:51",
+ "updated_at": "2026-12-31 19:55",
  "authors": [
   "양도끼"
  ],
@@ -10,6 +10,23 @@
   "양도끼": 12.0
  },
  "items": [
+  {
+   "id": "216848945",
+   "type": "POST",
+   "title": "얘들아",
+   "content": "나 배가 좀 아픈데 이거약 먹으면 괜찮아지려나 . .?",
+   "date": "2026-12-31 19:51:47",
+   "url": "https://www.sooplive.com/station/yangdoki/post/216848945",
+   "author_id": "yangdoki",
+   "author_nick": "양도끼",
+   "station_id": "yangdoki",
+   "station_nick": "양도끼",
+   "thumbnail": null,
+   "photos": 0,
+   "views": 374,
+   "likes": 45,
+   "comments": 19
+  },
   {
    "id": "216828921",
    "type": "POST",
@@ -23,7 +40,7 @@
    "station_nick": "양도끼",
    "thumbnail": "https://stimg.sooplive.com/NORMAL_BBS/9/26435439/55781798700426257.gif",
    "photos": 1,
-   "views": 902,
+   "views": 908,
    "likes": 92,
    "comments": 14
   },
@@ -40,7 +57,7 @@
    "station_nick": "양도끼",
    "thumbnail": "https://stimg.sooplive.com/NORMAL_BBS/9/26435439/92131798639683325.png",
    "photos": 1,
-   "views": 2113,
+   "views": 2114,
    "likes": 167,
    "comments": 23
   },
@@ -57,7 +74,7 @@
    "station_nick": "양도끼",
    "thumbnail": "https://stimg.sooplive.com/NORMAL_BBS/9/26435439/36471798520760606.png",
    "photos": 1,
-   "views": 1824,
+   "views": 1825,
    "likes": 105,
    "comments": 17
   },
@@ -584,7 +601,7 @@
    "station_nick": "양도끼",
    "thumbnail": "https://stimg.sooplive.com/NORMAL_BBS/9/26435439/36181797156704564.png",
    "photos": 1,
-   "views": 2584,
+   "views": 2587,
    "likes": 104,
    "comments": 10
   },
