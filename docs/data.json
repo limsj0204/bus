@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01 00:41",
+ "updated_at": "2027-01-01 00:45",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -10,7 +10,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2027-01-01 00:11:13",
+   "newest": "2027-01-01 00:43:24",
    "backfill_days": 7,
    "last_rescan": "2027-01-01 00:00:38"
   },
@@ -20,7 +20,7 @@
    "last_rescan": "2027-01-01 00:00:38"
   },
   "단코한끼|CLIP": {
-   "newest": "2027-01-01 00:34:50",
+   "newest": "2027-01-01 00:43:24",
    "backfill_days": 7,
    "last_rescan": "2027-01-01 00:00:38"
   },
@@ -2525,9 +2525,10 @@
   },
   "299697587": {
    "titles": [
-    "[블리즈]💙와 곧 2027! 힘겨운 싸움을 이기고 왔다"
+    "[블리즈]💙와 곧 2027! 힘겨운 싸움을 이기고 왔다",
+    "[블리즈]💙지금 풍쏘면 너도 열혈 [새해복많이받으세욥!]"
    ],
-   "checked": "2027-01-01 00:15:23"
+   "checked": "2027-01-01 00:45:28"
   }
  },
  "items": [
@@ -2539,7 +2540,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261231/053/209c00cd-bc3d-4651-90ac-d71352fb9569/45737053_r.jpg",
    "date": "2026-12-31 23:29:05",
-   "views": "45",
+   "views": "46",
    "duration": "1:56",
    "url": "https://vod.afreecatv.com/player/216874973",
    "keywords": [
@@ -2565,7 +2566,7 @@
    "streamer_nick": "메론사이다",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261231/487/34957702-8d82-4edc-958c-fd48d805f8be/22670487_r.jpg",
    "date": "2026-12-31 21:55:30",
-   "views": "27",
+   "views": "28",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216863823",
    "keywords": [
@@ -2580,7 +2581,7 @@
    "broad_no": "299697587",
    "b_title": "지피티 스파이더 코스프레 보는 양도끼랑 반응이 같은 윤이제",
    "title_history": [],
-   "broad_title": "[블리즈]💙와 곧 2027! 힘겨운 싸움을 이기고 왔다",
+   "broad_title": "[블리즈]💙지금 풍쏘면 너도 열혈 [새해복많이받으세욥!]",
    "unedited": false
   },
   {
@@ -2643,7 +2644,7 @@
    "streamer_nick": "나드리신",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261231/527/738fa36b-4197-403e-89d7-bf7702444fc8/22668527_r.jpg",
    "date": "2026-12-31 20:43:58",
-   "views": "106",
+   "views": "109",
    "duration": "0:37",
    "url": "https://vod.afreecatv.com/player/216854849",
    "keywords": [
@@ -25406,7 +25407,7 @@
    "streamer_nick": "축구도사여",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/513/88209fab-18f8-4f61-a797-e946006e8a00/22195513_r.jpg",
    "date": "2026-12-04 22:28:11",
-   "views": "1140",
+   "views": "1141",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/214408133",
    "keywords": [
