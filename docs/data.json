@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31 18:55",
+ "updated_at": "2026-12-31 19:01",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -20,12 +20,12 @@
    "last_rescan": "2026-12-31 18:00:45"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-31 18:55:02",
+   "newest": "2026-12-31 18:59:51",
    "backfill_days": 7,
    "last_rescan": "2026-12-31 18:00:45"
   },
   "단코한끼|CATCH": {
-   "newest": "2026-12-31 18:51:00",
+   "newest": "2026-12-31 18:59:09",
    "backfill_days": 7,
    "last_rescan": "2026-12-31 18:00:45"
   },
@@ -2482,9 +2482,10 @@
   },
   "299688913": {
    "titles": [
-    "[아이딜] 갑분 버추얼 콘서트 구경 ₍ᐢ. .ᐢ₎ "
+    "[아이딜] 갑분 버추얼 콘서트 구경 ₍ᐢ. .ᐢ₎ ",
+    "[아이딜] 세상이 좋아졌네... ₍ᐢ. .ᐢ₎ "
    ],
-   "checked": "2026-12-31 18:25:38"
+   "checked": "2026-12-31 19:00:29"
   },
   "299689001": {
    "titles": [
@@ -2514,7 +2515,7 @@
    "streamer_nick": "동그란펭귄_",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261231_45726795_1_r",
    "date": "2026-12-31 18:40:58",
-   "views": "0",
+   "views": "2",
    "duration": "1:39",
    "url": "https://vod.afreecatv.com/player/216841869",
    "keywords": [
@@ -2540,7 +2541,7 @@
    "streamer_nick": "동그란펭귄_",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261231_45726679_1_r",
    "date": "2026-12-31 18:37:01",
-   "views": "3",
+   "views": "7",
    "duration": "1:11",
    "url": "https://vod.afreecatv.com/player/216841483",
    "keywords": [
@@ -2566,7 +2567,7 @@
    "streamer_nick": "자연스러워따",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261231/477/048f2695-46df-4946-90ec-c4d9228b3c8d/45726477_r.jpg",
    "date": "2026-12-31 18:29:06",
-   "views": "12",
+   "views": "14",
    "duration": "2:25",
    "url": "https://vod.afreecatv.com/player/216840741",
    "keywords": [
@@ -2592,7 +2593,7 @@
    "streamer_nick": "민트파이_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261231/361/6c3042fe-d741-4add-9d37-c3dd0002955c/45725361_r.jpg",
    "date": "2026-12-31 17:48:46",
-   "views": "21",
+   "views": "22",
    "duration": "4:33",
    "url": "https://vod.afreecatv.com/player/216836869",
    "keywords": [
@@ -2607,7 +2608,7 @@
    "broad_no": "299688913",
    "b_title": "청백가요대전2 구슬요x여르미x양도끼x힌콕 - WONDERLAND(에이티즈) / 하이타님 반응",
    "title_history": [],
-   "broad_title": "[아이딜] 갑분 버추얼 콘서트 구경 ₍ᐢ. .ᐢ₎ ",
+   "broad_title": "[아이딜] 세상이 좋아졌네... ₍ᐢ. .ᐢ₎ ",
    "unedited": false
   },
   {
@@ -2633,7 +2634,7 @@
    "broad_no": "299688913",
    "b_title": "청백2)구슬요x여르미x양도끼x힌콕 - WONDERLAND(하이타 반응)",
    "title_history": [],
-   "broad_title": "[아이딜] 갑분 버추얼 콘서트 구경 ₍ᐢ. .ᐢ₎ ",
+   "broad_title": "[아이딜] 세상이 좋아졌네... ₍ᐢ. .ᐢ₎ ",
    "unedited": false
   },
   {
@@ -2644,7 +2645,7 @@
    "streamer_nick": "자연스러워따",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261231/561/5eef7975-71c3-4033-ae24-9d09f6b3124e/45723561_r.jpg",
    "date": "2026-12-31 16:28:35",
-   "views": "36",
+   "views": "38",
    "duration": "4:45",
    "url": "https://vod.afreecatv.com/player/216830695",
    "keywords": [
@@ -2722,7 +2723,7 @@
    "streamer_nick": "메론사이다",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261231_45719647_1_r",
    "date": "2026-12-31 11:59:52",
-   "views": "217",
+   "views": "218",
    "duration": "1:18",
    "url": "https://vod.afreecatv.com/player/216815509",
    "keywords": [
@@ -2748,7 +2749,7 @@
    "streamer_nick": "[이중인격]",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261231_45718691_1_r",
    "date": "2026-12-31 09:36:57",
-   "views": "272",
+   "views": "273",
    "duration": "2:48",
    "url": "https://vod.afreecatv.com/player/216810747",
    "keywords": [
@@ -2774,7 +2775,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261231_735_207ad367-120d-4bc5-9b50-45faf1d73e58_45712735_r&column=2&t=1798645383",
    "date": "2026-12-31 00:40:26",
-   "views": "422",
+   "views": "423",
    "duration": "0:32",
    "url": "https://vod.afreecatv.com/player/216783901",
    "keywords": [
@@ -2930,7 +2931,7 @@
    "streamer_nick": "챠롱...?",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0004_480x270_light.png",
    "date": "2026-12-29 23:00:33",
-   "views": "130",
+   "views": "131",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/216686129",
    "keywords": [
@@ -2956,7 +2957,7 @@
    "streamer_nick": "뚱냐링배찌",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261229/193/63429779-4ee4-4ce4-8a6e-f2d62c953cc1/22638193_r.jpg",
    "date": "2026-12-29 22:56:48",
-   "views": "97",
+   "views": "98",
    "duration": "0:30",
    "url": "https://vod.afreecatv.com/player/216685721",
    "keywords": [
@@ -3034,7 +3035,7 @@
    "streamer_nick": "참새였던둘기",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261229/991/708d981e-647e-4878-ab91-a70646f533e6/22636991_r.jpg",
    "date": "2026-12-29 21:58:49",
-   "views": "1649",
+   "views": "1650",
    "duration": "0:48",
    "url": "https://vod.afreecatv.com/player/216679415",
    "keywords": [
@@ -3060,7 +3061,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261229/431/61c24791-8366-4bd2-bfc6-98547eed0b8a/45681431_r.jpg",
    "date": "2026-12-29 19:36:20",
-   "views": "124",
+   "views": "125",
    "duration": "3:36",
    "url": "https://vod.afreecatv.com/player/216665745",
    "keywords": [
@@ -6338,7 +6339,7 @@
    "streamer_nick": "해피356",
    "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
    "date": "2026-12-27 22:27:50",
-   "views": "5",
+   "views": "6",
    "duration": "5:00",
    "url": "https://vod.afreecatv.com/player/216517625",
    "keywords": [
