@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31 18:35",
+ "updated_at": "2026-12-31 18:40",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -8,7 +8,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-31 17:48:46",
+   "newest": "2026-12-31 18:37:01",
    "backfill_days": 7,
    "last_rescan": "2026-12-31 18:00:45"
   },
@@ -18,7 +18,7 @@
    "last_rescan": "2026-12-31 18:00:45"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-31 18:33:40",
+   "newest": "2026-12-31 18:39:37",
    "backfill_days": 7,
    "last_rescan": "2026-12-31 18:00:45"
   },
@@ -240,37 +240,37 @@
    "titles": [
     "후열 결따끼 방탈출2 새로나온 DLC 먹기"
    ],
-   "checked": "2026-12-31 18:30:43"
+   "checked": "2026-12-31 18:40:25"
   },
   "297241551": {
    "titles": [
     "선셋서밋 합방ㅣ결희x단즈x도끼x타요x얼그레x또오냥"
    ],
-   "checked": "2026-12-31 18:30:43"
+   "checked": "2026-12-31 18:40:25"
   },
   "297230175": {
    "titles": [
     "어제 너무 달려서 오늘은 느긋허이"
    ],
-   "checked": "2026-12-31 18:30:43"
+   "checked": "2026-12-31 18:40:25"
   },
   "297140655": {
    "titles": [
     "뽀뽀한 따냥과 돈독한 결코의 합방 [how to fish]"
    ],
-   "checked": "2026-12-31 18:30:43"
+   "checked": "2026-12-31 18:40:25"
   },
   "297121185": {
    "titles": [
     "[머독] 도난당한 택배 랜덤박스 20kg 언박싱"
    ],
-   "checked": "2026-12-31 18:30:43"
+   "checked": "2026-12-31 18:40:25"
   },
   "297088717": {
    "titles": [
     "귀무자 체험 + 메이플스토리 익검 벨로나 뿌시기"
    ],
-   "checked": "2026-12-31 18:30:43"
+   "checked": "2026-12-31 18:40:25"
   },
   "296574015": "[머독] 3시) 레드윙즈 전원 소집 (양도끼 민결희 따린 햇비 최또 강희또 아르바 미르 호발 유현규)",
   "296451065": "[08/18] difficult 합방+후열 롤내전",
@@ -284,20 +284,20 @@
    "titles": [
     "메이플샤타포스 민결희 500억 증발"
    ],
-   "checked": "2026-12-31 18:30:43"
+   "checked": "2026-12-31 18:40:25"
   },
   "296278441": {
    "titles": [
     "#결하 오늘 결따돆 보스돌이 + 후닝님에게 악세상담받기"
    ],
-   "checked": "2026-12-31 18:30:43"
+   "checked": "2026-12-31 18:40:25"
   },
   "296349229": "스탈존 릴파팀 응원단장 미현영입니다! (w.릴파,난워니,주드,리냐,황정민)",
   "296321149": {
    "titles": [
     "[08/13] 잔디찍먹+신스멀 워터파크 합방"
    ],
-   "checked": "2026-12-31 18:30:43"
+   "checked": "2026-12-31 18:40:25"
   },
   "296254127": "8시) 나히아 같이보기",
   "296252837": "7시) ???? 커버곡 공개 ",
@@ -2371,7 +2371,7 @@
    "titles": [
     "제갈금자 방송 3주년 블루점프 다이아 서버 브왁빵"
    ],
-   "checked": "2026-12-30 15:40:41"
+   "checked": "2026-12-31 18:40:25"
   },
   "299649647": {
    "titles": [
@@ -2441,7 +2441,7 @@
    "titles": [
     "[아이딜] 숲 클립 돌아보기 가자잇"
    ],
-   "checked": "2026-12-31 18:05:22"
+   "checked": "2026-12-31 18:40:25"
   },
   "299688913": {
    "titles": [
@@ -2458,6 +2458,32 @@
  },
  "items": [
   {
+   "id": "216841483",
+   "type": "CLIP",
+   "title": "양도끼 애교 / 제갈금자 반응 [1/2]",
+   "streamer_id": "limsj0204",
+   "streamer_nick": "동그란펭귄_",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261231_45726679_1_r",
+   "date": "2026-12-31 18:37:01",
+   "views": "0",
+   "duration": "1:11",
+   "url": "https://vod.afreecatv.com/player/216841483",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "dlsn9911"
+   ],
+   "origin_nick": "제갈금자",
+   "org_title_no": "216725705",
+   "org_timestamp": "1798709821",
+   "broad_no": "299644091",
+   "b_title": "양도끼 애교 / 제갈금자 반응 [1/2]",
+   "title_history": [],
+   "broad_title": "제갈금자 방송 3주년 블루점프 다이아 서버 브왁빵",
+   "unedited": false
+  },
+  {
    "id": "216840741",
    "type": "CLIP",
    "title": "올해의 스트리머 단츄 소감 단코한끼 언급(한결 반응)",
@@ -2465,7 +2491,7 @@
    "streamer_nick": "자연스러워따",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261231/477/048f2695-46df-4946-90ec-c4d9228b3c8d/45726477_r.jpg",
    "date": "2026-12-31 18:29:06",
-   "views": "1",
+   "views": "4",
    "duration": "2:25",
    "url": "https://vod.afreecatv.com/player/216840741",
    "keywords": [
@@ -2543,7 +2569,7 @@
    "streamer_nick": "자연스러워따",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261231/561/5eef7975-71c3-4033-ae24-9d09f6b3124e/45723561_r.jpg",
    "date": "2026-12-31 16:28:35",
-   "views": "33",
+   "views": "34",
    "duration": "4:45",
    "url": "https://vod.afreecatv.com/player/216830695",
    "keywords": [
@@ -2621,7 +2647,7 @@
    "streamer_nick": "메론사이다",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261231_45719647_1_r",
    "date": "2026-12-31 11:59:52",
-   "views": "207",
+   "views": "209",
    "duration": "1:18",
    "url": "https://vod.afreecatv.com/player/216815509",
    "keywords": [
@@ -2647,7 +2673,7 @@
    "streamer_nick": "[이중인격]",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261231_45718691_1_r",
    "date": "2026-12-31 09:36:57",
-   "views": "267",
+   "views": "271",
    "duration": "2:48",
    "url": "https://vod.afreecatv.com/player/216810747",
    "keywords": [
@@ -2933,7 +2959,7 @@
    "streamer_nick": "참새였던둘기",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261229/991/708d981e-647e-4878-ab91-a70646f533e6/22636991_r.jpg",
    "date": "2026-12-29 21:58:49",
-   "views": "1646",
+   "views": "1647",
    "duration": "0:48",
    "url": "https://vod.afreecatv.com/player/216679415",
    "keywords": [
@@ -3037,7 +3063,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261229/815/d4b9a9f7-a3e8-4f46-94f8-4ac6ba0f3da1/22633815_r.jpg",
    "date": "2026-12-29 19:21:10",
-   "views": "309",
+   "views": "310",
    "duration": "0:37",
    "url": "https://vod.afreecatv.com/player/216664511",
    "keywords": [
@@ -3063,7 +3089,7 @@
    "streamer_nick": "민트파이_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261229/009/285e5622-4126-4a57-b933-c72e74cb0714/45680009_r.jpg",
    "date": "2026-12-29 18:43:06",
-   "views": "358",
+   "views": "359",
    "duration": "3:11",
    "url": "https://vod.afreecatv.com/player/216661255",
    "keywords": [
@@ -54259,25 +54285,6 @@
     "spbabobj"
    ],
    "origin_nick": "머독"
-  },
-  {
-   "id": "210696857",
-   "type": "CATCH",
-   "title": "[캐치][SBO 본선 3일차 머독vs우왁굳] 머독팀 패배 / 머독 생일 축하하는 베베리와 몰래 생일빵 때리는 양도끼 / 베베리 : 저 왜 안 뽑았어요?",
-   "streamer_id": "whgud533",
-   "streamer_nick": "애플민트라떼",
-   "thumbnail": "https://iflv14.sooplive.com/clip/20261024/557/a4390dc3-7bf1-4dbd-b5eb-abc00a98236e/21495557_r.jpg",
-   "date": "2026-10-24 21:01:43",
-   "views": "414",
-   "duration": "0:33",
-   "url": "https://vod.afreecatv.com/player/210696857",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "hye11u"
-   ],
-   "origin_nick": "베베리"
   }
  ]
 }
