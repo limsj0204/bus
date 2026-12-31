@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31 23:05",
+ "updated_at": "2026-12-31 23:10",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -10,22 +10,22 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-31 23:03:53",
+   "newest": "2026-12-31 23:06:10",
    "backfill_days": 7,
    "last_rescan": "2026-12-31 21:00:30"
   },
   "도끼|CATCH": {
-   "newest": "2026-12-31 23:00:41",
+   "newest": "2026-12-31 23:08:34",
    "backfill_days": 7,
    "last_rescan": "2026-12-31 21:00:30"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-31 23:03:53",
+   "newest": "2026-12-31 23:09:24",
    "backfill_days": 7,
    "last_rescan": "2026-12-31 21:00:30"
   },
   "단코한끼|CATCH": {
-   "newest": "2026-12-31 23:00:41",
+   "newest": "2026-12-31 23:08:34",
    "backfill_days": 7,
    "last_rescan": "2026-12-31 21:00:30"
   },
@@ -2485,7 +2485,7 @@
     "[아이딜] 갑분 버추얼 콘서트 구경 ₍ᐢ. .ᐢ₎ ",
     "[아이딜] 세상이 좋아졌네... ₍ᐢ. .ᐢ₎ "
    ],
-   "checked": "2026-12-31 22:35:23"
+   "checked": "2026-12-31 23:10:25"
   },
   "299689001": {
    "titles": [
@@ -2517,15 +2517,16 @@
   },
   "299697989": {
    "titles": [
-    "타요 2026년 타요어워즈"
+    "타요 2026년 타요어워즈",
+    "타요 2026년의 마무리는 로이세끼에서..! 오늘 혹시 술먹나요..?"
    ],
-   "checked": "2026-12-31 22:35:23"
+   "checked": "2026-12-31 23:10:25"
   },
   "299697587": {
    "titles": [
     "[블리즈]💙와 곧 2027! 힘겨운 싸움을 이기고 왔다"
    ],
-   "checked": "2026-12-31 22:35:23"
+   "checked": "2026-12-31 23:10:25"
   }
  },
  "items": [
@@ -2578,7 +2579,7 @@
    "broad_no": "299697989",
    "b_title": "타요 2026년 타요어워즈) 최다 합방 시간상-양도끼",
    "title_history": [],
-   "broad_title": "타요 2026년 타요어워즈",
+   "broad_title": "타요 2026년의 마무리는 로이세끼에서..! 오늘 혹시 술먹나요..?",
    "unedited": false
   },
   {
@@ -2604,7 +2605,7 @@
    "broad_no": "299697989",
    "b_title": "타요어워즈 최다 합방 시간상 : 양도끼",
    "title_history": [],
-   "broad_title": "타요 2026년 타요어워즈",
+   "broad_title": "타요 2026년의 마무리는 로이세끼에서..! 오늘 혹시 술먹나요..?",
    "unedited": false
   },
   {
@@ -2771,7 +2772,7 @@
    "streamer_nick": "민트파이_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261231/361/6c3042fe-d741-4add-9d37-c3dd0002955c/45725361_r.jpg",
    "date": "2026-12-31 17:48:46",
-   "views": "48",
+   "views": "49",
    "duration": "4:33",
    "url": "https://vod.afreecatv.com/player/216836869",
    "keywords": [
@@ -2901,7 +2902,7 @@
    "streamer_nick": "메론사이다",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261231_45719647_1_r",
    "date": "2026-12-31 11:59:52",
-   "views": "269",
+   "views": "270",
    "duration": "1:18",
    "url": "https://vod.afreecatv.com/player/216815509",
    "keywords": [
@@ -2927,7 +2928,7 @@
    "streamer_nick": "[이중인격]",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261231_45718691_1_r",
    "date": "2026-12-31 09:36:57",
-   "views": "316",
+   "views": "317",
    "duration": "2:48",
    "url": "https://vod.afreecatv.com/player/216810747",
    "keywords": [
@@ -2953,7 +2954,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261231_735_207ad367-120d-4bc5-9b50-45faf1d73e58_45712735_r&column=2&t=1798645383",
    "date": "2026-12-31 00:40:26",
-   "views": "500",
+   "views": "502",
    "duration": "0:32",
    "url": "https://vod.afreecatv.com/player/216783901",
    "keywords": [
@@ -19987,7 +19988,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261210_45201241_1_r&column=2&t=1796875425",
    "date": "2026-12-10 13:01:19",
-   "views": "612",
+   "views": "613",
    "duration": "1:30",
    "url": "https://vod.afreecatv.com/player/214909293",
    "keywords": [
