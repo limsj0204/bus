@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01 00:45",
+ "updated_at": "2027-01-01 00:50",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -10,22 +10,22 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2027-01-01 00:43:24",
+   "newest": "2027-01-01 00:48:14",
    "backfill_days": 7,
    "last_rescan": "2027-01-01 00:00:38"
   },
   "도끼|CATCH": {
-   "newest": "2026-12-31 23:18:25",
+   "newest": "2027-01-01 00:46:20",
    "backfill_days": 7,
    "last_rescan": "2027-01-01 00:00:38"
   },
   "단코한끼|CLIP": {
-   "newest": "2027-01-01 00:43:24",
+   "newest": "2027-01-01 00:48:14",
    "backfill_days": 7,
    "last_rescan": "2027-01-01 00:00:38"
   },
   "단코한끼|CATCH": {
-   "newest": "2026-12-31 23:41:43",
+   "newest": "2027-01-01 00:46:20",
    "backfill_days": 7,
    "last_rescan": "2027-01-01 00:00:38"
   },
@@ -2540,7 +2540,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261231/053/209c00cd-bc3d-4651-90ac-d71352fb9569/45737053_r.jpg",
    "date": "2026-12-31 23:29:05",
-   "views": "46",
+   "views": "48",
    "duration": "1:56",
    "url": "https://vod.afreecatv.com/player/216874973",
    "keywords": [
@@ -2644,7 +2644,7 @@
    "streamer_nick": "나드리신",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261231/527/738fa36b-4197-403e-89d7-bf7702444fc8/22668527_r.jpg",
    "date": "2026-12-31 20:43:58",
-   "views": "109",
+   "views": "111",
    "duration": "0:37",
    "url": "https://vod.afreecatv.com/player/216854849",
    "keywords": [
@@ -31159,7 +31159,7 @@
    "streamer_nick": "감성꼬마._.",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261130_44962051_1_r",
    "date": "2026-11-30 17:18:07",
-   "views": "152",
+   "views": "153",
    "duration": "4:27",
    "url": "https://vod.afreecatv.com/player/213997505",
    "keywords": [
@@ -45599,7 +45599,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261114_057_e2b11efe-1b70-45c3-956a-e3900e05ccca_44597057_r&column=2&t=1794646104",
    "date": "2026-11-14 17:47:27",
-   "views": "1199",
+   "views": "1200",
    "duration": "2:10",
    "url": "https://vod.afreecatv.com/player/212599611",
    "keywords": [
