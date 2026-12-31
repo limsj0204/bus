@@ -1,14 +1,16 @@
 {
- "updated_at": "2026-12-31 18:40",
+ "updated_at": "2026-12-31 18:43",
  "keywords": [
   "도끼",
   "단코한끼",
   "함장",
-  "돆"
+  "돆",
+  "결따끼",
+  "멘헤라버스"
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-31 18:37:01",
+   "newest": "2026-12-31 18:40:58",
    "backfill_days": 7,
    "last_rescan": "2026-12-31 18:00:45"
   },
@@ -18,12 +20,12 @@
    "last_rescan": "2026-12-31 18:00:45"
   },
   "단코한끼|CLIP": {
-   "newest": "2026-12-31 18:39:37",
+   "newest": "2026-12-31 18:40:39",
    "backfill_days": 7,
    "last_rescan": "2026-12-31 18:00:45"
   },
   "단코한끼|CATCH": {
-   "newest": "2026-12-31 18:32:02",
+   "newest": "2026-12-31 18:42:21",
    "backfill_days": 7,
    "last_rescan": "2026-12-31 18:00:45"
   },
@@ -46,6 +48,26 @@
    "newest": "2026-11-30 23:38:38",
    "backfill_days": 7,
    "last_rescan": "2026-12-31 18:00:45"
+  },
+  "결따끼|CLIP": {
+   "newest": "2026-12-27 22:27:50",
+   "backfill_days": 7,
+   "last_rescan": "2026-12-31 18:42:43"
+  },
+  "결따끼|CATCH": {
+   "newest": "2026-12-30 12:25:49",
+   "backfill_days": 7,
+   "last_rescan": "2026-12-31 18:42:43"
+  },
+  "멘헤라버스|CLIP": {
+   "newest": "2026-12-28 23:25:39",
+   "backfill_days": 7,
+   "last_rescan": "2026-12-31 18:42:43"
+  },
+  "멘헤라버스|CATCH": {
+   "newest": "2026-12-06 07:26:25",
+   "backfill_days": 7,
+   "last_rescan": "2026-12-31 18:42:43"
   }
  },
  "broad_titles": {
@@ -118,7 +140,7 @@
     "[금이봤] 메소로 타요방셀 사는 강만식 보는 제갈금자 반응(feat.양도끼)",
     "[레드윙즈 송년회] 올해를 돌아보는 레드윙즈 - 외로운 양도끼 / 파인다이닝 가고싶었던 민결희 - 예약 데이트 요청하는 머독 / 나쁘지 않았다는 프리터"
    ],
-   "checked": "2026-12-31 18:35:21"
+   "checked": "2026-12-31 18:42:43"
   },
   "298134123": "악몽을 치료해줄 사람 어디없나",
   "298146241": "블루점프 인보키어 합방",
@@ -361,7 +383,12 @@
   "298757601": "[드롭스] 바이스시티 가기전 드롭스 쌀먹하고 주보돌이",
   "298763275": "오늘 저녁메뉴 김장김치와 수육 미쳤다",
   "298774785": "세상에. 왁굳님의 편지. 아직도 안읽었음. 열혈의 편지읽기 컨텐츠. [이브닛]",
-  "298763405": "미르랑 놀아!!!💙",
+  "298763405": {
+   "titles": [
+    "미르랑 놀아!!!💙"
+   ],
+   "checked": "2026-12-31 18:42:43"
+  },
   "298762257": "타요 내일뭐하지?",
   "298784961": "앙용하세요리",
   "298777419": "블루점프 드릴 말씀 있습니다 위기입니다",
@@ -461,7 +488,13 @@
   "298878003": "노래가 죽이는 와우",
   "298894939": "죄송합니다... ㅎㅎ;",
   "298897593": "오빠 나 뭐 달라진 거 없어? ㅎ [이브닛]",
-  "298898565": "안녕하세용 _!",
+  "298898565": {
+   "titles": [
+    "안녕하세용 _!",
+    "로이세끼2 강화해야되나요 시간을까야되나요"
+   ],
+   "checked": "2026-12-31 18:42:43"
+  },
   "298895225": "[블리즈]💙아 청춘이여... 다시 돌아와다오...[릴파님 마법학교 UP 부탁드림다]",
   "298899537": "왜요? 제가 치질 걸린 사람 같으세요?",
   "298873615": "진호님께 들겼습니다 + 와우 인던 뺑이 + 검바낙 사전퀘",
@@ -472,7 +505,7 @@
     "타요 오늘 할말이 많습니다..",
     "타요"
    ],
-   "checked": "2026-11-29 00:00:42"
+   "checked": "2026-12-31 18:42:43"
   },
   "298898417": "천양님 긴급소집..ㄷㄷ ;;",
   "298891897": {
@@ -556,7 +589,7 @@
    "titles": [
     "타요릴파도끼 좀보이드 하드코어 api 많관부 / 벌칙 마크 하드코어 켠왕"
    ],
-   "checked": "2026-11-29 18:58:17"
+   "checked": "2026-12-31 18:42:43"
   },
   "298930107": {
    "titles": [
@@ -665,7 +698,7 @@
     "도박 후열 멘헤라버스",
     "타요의놀이터 시즌 8 까지 + 도박 후열 멘헤라버스"
    ],
-   "checked": "2026-12-01 08:35:31"
+   "checked": "2026-12-31 18:42:43"
   },
   "298953549": {
    "titles": [
@@ -1045,7 +1078,7 @@
     "화양의 미스테리 2부 멘헤라버스",
     "더빙게임 + 화양의 미스테리 2부 멘헤라버스"
    ],
-   "checked": "2026-12-05 17:00:43"
+   "checked": "2026-12-31 18:42:43"
   },
   "299091553": {
    "titles": [
@@ -1120,13 +1153,14 @@
     "타요 창중에 창은 쉽창이다 잠수함게임 sonar 민결희 얼그레 따린 화양 봄세이",
     "타요"
    ],
-   "checked": "2026-12-07 06:40:32"
+   "checked": "2026-12-31 18:42:43"
   },
   "299126017": {
    "titles": [
-    "🌹짜히가 와써🌹"
+    "🌹짜히가 와써🌹",
+    "🌹견이봤 + 고민상담 + 루틴🌹"
    ],
-   "checked": "2026-12-07 06:35:25"
+   "checked": "2026-12-31 18:42:43"
   },
   "299130919": {
    "titles": [
@@ -1195,9 +1229,10 @@
    "titles": [
     "하위이잉",
     "타요가 선물해준 검강화게임 시작합니다",
-    "검강화하는게임 forgetax "
+    "검강화하는게임 forgetax ",
+    "검강화하는게임 forgetax"
    ],
-   "checked": "2026-12-08 13:25:21"
+   "checked": "2026-12-31 18:42:43"
   },
   "299146327": {
    "titles": [
@@ -1391,7 +1426,7 @@
    "titles": [
     "용사가 던전 클리어 못하게 막는 게임"
    ],
-   "checked": "2026-12-10 19:05:23"
+   "checked": "2026-12-31 18:42:43"
   },
   "299207059": {
    "titles": [
@@ -1431,7 +1466,7 @@
    "titles": [
     "따린 끠끼 결희 지구에 떨어지는 운석을 파괴해라"
    ],
-   "checked": "2026-12-11 02:45:31"
+   "checked": "2026-12-31 18:42:43"
   },
   "299216643": {
    "titles": [
@@ -1613,7 +1648,7 @@
     "버추얼 갈통고사 종합편 w.단즈,빅토리,뽀린걸,제갈금자,한결 + 후열카페",
     "2부 버추얼 갈통고사 종합편 w.단즈,빅토리,뽀린걸,제갈금자,한결 + 후열카페"
    ],
-   "checked": "2026-12-16 00:10:34"
+   "checked": "2026-12-31 18:42:43"
   },
   "299324407": {
    "titles": [
@@ -1810,7 +1845,7 @@
     "[머독] 200만원 근력증강수트 리뷰",
     "[머독] 하이퍼드 오늘은 9성 레이드 도전"
    ],
-   "checked": "2026-12-19 03:35:26"
+   "checked": "2026-12-31 18:42:43"
   },
   "299396473": {
    "titles": [
@@ -1865,9 +1900,10 @@
    "titles": [
     "따린 등장!ㅣN커넥트 응원 한번씩 부탁드립니당",
     "본섭 재획 레츠기릿ㅣN커넥트 응원 한번씩 부탁드립니당",
-    "호영과 함께ㅣN커넥트 응원 한번씩 부탁드립니당"
+    "호영과 함께ㅣN커넥트 응원 한번씩 부탁드립니당",
+    "마무리는 미스테리ㅣN커넥트 응원 한번씩 부탁드립니당"
    ],
-   "checked": "2026-12-21 01:35:22"
+   "checked": "2026-12-31 18:42:43"
   },
   "299441565": {
    "titles": [
@@ -1947,9 +1983,10 @@
   },
   "299491409": {
    "titles": [
-    "안뇽하세요 방갑씁니다"
+    "안뇽하세요 방갑씁니다",
+    "따린이랑 주보돌이 + 메짱이 스펙 되기"
    ],
-   "checked": "2026-12-23 02:00:35"
+   "checked": "2026-12-31 18:42:43"
   },
   "299490643": {
    "titles": [
@@ -2272,7 +2309,7 @@
     "술먹방 재미가있었다",
     "레드윙즈 송년회 술먹방 ㅋㅋ"
    ],
-   "checked": "2026-12-29 00:00:37"
+   "checked": "2026-12-31 18:42:43"
   },
   "299607491": {
    "titles": [
@@ -2454,9 +2491,47 @@
     "잔디동과 대포릴과 발리볼과 동아리모음과 눕프핵과 음주 와연콘과 와돋이 하는 날  [이브닛]"
    ],
    "checked": "2026-12-31 18:30:43"
+  },
+  "299100087": {
+   "titles": [
+    "타요"
+   ],
+   "checked": "2026-12-31 18:42:43"
+  },
+  "299045025": {
+   "titles": [
+    "수많은 장르가 들어있었던 소아온.."
+   ],
+   "checked": "2026-12-31 18:42:43"
   }
  },
  "items": [
+  {
+   "id": "216841869",
+   "type": "CLIP",
+   "title": "양도끼 애교 / 제갈금자 반음 [2/2]",
+   "streamer_id": "limsj0204",
+   "streamer_nick": "동그란펭귄_",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261231_45726795_1_r",
+   "date": "2026-12-31 18:40:58",
+   "views": "0",
+   "duration": "1:39",
+   "url": "https://vod.afreecatv.com/player/216841869",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "dlsn9911"
+   ],
+   "origin_nick": "제갈금자",
+   "org_title_no": "216725705",
+   "org_timestamp": "1798710058",
+   "broad_no": "299644091",
+   "b_title": "양도끼 애교 / 제갈금자 반음 [2/2]",
+   "title_history": [],
+   "broad_title": "제갈금자 방송 3주년 블루점프 다이아 서버 브왁빵",
+   "unedited": false
+  },
   {
    "id": "216841483",
    "type": "CLIP",
@@ -2465,7 +2540,7 @@
    "streamer_nick": "동그란펭귄_",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261231_45726679_1_r",
    "date": "2026-12-31 18:37:01",
-   "views": "0",
+   "views": "2",
    "duration": "1:11",
    "url": "https://vod.afreecatv.com/player/216841483",
    "keywords": [
@@ -2491,7 +2566,7 @@
    "streamer_nick": "자연스러워따",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261231/477/048f2695-46df-4946-90ec-c4d9228b3c8d/45726477_r.jpg",
    "date": "2026-12-31 18:29:06",
-   "views": "4",
+   "views": "5",
    "duration": "2:25",
    "url": "https://vod.afreecatv.com/player/216840741",
    "keywords": [
@@ -2569,7 +2644,7 @@
    "streamer_nick": "자연스러워따",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261231/561/5eef7975-71c3-4033-ae24-9d09f6b3124e/45723561_r.jpg",
    "date": "2026-12-31 16:28:35",
-   "views": "34",
+   "views": "35",
    "duration": "4:45",
    "url": "https://vod.afreecatv.com/player/216830695",
    "keywords": [
@@ -2647,7 +2722,7 @@
    "streamer_nick": "메론사이다",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261231_45719647_1_r",
    "date": "2026-12-31 11:59:52",
-   "views": "209",
+   "views": "210",
    "duration": "1:18",
    "url": "https://vod.afreecatv.com/player/216815509",
    "keywords": [
@@ -3301,7 +3376,8 @@
    "duration": "2:00",
    "url": "https://vod.afreecatv.com/player/216604453",
    "keywords": [
-    "도끼"
+    "도끼",
+    "멘헤라버스"
    ],
    "origin_ids": [
     "b13246"
@@ -6250,6 +6326,32 @@
    "org_timestamp": "1798379161",
    "broad_no": "299605627",
    "b_title": "[레드윙즈 송년회] 도끼한테 서운했던 결희",
+   "title_history": [],
+   "broad_title": "레드윙즈 송년회 술먹방 ㅋㅋ",
+   "unedited": false
+  },
+  {
+   "id": "216517625",
+   "type": "CLIP",
+   "title": "[민결회]:/결따끼 영원해/머독님지문,모에화",
+   "streamer_id": "hapi356",
+   "streamer_nick": "해피356",
+   "thumbnail": "https://res.sooplive.com/images/thumb/vod/0082_480x270_light.png",
+   "date": "2026-12-27 22:27:50",
+   "views": "5",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/216517625",
+   "keywords": [
+    "결따끼"
+   ],
+   "origin_ids": [
+    "mingyeolhee"
+   ],
+   "origin_nick": "민결희",
+   "org_title_no": "216544679",
+   "org_timestamp": "1798378070",
+   "broad_no": "299605627",
+   "b_title": "[민결회]:/결따끼 영원해/머독님지문,모에화",
    "title_history": [],
    "broad_title": "레드윙즈 송년회 술먹방 ㅋㅋ",
    "unedited": false
@@ -14809,6 +14911,32 @@
    "unedited": false
   },
   {
+   "id": "215987563",
+   "type": "CLIP",
+   "title": "[민결희] ] 머잘알 결따끼에 당황한 머독 / 민결희 반응",
+   "streamer_id": "wkdwn427",
+   "streamer_nick": "주장._.",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261222/141/2aafae46-61ea-4f94-81c2-4ee80c9a889e/45485141_r.jpg",
+   "date": "2026-12-22 19:53:33",
+   "views": "93",
+   "duration": "4:19",
+   "url": "https://vod.afreecatv.com/player/215987563",
+   "keywords": [
+    "결따끼"
+   ],
+   "origin_ids": [
+    "mingyeolhee"
+   ],
+   "origin_nick": "민결희",
+   "org_title_no": "216036729",
+   "org_timestamp": "1797936813",
+   "broad_no": "299491409",
+   "b_title": "[민결희] ] 머잘알 결따끼에 당황한 머독 / 민결희 반응",
+   "title_history": [],
+   "broad_title": "따린이랑 주보돌이 + 메짱이 스펙 되기",
+   "unedited": false
+  },
+  {
    "id": "215987353",
    "type": "CLIP",
    "title": "[민결희 반응] 페이커 행동 하는 양도끼",
@@ -15667,6 +15795,32 @@
    "unedited": false
   },
   {
+   "id": "215875431",
+   "type": "CLIP",
+   "title": "머부장을 너무 잘아는 결따끼/ 따린님 ㅋㅋㅋㅋ",
+   "streamer_id": "nbazzi1245",
+   "streamer_nick": "귀찮은배찌",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261221_45455247_1_r",
+   "date": "2026-12-21 09:54:09",
+   "views": "37",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/215875431",
+   "keywords": [
+    "결따끼"
+   ],
+   "origin_ids": [
+    "insome0319"
+   ],
+   "origin_nick": "따린",
+   "org_title_no": "215870287",
+   "org_timestamp": "1797814449",
+   "broad_no": "299448183",
+   "b_title": "머부장을 너무 잘아는 결따끼/ 따린님 ㅋㅋㅋㅋ",
+   "title_history": [],
+   "broad_title": "마무리는 미스테리ㅣN커넥트 응원 한번씩 부탁드립니당",
+   "unedited": false
+  },
+  {
    "id": "215836677",
    "type": "CLIP",
    "title": "페이커처럼 메이플 하는 양도끼 / 코렛트 반응",
@@ -16210,6 +16364,32 @@
    "b_title": "양도끼 : 영국은 영어써요? / 빙밍 반응",
    "title_history": [],
    "broad_title": "카페를 탈탈탈탈 털어보쟈링",
+   "unedited": false
+  },
+  {
+   "id": "215658505",
+   "type": "CLIP",
+   "title": "머잘알 결따끼 보고 바로 스코프 하는 머독님 ㅋㅋㅋㅋ",
+   "streamer_id": "nbazzi1245",
+   "streamer_nick": "뚱냐링배찌",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261218/843/6292d78f-a660-4603-958d-4ce092558036/45395843_r.jpg",
+   "date": "2026-12-18 22:04:34",
+   "views": "202",
+   "duration": "4:14",
+   "url": "https://vod.afreecatv.com/player/215658505",
+   "keywords": [
+    "결따끼"
+   ],
+   "origin_ids": [
+    "spbabobj"
+   ],
+   "origin_nick": "머독",
+   "org_title_no": "215695385",
+   "org_timestamp": "1797599074",
+   "broad_no": "299403989",
+   "b_title": "머잘알 결따끼 보고 바로 스코프 하는 머독님 ㅋㅋㅋㅋ",
+   "title_history": [],
+   "broad_title": "[머독] 하이퍼드 오늘은 9성 레이드 도전",
    "unedited": false
   },
   {
@@ -17326,6 +17506,32 @@
    "org_timestamp": "1797326004",
    "broad_no": "299324195",
    "b_title": "양도끼: 영국은 영어 써요? (w.영국 유학 다녀온 대월향) / 여르미 반응 🧡: 갈통고사에 부르도록 하겠습니다!!",
+   "title_history": [],
+   "broad_title": "2부 버추얼 갈통고사 종합편 w.단즈,빅토리,뽀린걸,제갈금자,한결 + 후열카페",
+   "unedited": false
+  },
+  {
+   "id": "215378427",
+   "type": "CLIP",
+   "title": "멘헤라버스 친구들 앞에서 매운 라면 부심 부리다가 놀림받는 릴파 / 여르미 반응",
+   "streamer_id": "crew124",
+   "streamer_nick": "펠레르",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261215_45323127_1_r&column=2&t=1797324196",
+   "date": "2026-12-15 17:41:07",
+   "views": "246",
+   "duration": "2:02",
+   "url": "https://vod.afreecatv.com/player/215378427",
+   "keywords": [
+    "멘헤라버스"
+   ],
+   "origin_ids": [
+    "yeorumi030"
+   ],
+   "origin_nick": "여르미_",
+   "org_title_no": "215377077",
+   "org_timestamp": "1797324067",
+   "broad_no": "299324195",
+   "b_title": "멘헤라버스 친구들 앞에서 매운 라면 부심 부리다가 놀림받는 릴파 / 여르미 반응",
    "title_history": [],
    "broad_title": "2부 버추얼 갈통고사 종합편 w.단즈,빅토리,뽀린걸,제갈금자,한결 + 후열카페",
    "unedited": false
@@ -18449,6 +18655,32 @@
    "unedited": false
   },
   {
+   "id": "215131481",
+   "type": "CLIP",
+   "title": "[이거봤나요]멘헤라버스 오프닝영상(1,2편) | 릴파님 반응",
+   "streamer_id": "doght",
+   "streamer_nick": "잔잔벼리♬",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261212_45258617_1_r",
+   "date": "2026-12-12 21:15:43",
+   "views": "87",
+   "duration": "3:14",
+   "url": "https://vod.afreecatv.com/player/215131481",
+   "keywords": [
+    "멘헤라버스"
+   ],
+   "origin_ids": [
+    "lilpa0309"
+   ],
+   "origin_nick": "릴파♬",
+   "org_title_no": "214886151",
+   "org_timestamp": "1797077743",
+   "broad_no": "299190033",
+   "b_title": "[이거봤나요]멘헤라버스 오프닝영상(1,2편) | 릴파님 반응",
+   "title_history": [],
+   "broad_title": "용사가 던전 클리어 못하게 막는 게임",
+   "unedited": false
+  },
+  {
    "id": "215115965",
    "type": "CLIP",
    "title": "코렛트는 억와를 즐기고 있다는 도끼 / 한결 반응 ㅋㅋㅋㅋㅋ",
@@ -18950,11 +19182,12 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261210/879/a98f9e27-f4f8-455d-a80e-37921c1dfd24/45209879_r.jpg",
    "date": "2026-12-10 21:06:39",
-   "views": "507",
+   "views": "562",
    "duration": "2:00",
    "url": "https://vod.afreecatv.com/player/214941829",
    "keywords": [
-    "도끼"
+    "도끼",
+    "멘헤라버스"
    ],
    "origin_ids": [
     "mingyeolhee"
@@ -18964,6 +19197,58 @@
    "org_timestamp": "1796904399",
    "broad_no": "299217311",
    "b_title": "[민결희 반응] 타요의 멘헤라버스(타요, 민결희, 양도끼, 릴파) AI 오프닝(원피스)을 보는 릴파",
+   "title_history": [],
+   "broad_title": "따린 끠끼 결희 지구에 떨어지는 운석을 파괴해라",
+   "unedited": false
+  },
+  {
+   "id": "214941379",
+   "type": "CLIP",
+   "title": "멘헤라버스 AI 오프닝 보는 릴파 보는 민결희",
+   "streamer_id": "xovkf930",
+   "streamer_nick": "축구도사여",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261210/751/fc7511d9-271d-4635-a7d3-11e61305aafc/45209751_r.jpg",
+   "date": "2026-12-10 21:01:52",
+   "views": "62",
+   "duration": "1:51",
+   "url": "https://vod.afreecatv.com/player/214941379",
+   "keywords": [
+    "멘헤라버스"
+   ],
+   "origin_ids": [
+    "mingyeolhee"
+   ],
+   "origin_nick": "민결희",
+   "org_title_no": "214983193",
+   "org_timestamp": "1796904112",
+   "broad_no": "299217311",
+   "b_title": "멘헤라버스 AI 오프닝 보는 릴파 보는 민결희",
+   "title_history": [],
+   "broad_title": "따린 끠끼 결희 지구에 떨어지는 운석을 파괴해라",
+   "unedited": false
+  },
+  {
+   "id": "214941249",
+   "type": "CLIP",
+   "title": "[민결희] 멘헤라버스 AI 오프닝을 보는 릴파 / 민결희 반응",
+   "streamer_id": "wkdwn427",
+   "streamer_nick": "주장._.",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261210/709/ae2b2e22-c096-4a28-a8d2-8514d9f7cbf3/45209709_r.jpg",
+   "date": "2026-12-10 21:00:47",
+   "views": "127",
+   "duration": "1:50",
+   "url": "https://vod.afreecatv.com/player/214941249",
+   "keywords": [
+    "멘헤라버스"
+   ],
+   "origin_ids": [
+    "mingyeolhee"
+   ],
+   "origin_nick": "민결희",
+   "org_title_no": "214983193",
+   "org_timestamp": "1796904047",
+   "broad_no": "299217311",
+   "b_title": "[민결희] 멘헤라버스 AI 오프닝을 보는 릴파 / 민결희 반응",
    "title_history": [],
    "broad_title": "따린 끠끼 결희 지구에 떨어지는 운석을 파괴해라",
    "unedited": false
@@ -19148,6 +19433,32 @@
    "b_title": "구구에게 벽을 느낀 도끼 금자 반응",
    "title_history": [],
    "broad_title": "후열 블루점프 팬게임 해보기",
+   "unedited": false
+  },
+  {
+   "id": "214919965",
+   "type": "CLIP",
+   "title": "멘헤라버스 등장 명품 조연 마자용",
+   "streamer_id": "beoman27",
+   "streamer_nick": "바문",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261210_45203675_1_r",
+   "date": "2026-12-10 16:47:53",
+   "views": "20",
+   "duration": "1:00",
+   "url": "https://vod.afreecatv.com/player/214919965",
+   "keywords": [
+    "멘헤라버스"
+   ],
+   "origin_ids": [
+    "mingyeolhee"
+   ],
+   "origin_nick": "민결희",
+   "org_title_no": "214430205",
+   "org_timestamp": "1796888873",
+   "broad_no": "299069363",
+   "b_title": "멘헤라버스 등장 명품 조연 마자용",
+   "title_history": [],
+   "broad_title": "더빙게임 + 화양의 미스테리 2부 멘헤라버스",
    "unedited": false
   },
   {
@@ -19470,11 +19781,12 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261210_45201263_1_r&column=2&t=1796875610",
    "date": "2026-12-10 13:05:37",
-   "views": "660",
+   "views": "773",
    "duration": "1:44",
    "url": "https://vod.afreecatv.com/player/214909445",
    "keywords": [
-    "도끼"
+    "도끼",
+    "멘헤라버스"
    ],
    "origin_ids": [
     "lilpa0309"
@@ -19496,11 +19808,12 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261210_45201241_1_r&column=2&t=1796875425",
    "date": "2026-12-10 13:01:19",
-   "views": "527",
+   "views": "609",
    "duration": "1:30",
    "url": "https://vod.afreecatv.com/player/214909293",
    "keywords": [
-    "도끼"
+    "도끼",
+    "멘헤라버스"
    ],
    "origin_ids": [
     "lilpa0309"
@@ -19824,6 +20137,110 @@
    "b_title": "운전 면허 시험 필기 점수 공개하는 양도끼 + 택시 기사에게 차 추천 받은 양도끼 / 마왕 반응",
    "title_history": [],
    "broad_title": "오늘은 브산동",
+   "unedited": false
+  },
+  {
+   "id": "214839911",
+   "type": "CLIP",
+   "title": "멘헤라버스 오프닝 영상(릴파님 반응)",
+   "streamer_id": "dnfla9781",
+   "streamer_nick": "레인_RAIN",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261209/429/cff23f1f-e397-47e0-9e91-b0831fc67691/45182429_r.jpg",
+   "date": "2026-12-09 18:53:35",
+   "views": "135",
+   "duration": "3:14",
+   "url": "https://vod.afreecatv.com/player/214839911",
+   "keywords": [
+    "멘헤라버스"
+   ],
+   "origin_ids": [
+    "lilpa0309"
+   ],
+   "origin_nick": "릴파♬",
+   "org_title_no": "214886151",
+   "org_timestamp": "1796810015",
+   "broad_no": "299190033",
+   "b_title": "멘헤라버스 오프닝 영상(릴파님 반응)",
+   "title_history": [],
+   "broad_title": "용사가 던전 클리어 못하게 막는 게임",
+   "unedited": false
+  },
+  {
+   "id": "214839835",
+   "type": "CLIP",
+   "title": "[이거봤나요]멘헤라버스 신작 오프닝 영상 | 릴파님 반응",
+   "streamer_id": "doght",
+   "streamer_nick": "잔잔벼리♬",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261209/417/26abc0a1-4744-4ada-985c-958d2eda52d7/45182417_r.jpg",
+   "date": "2026-12-09 18:52:57",
+   "views": "76",
+   "duration": "3:05",
+   "url": "https://vod.afreecatv.com/player/214839835",
+   "keywords": [
+    "멘헤라버스"
+   ],
+   "origin_ids": [
+    "lilpa0309"
+   ],
+   "origin_nick": "릴파♬",
+   "org_title_no": "214886151",
+   "org_timestamp": "1796809977",
+   "broad_no": "299190033",
+   "b_title": "[이거봤나요]멘헤라버스 신작 오프닝 영상 | 릴파님 반응",
+   "title_history": [],
+   "broad_title": "용사가 던전 클리어 못하게 막는 게임",
+   "unedited": false
+  },
+  {
+   "id": "214839797",
+   "type": "CLIP",
+   "title": "타요 멘헤라버스 오프닝 보고 좋아하는 릴파",
+   "streamer_id": "ysk304",
+   "streamer_nick": "월룩이",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261209/405/54aa0ffc-fb0b-4de0-8b4f-405a8aea90c8/45182405_r.jpg",
+   "date": "2026-12-09 18:52:25",
+   "views": "6659",
+   "duration": "3:13",
+   "url": "https://vod.afreecatv.com/player/214839797",
+   "keywords": [
+    "멘헤라버스"
+   ],
+   "origin_ids": [
+    "lilpa0309"
+   ],
+   "origin_nick": "릴파♬",
+   "org_title_no": "214886151",
+   "org_timestamp": "1796809945",
+   "broad_no": "299190033",
+   "b_title": "타요 멘헤라버스 오프닝 보고 좋아하는 릴파",
+   "title_history": [],
+   "broad_title": "용사가 던전 클리어 못하게 막는 게임",
+   "unedited": false
+  },
+  {
+   "id": "214839795",
+   "type": "CLIP",
+   "title": "[이세돌] 릴파 타요 멘헤라버스 오프닝 영상 반응",
+   "streamer_id": "topstar90",
+   "streamer_nick": "바른_",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261209/403/de6fe43f-2a09-45b7-a79b-0842751f5927/45182403_r.jpg",
+   "date": "2026-12-09 18:52:25",
+   "views": "235",
+   "duration": "3:12",
+   "url": "https://vod.afreecatv.com/player/214839795",
+   "keywords": [
+    "멘헤라버스"
+   ],
+   "origin_ids": [
+    "lilpa0309"
+   ],
+   "origin_nick": "릴파♬",
+   "org_title_no": "214886151",
+   "org_timestamp": "1796809945",
+   "broad_no": "299190033",
+   "b_title": "[이세돌] 릴파 타요 멘헤라버스 오프닝 영상 반응",
+   "title_history": [],
+   "broad_title": "용사가 던전 클리어 못하게 막는 게임",
    "unedited": false
   },
   {
@@ -20894,6 +21311,32 @@
    "unedited": false
   },
   {
+   "id": "214720487",
+   "type": "CLIP",
+   "title": "[클립][민결희] 멘헤라버스 ai 오프닝(나루토) / 민결희 반응",
+   "streamer_id": "wkdwn427",
+   "streamer_nick": "주장._.",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261208_45153741_1_r",
+   "date": "2026-12-08 07:43:03",
+   "views": "212",
+   "duration": "2:40",
+   "url": "https://vod.afreecatv.com/player/214720487",
+   "keywords": [
+    "멘헤라버스"
+   ],
+   "origin_ids": [
+    "mingyeolhee"
+   ],
+   "origin_nick": "민결희",
+   "org_title_no": "214705307",
+   "org_timestamp": "1796683383",
+   "broad_no": "299146213",
+   "b_title": "[클립][민결희] 멘헤라버스 ai 오프닝(나루토) / 민결희 반응",
+   "title_history": [],
+   "broad_title": "검강화하는게임 forgetax",
+   "unedited": false
+  },
+  {
    "id": "214720285",
    "type": "CLIP",
    "title": "[클립][민결희] 양도끼 필기시험 도와주다가 속에 천불 난 제갈금자 / 민결희 반응",
@@ -21291,11 +21734,12 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/945/0d99c94f-5028-450c-a8c0-bee7a04f82b3/45141945_r.jpg",
    "date": "2026-12-07 20:52:04",
-   "views": "886",
+   "views": "940",
    "duration": "2:47",
    "url": "https://vod.afreecatv.com/player/214674213",
    "keywords": [
-    "도끼"
+    "도끼",
+    "멘헤라버스"
    ],
    "origin_ids": [
     "mingyeolhee"
@@ -23078,6 +23522,32 @@
    "unedited": false
   },
   {
+   "id": "214599787",
+   "type": "CLIP",
+   "title": "[클립]멘헤라버스 친구들 앞에서 매운 라면 부심 부리다가 놀림받는 릴파 / 견자희 반응",
+   "streamer_id": "crew124",
+   "streamer_nick": "펠레르",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261206_589_1ca94416-0fed-4a4d-8921-4ec05c74e0bc_45124589_r&column=2&t=1796564854",
+   "date": "2026-12-06 22:45:34",
+   "views": "354",
+   "duration": "4:46",
+   "url": "https://vod.afreecatv.com/player/214599787",
+   "keywords": [
+    "멘헤라버스"
+   ],
+   "origin_ids": [
+    "gyeonjahee"
+   ],
+   "origin_nick": "견자희",
+   "org_title_no": "214631837",
+   "org_timestamp": "1796564734",
+   "broad_no": "299126017",
+   "b_title": "[클립]멘헤라버스 친구들 앞에서 매운 라면 부심 부리다가 놀림받는 릴파 / 견자희 반응",
+   "title_history": [],
+   "broad_title": "🌹견이봤 + 고민상담 + 루틴🌹",
+   "unedited": false
+  },
+  {
    "id": "214598069",
    "type": "CLIP",
    "title": "[클립][이거봤니]방심하면 안되는이유 - 릴파X타요X민결희X양도끼 - [마크 하코서버] | 자희님 반응",
@@ -23111,11 +23581,12 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261206_987_8ab7ec66-23e7-49a0-ab3c-ff9a81a97124_45123987_r&column=2&t=1796563916",
    "date": "2026-12-06 22:30:22",
-   "views": "341",
+   "views": "368",
    "duration": "3:06",
    "url": "https://vod.afreecatv.com/player/214598003",
    "keywords": [
-    "도끼"
+    "도끼",
+    "멘헤라버스"
    ],
    "origin_ids": [
     "gyeonjahee"
@@ -23153,6 +23624,110 @@
    "b_title": "[클립]타요 VR 대회 피해야하는 사람 양도끼,박재박",
    "title_history": [],
    "broad_title": "타요 창중에 창은 쉽창이다 잠수함게임 sonar 민결희 얼그레 따린 화양 봄세이",
+   "unedited": false
+  },
+  {
+   "id": "214584317",
+   "type": "CLIP",
+   "title": "[클립]타요 오프닝 영상 멘헤라버스2 (좀보 , 마크 )",
+   "streamer_id": "cnfehdeodnjs",
+   "streamer_nick": "타결",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261206_45119669_1_r",
+   "date": "2026-12-06 20:19:07",
+   "views": "131",
+   "duration": "1:24",
+   "url": "https://vod.afreecatv.com/player/214584317",
+   "keywords": [
+    "멘헤라버스"
+   ],
+   "origin_ids": [
+    "b13246"
+   ],
+   "origin_nick": "타요~",
+   "org_title_no": "214541371",
+   "org_timestamp": "1796555947",
+   "broad_no": "299100087",
+   "b_title": "[클립]타요 오프닝 영상 멘헤라버스2 (좀보 , 마크 )",
+   "title_history": [],
+   "broad_title": "타요",
+   "unedited": false
+  },
+  {
+   "id": "214584145",
+   "type": "CLIP",
+   "title": "[클립]타요 오프닝 영상 멘헤라버스1",
+   "streamer_id": "cnfehdeodnjs",
+   "streamer_nick": "타결",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261206_45119595_1_r",
+   "date": "2026-12-06 20:17:14",
+   "views": "93",
+   "duration": "0:39",
+   "url": "https://vod.afreecatv.com/player/214584145",
+   "keywords": [
+    "멘헤라버스"
+   ],
+   "origin_ids": [
+    "b13246"
+   ],
+   "origin_nick": "타요~",
+   "org_title_no": "214541371",
+   "org_timestamp": "1796555834",
+   "broad_no": "299100087",
+   "b_title": "[클립]타요 오프닝 영상 멘헤라버스1",
+   "title_history": [],
+   "broad_title": "타요",
+   "unedited": false
+  },
+  {
+   "id": "214583627",
+   "type": "CLIP",
+   "title": "[클립]멘헤라버스 오프닝1",
+   "streamer_id": "wjddnjssla3",
+   "streamer_nick": "타요게임잘해",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261206/445/b68c5068-d87f-44bb-bd1e-a2acbcc48202/45119445_r.jpg",
+   "date": "2026-12-06 20:10:24",
+   "views": "89",
+   "duration": "1:15",
+   "url": "https://vod.afreecatv.com/player/214583627",
+   "keywords": [
+    "멘헤라버스"
+   ],
+   "origin_ids": [
+    "b13246"
+   ],
+   "origin_nick": "타요~",
+   "org_title_no": "214634259",
+   "org_timestamp": "1796555424",
+   "broad_no": "299124339",
+   "b_title": "[클립]멘헤라버스 오프닝1",
+   "title_history": [],
+   "broad_title": "타요",
+   "unedited": false
+  },
+  {
+   "id": "214583529",
+   "type": "CLIP",
+   "title": "[클립]멘헤라버스 오프닝 신작 FEAT.화양씨",
+   "streamer_id": "wjddnjssla3",
+   "streamer_nick": "타요게임잘해",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261206/387/97bcca63-ba1f-4d5c-9a7b-8bd4ff524f75/45119387_r.jpg",
+   "date": "2026-12-06 20:09:24",
+   "views": "184",
+   "duration": "1:14",
+   "url": "https://vod.afreecatv.com/player/214583529",
+   "keywords": [
+    "멘헤라버스"
+   ],
+   "origin_ids": [
+    "b13246"
+   ],
+   "origin_nick": "타요~",
+   "org_title_no": "214634259",
+   "org_timestamp": "1796555364",
+   "broad_no": "299124339",
+   "b_title": "[클립]멘헤라버스 오프닝 신작 FEAT.화양씨",
+   "title_history": [],
+   "broad_title": "타요",
    "unedited": false
   },
   {
@@ -23416,6 +23991,32 @@
    "b_title": "[캐치]요나도끼께",
    "title_history": [],
    "broad_title": "비오는날 인라인🐸젯셋라디오+한글",
+   "unedited": false
+  },
+  {
+   "id": "214542383",
+   "type": "CATCH",
+   "title": "[캐치]후열 멘헤라버스 심리",
+   "streamer_id": "chain001",
+   "streamer_nick": "chain001",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261206_22220285_1_r",
+   "date": "2026-12-06 07:26:25",
+   "views": "15",
+   "duration": "0:04",
+   "url": "https://vod.afreecatv.com/player/214542383",
+   "keywords": [
+    "멘헤라버스"
+   ],
+   "origin_ids": [
+    "lilpa0309"
+   ],
+   "origin_nick": "릴파♬",
+   "org_title_no": "214542355",
+   "org_timestamp": "1796509585",
+   "broad_no": "0",
+   "b_title": "[캐치]후열 멘헤라버스 심리",
+   "title_history": [],
+   "broad_title": "[레드윙즈 송년회] 올해를 돌아보는 레드윙즈 - 외로운 양도끼 / 파인다이닝 가고싶었던 민결희 - 예약 데이트 요청하는 머독 / 나쁘지 않았다는 프리터",
    "unedited": false
   },
   {
@@ -24598,11 +25199,12 @@
    "streamer_nick": "축구도사여",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261204/513/88209fab-18f8-4f61-a797-e946006e8a00/22195513_r.jpg",
    "date": "2026-12-04 22:28:11",
-   "views": "1095",
+   "views": "1140",
    "duration": "1:00",
    "url": "https://vod.afreecatv.com/player/214408133",
    "keywords": [
-    "도끼"
+    "도끼",
+    "멘헤라버스"
    ],
    "origin_ids": [
     "mingyeolhee"
@@ -25969,6 +26571,32 @@
    "unedited": false
   },
   {
+   "id": "214347633",
+   "type": "CATCH",
+   "title": "[캐치]20261204 : 멘헤라버스 더빙게임",
+   "streamer_id": "doght",
+   "streamer_nick": "잔잔벼리♬",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261204/279/e4f40eca-1b09-47e2-a48e-cd06de5a7336/22184279_r.jpg",
+   "date": "2026-12-04 03:26:46",
+   "views": "332",
+   "duration": "0:16",
+   "url": "https://vod.afreecatv.com/player/214347633",
+   "keywords": [
+    "멘헤라버스"
+   ],
+   "origin_ids": [
+    "lilpa0309"
+   ],
+   "origin_nick": "릴파♬",
+   "org_title_no": "214347691",
+   "org_timestamp": "1796322406",
+   "broad_no": "299045025",
+   "b_title": "[캐치]20261204 : 멘헤라버스 더빙게임",
+   "title_history": [],
+   "broad_title": "수많은 장르가 들어있었던 소아온..",
+   "unedited": false
+  },
+  {
    "id": "214346143",
    "type": "CLIP",
    "title": "[클립][민결희 반응] 레드윙즈 중 몇 명(민결희, 양도끼, 강희또, 따린, 프리터)만 축하해줬다고 본상 축하 연락으로 녹음기 돌리는 머독",
@@ -26080,10 +26708,11 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261203_45048371_1_r",
    "date": "2026-12-03 21:47:33",
-   "views": "227",
+   "views": "257",
    "duration": "1:25",
    "url": "https://vod.afreecatv.com/player/214313781",
    "keywords": [
+    "결따끼",
     "도끼"
    ],
    "origin_ids": [
@@ -28803,6 +29432,58 @@
    "unedited": false
   },
   {
+   "id": "214056595",
+   "type": "CATCH",
+   "title": "[캐치]타놀 시즌8 멘헤라버스 민결희",
+   "streamer_id": "hapi356",
+   "streamer_nick": "해피356",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261201_22134437_1_r",
+   "date": "2026-12-01 03:00:06",
+   "views": "556",
+   "duration": "0:17",
+   "url": "https://vod.afreecatv.com/player/214056595",
+   "keywords": [
+    "멘헤라버스"
+   ],
+   "origin_ids": [
+    "mingyeolhee"
+   ],
+   "origin_nick": "민결희",
+   "org_title_no": "213964165",
+   "org_timestamp": "1796061606",
+   "broad_no": "298953229",
+   "b_title": "[캐치]타놀 시즌8 멘헤라버스 민결희",
+   "title_history": [],
+   "broad_title": "타요의놀이터 시즌 8 까지 + 도박 후열 멘헤라버스",
+   "unedited": false
+  },
+  {
+   "id": "214056527",
+   "type": "CATCH",
+   "title": "[캐치]타놀 시즌8 멘헤라버스",
+   "streamer_id": "hapi356",
+   "streamer_nick": "해피356",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261201_22134429_1_r",
+   "date": "2026-12-01 02:58:53",
+   "views": "3",
+   "duration": "1:00",
+   "url": "https://vod.afreecatv.com/player/214056527",
+   "keywords": [
+    "멘헤라버스"
+   ],
+   "origin_ids": [
+    "mingyeolhee"
+   ],
+   "origin_nick": "민결희",
+   "org_title_no": "213964165",
+   "org_timestamp": "1796061533",
+   "broad_no": "298953229",
+   "b_title": "[캐치]타놀 시즌8 멘헤라버스",
+   "title_history": [],
+   "broad_title": "타요의놀이터 시즌 8 까지 + 도박 후열 멘헤라버스",
+   "unedited": false
+  },
+  {
    "id": "214053773",
    "type": "CLIP",
    "title": "[클립][민결희] 양도끼 억메 소식을 들은 타요 / 민결희 반응",
@@ -30550,6 +31231,32 @@
    "unedited": false
   },
   {
+   "id": "213991011",
+   "type": "CATCH",
+   "title": "[캐치]타놀2 멘헤라버스",
+   "streamer_id": "hapi356",
+   "streamer_nick": "해피356",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261130_22122375_1_r",
+   "date": "2026-11-30 15:35:24",
+   "views": "7",
+   "duration": "1:00",
+   "url": "https://vod.afreecatv.com/player/213991011",
+   "keywords": [
+    "멘헤라버스"
+   ],
+   "origin_ids": [
+    "mingyeolhee"
+   ],
+   "origin_nick": "민결희",
+   "org_title_no": "213964165",
+   "org_timestamp": "1796020524",
+   "broad_no": "298953229",
+   "b_title": "[캐치]타놀2 멘헤라버스",
+   "title_history": [],
+   "broad_title": "타요의놀이터 시즌 8 까지 + 도박 후열 멘헤라버스",
+   "unedited": false
+  },
+  {
    "id": "213990417",
    "type": "CATCH",
    "title": "[캐치]타요도끼릴파결희-화로",
@@ -30654,6 +31361,32 @@
    "unedited": false
   },
   {
+   "id": "213989223",
+   "type": "CATCH",
+   "title": "[캐치]멘헤라버스",
+   "streamer_id": "hapi356",
+   "streamer_nick": "해피356",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261130_22122069_1_r",
+   "date": "2026-11-30 15:04:08",
+   "views": "3",
+   "duration": "0:36",
+   "url": "https://vod.afreecatv.com/player/213989223",
+   "keywords": [
+    "멘헤라버스"
+   ],
+   "origin_ids": [
+    "mingyeolhee"
+   ],
+   "origin_nick": "민결희",
+   "org_title_no": "213964165",
+   "org_timestamp": "1796018648",
+   "broad_no": "298953229",
+   "b_title": "[캐치]멘헤라버스",
+   "title_history": [],
+   "broad_title": "타요의놀이터 시즌 8 까지 + 도박 후열 멘헤라버스",
+   "unedited": false
+  },
+  {
    "id": "213988433",
    "type": "CATCH",
    "title": "[캐치]샤르망: 양도끼 옆슴 뭐야 이거 진짜 뭐죠? 딱 보이죠? 취향이?",
@@ -30727,6 +31460,32 @@
    "org_timestamp": "1796016684",
    "broad_no": "298953229",
    "b_title": "[캐치]릴파,양도끼,민결희-화음?",
+   "title_history": [],
+   "broad_title": "타요의놀이터 시즌 8 까지 + 도박 후열 멘헤라버스",
+   "unedited": false
+  },
+  {
+   "id": "213986433",
+   "type": "CATCH",
+   "title": "[캐치]민결희/타요-채팅 릴파:멘헤라버스?",
+   "streamer_id": "hapi356",
+   "streamer_nick": "해피356",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261130_22121615_1_r",
+   "date": "2026-11-30 14:12:46",
+   "views": "418",
+   "duration": "0:42",
+   "url": "https://vod.afreecatv.com/player/213986433",
+   "keywords": [
+    "멘헤라버스"
+   ],
+   "origin_ids": [
+    "mingyeolhee"
+   ],
+   "origin_nick": "민결희",
+   "org_title_no": "213964165",
+   "org_timestamp": "1796015566",
+   "broad_no": "298953229",
+   "b_title": "[캐치]민결희/타요-채팅 릴파:멘헤라버스?",
    "title_history": [],
    "broad_title": "타요의놀이터 시즌 8 까지 + 도박 후열 멘헤라버스",
    "unedited": false
@@ -30807,6 +31566,32 @@
    "b_title": "[클립]샤워하는 타요의 알몸을 본 양도끼 + 집에 불내고 멘헤라 온 양도끼와 타요 / 하치 반응",
    "title_history": [],
    "broad_title": "느적느적 무지성후열",
+   "unedited": false
+  },
+  {
+   "id": "213970939",
+   "type": "CATCH",
+   "title": "[캐치]1129 결희 뱅종인사💙💜 멘헤라버스 타놀 + 도박게임",
+   "streamer_id": "neversecond",
+   "streamer_nick": "낫애니모어",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261130/781/cf40ba55-4997-47f3-99df-a84e625c6ae1/22118781_r.jpg",
+   "date": "2026-11-30 05:39:27",
+   "views": "609",
+   "duration": "1:00",
+   "url": "https://vod.afreecatv.com/player/213970939",
+   "keywords": [
+    "멘헤라버스"
+   ],
+   "origin_ids": [
+    "mingyeolhee"
+   ],
+   "origin_nick": "민결희",
+   "org_title_no": "213970967",
+   "org_timestamp": "1795984767",
+   "broad_no": "298953229",
+   "b_title": "[캐치]1129 결희 뱅종인사💙💜 멘헤라버스 타놀 + 도박게임",
+   "title_history": [],
+   "broad_title": "타요의놀이터 시즌 8 까지 + 도박 후열 멘헤라버스",
    "unedited": false
   },
   {
@@ -30895,11 +31680,12 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261130/981/a575d266-dd5c-491a-87d1-420c4b41a1bd/22117981_r.jpg",
    "date": "2026-11-30 02:55:15",
-   "views": "652",
+   "views": "716",
    "duration": "0:48",
    "url": "https://vod.afreecatv.com/player/213963559",
    "keywords": [
-    "도끼"
+    "도끼",
+    "멘헤라버스"
    ],
    "origin_ids": [
     "b13246"
@@ -30921,11 +31707,12 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261130/975/d611b0b4-da02-4736-8888-c1f644834da2/22117975_r.jpg",
    "date": "2026-11-30 02:54:24",
-   "views": "793",
+   "views": "856",
    "duration": "0:48",
    "url": "https://vod.afreecatv.com/player/213963523",
    "keywords": [
-    "도끼"
+    "도끼",
+    "멘헤라버스"
    ],
    "origin_ids": [
     "lilpa0309"
@@ -33384,6 +34171,32 @@
    "unedited": false
   },
   {
+   "id": "213832543",
+   "type": "CLIP",
+   "title": "[클립][민결희] 결따끼 메이플 군장검사하는 타요 / 민결희 반응",
+   "streamer_id": "wkdwn427",
+   "streamer_nick": "주장._.",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261128/279/da140ed0-bbb2-42c0-a922-6f11b91fe340/44916279_r.jpg",
+   "date": "2026-11-28 20:25:20",
+   "views": "239",
+   "duration": "3:03",
+   "url": "https://vod.afreecatv.com/player/213832543",
+   "keywords": [
+    "결따끼"
+   ],
+   "origin_ids": [
+    "mingyeolhee"
+   ],
+   "origin_nick": "민결희",
+   "org_title_no": "213879887",
+   "org_timestamp": "1795865120",
+   "broad_no": "298928541",
+   "b_title": "[클립][민결희] 결따끼 메이플 군장검사하는 타요 / 민결희 반응",
+   "title_history": [],
+   "broad_title": "타요릴파도끼 좀보이드 하드코어 api 많관부 / 벌칙 마크 하드코어 켠왕",
+   "unedited": false
+  },
+  {
    "id": "213829459",
    "type": "CLIP",
    "title": "[클립]타요: 내가 양도끼 선물 준다고 했다고?",
@@ -33723,6 +34536,32 @@
    "unedited": false
   },
   {
+   "id": "213794595",
+   "type": "CLIP",
+   "title": "[클립]결따끼 메이플 군장 검사하는 타요",
+   "streamer_id": "color460",
+   "streamer_nick": "꿀도야지_",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261128_44905955_1_r",
+   "date": "2026-11-28 09:17:33",
+   "views": "136",
+   "duration": "3:11",
+   "url": "https://vod.afreecatv.com/player/213794595",
+   "keywords": [
+    "결따끼"
+   ],
+   "origin_ids": [
+    "b13246"
+   ],
+   "origin_nick": "타요~",
+   "org_title_no": "213792963",
+   "org_timestamp": "1795825053",
+   "broad_no": "298904255",
+   "b_title": "[클립]결따끼 메이플 군장 검사하는 타요",
+   "title_history": [],
+   "broad_title": "타요",
+   "unedited": false
+  },
+  {
    "id": "213786587",
    "type": "CATCH",
    "title": "[캐치]역시 양도끼야",
@@ -33902,6 +34741,32 @@
    "b_title": "[클립][베망청파 종겜] 장례식장겜 도끼로 시신 팔 자르는 파니 - 파니: 꺄~악! 망개: 안녀엉~ 신선한 오른팔 팝니다~",
    "title_history": [],
    "broad_title": "8시 베망청파 장례식똥겜",
+   "unedited": false
+  },
+  {
+   "id": "213742967",
+   "type": "CLIP",
+   "title": "[클립][드롭스] 결따끼쿠 익검잡기~",
+   "streamer_id": "topstar90",
+   "streamer_nick": "바른_",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261127/759/1c9a3d5e-9a96-477a-8c72-6a0b1822e2c7/44891759_r.jpg",
+   "date": "2026-11-27 20:02:19",
+   "views": "4",
+   "duration": "5:00",
+   "url": "https://vod.afreecatv.com/player/213742967",
+   "keywords": [
+    "결따끼"
+   ],
+   "origin_ids": [
+    "mingyeolhee"
+   ],
+   "origin_nick": "민결희",
+   "org_title_no": "213791961",
+   "org_timestamp": "1795777339",
+   "broad_no": "298898565",
+   "b_title": "[클립][드롭스] 결따끼쿠 익검잡기~",
+   "title_history": [],
+   "broad_title": "로이세끼2 강화해야되나요 시간을까야되나요",
    "unedited": false
   },
   {
@@ -35238,10 +36103,11 @@
    "streamer_nick": "빙듁",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261126_44872493_1_r",
    "date": "2026-11-26 21:23:24",
-   "views": "64",
+   "views": "71",
    "duration": "3:23",
    "url": "https://vod.afreecatv.com/player/213666291",
    "keywords": [
+    "결따끼",
     "도끼"
    ],
    "origin_ids": [
@@ -42123,6 +42989,32 @@
    "b_title": "[클립]와우 하다가 우왁굳처럼 타령하는 본인 바이브 보고 수치사하는 양도끼 / 뽀린걸 반응",
    "title_history": [],
    "broad_title": "오늘 저녁메뉴 김장김치와 수육 미쳤다",
+   "unedited": false
+  },
+  {
+   "id": "213239161",
+   "type": "CLIP",
+   "title": "[클립]Ai REBELS 단결따끼또독 / 미르",
+   "streamer_id": "hong5312",
+   "streamer_nick": "진수곡괭이",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261121/489/994627a3-8dee-4d79-9dfc-25c1ce3fbc0c/44763489_r.jpg",
+   "date": "2026-11-21 21:19:25",
+   "views": "600",
+   "duration": "1:57",
+   "url": "https://vod.afreecatv.com/player/213239161",
+   "keywords": [
+    "결따끼"
+   ],
+   "origin_ids": [
+    "alice427"
+   ],
+   "origin_nick": "미르_MIR",
+   "org_title_no": "213274821",
+   "org_timestamp": "1795263565",
+   "broad_no": "298763405",
+   "b_title": "[클립]Ai REBELS 단결따끼또독 / 미르",
+   "title_history": [],
+   "broad_title": "미르랑 놀아!!!💙",
    "unedited": false
   },
   {
@@ -53607,684 +54499,6 @@
     "kaksjak0730"
    ],
    "origin_nick": "한결___"
-  },
-  {
-   "id": "210742741",
-   "type": "CLIP",
-   "title": "[클립]폭룡적인 양도끼 미드 보고 참지 못한 힌콕의 나쁜 손 / 한결 반응",
-   "streamer_id": "crew124",
-   "streamer_nick": "펠레르",
-   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261025_44110029_1_r",
-   "date": "2026-10-25 05:55:48",
-   "views": "410",
-   "duration": "0:58",
-   "url": "https://vod.afreecatv.com/player/210742741",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "kaksjak0730"
-   ],
-   "origin_nick": "한결___"
-  },
-  {
-   "id": "210738079",
-   "type": "CLIP",
-   "title": "[클립]양도끼 카푸 상대 탈삼진",
-   "streamer_id": "limsj0204",
-   "streamer_nick": "동그란펭귄_",
-   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261025_44109215_1_r",
-   "date": "2026-10-25 03:46:57",
-   "views": "29",
-   "duration": "1:07",
-   "url": "https://vod.afreecatv.com/player/210738079",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "gosegu2"
-   ],
-   "origin_nick": "고세구!"
-  },
-  {
-   "id": "210737855",
-   "type": "CLIP",
-   "title": "[클립]양도끼 햇비 상대 탈삼진",
-   "streamer_id": "limsj0204",
-   "streamer_nick": "동그란펭귄_",
-   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261025_44109165_1_r",
-   "date": "2026-10-25 03:42:59",
-   "views": "22",
-   "duration": "0:28",
-   "url": "https://vod.afreecatv.com/player/210737855",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "gosegu2"
-   ],
-   "origin_nick": "고세구!"
-  },
-  {
-   "id": "210737753",
-   "type": "CLIP",
-   "title": "[클립]양도끼 달타 상대 탈삼진",
-   "streamer_id": "limsj0204",
-   "streamer_nick": "동그란펭귄_",
-   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261025_44109151_1_r",
-   "date": "2026-10-25 03:41:06",
-   "views": "21",
-   "duration": "0:42",
-   "url": "https://vod.afreecatv.com/player/210737753",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "gosegu2"
-   ],
-   "origin_nick": "고세구!"
-  },
-  {
-   "id": "210737101",
-   "type": "CLIP",
-   "title": "[클립]양도끼 컨디션",
-   "streamer_id": "lim10239999",
-   "streamer_nick": "약을팔자_",
-   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261025_44108943_1_r",
-   "date": "2026-10-25 03:30:44",
-   "views": "105",
-   "duration": "0:20",
-   "url": "https://vod.afreecatv.com/player/210737101",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "ecvhao"
-   ],
-   "origin_nick": "우왁굳"
-  },
-  {
-   "id": "210736707",
-   "type": "CATCH",
-   "title": "[캐치]양도끼 독침수거 2 / 코코미 반응",
-   "streamer_id": "limsj0204",
-   "streamer_nick": "동그란펭귄_",
-   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261025_21503885_1_r",
-   "date": "2026-10-25 03:25:00",
-   "views": "234",
-   "duration": "0:18",
-   "url": "https://vod.afreecatv.com/player/210736707",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "cocomizzang"
-   ],
-   "origin_nick": "코코미짱",
-   "org_title_no": "210642055",
-   "org_timestamp": "1792866300",
-   "broad_no": "298057867",
-   "b_title": "[캐치]양도끼 독침수거 2 / 코코미 반응",
-   "title_history": [],
-   "broad_title": "[와우 포에버즈] 타요 스타포스 이겨주마!!!!!!!!!!!!!!!!",
-   "unedited": false
-  },
-  {
-   "id": "210736603",
-   "type": "CATCH",
-   "title": "[캐치]양도끼 독침수거 / 코코미 반응",
-   "streamer_id": "limsj0204",
-   "streamer_nick": "동그란펭귄_",
-   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261025_21503867_1_r",
-   "date": "2026-10-25 03:23:32",
-   "views": "1007",
-   "duration": "0:23",
-   "url": "https://vod.afreecatv.com/player/210736603",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "cocomizzang"
-   ],
-   "origin_nick": "코코미짱",
-   "org_title_no": "210642055",
-   "org_timestamp": "1792866212",
-   "broad_no": "298057867",
-   "b_title": "[캐치]양도끼 독침수거 / 코코미 반응",
-   "title_history": [],
-   "broad_title": "[와우 포에버즈] 타요 스타포스 이겨주마!!!!!!!!!!!!!!!!",
-   "unedited": false
-  },
-  {
-   "id": "210736571",
-   "type": "CLIP",
-   "title": "[클립]양도끼 나를 배신해?",
-   "streamer_id": "lim10239999",
-   "streamer_nick": "약을팔자_",
-   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261025_44108823_1_r",
-   "date": "2026-10-25 03:22:58",
-   "views": "91",
-   "duration": "0:46",
-   "url": "https://vod.afreecatv.com/player/210736571",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "b13246"
-   ],
-   "origin_nick": "타요~"
-  },
-  {
-   "id": "210736459",
-   "type": "CATCH",
-   "title": "[캐치]양도끼 독침수거 2 / 마다옴 반응",
-   "streamer_id": "limsj0204",
-   "streamer_nick": "동그란펭귄_",
-   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261025_21503855_1_r",
-   "date": "2026-10-25 03:20:55",
-   "views": "383",
-   "duration": "0:15",
-   "url": "https://vod.afreecatv.com/player/210736459",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "madaomm"
-   ],
-   "origin_nick": "마다옴_",
-   "org_title_no": "210642447",
-   "org_timestamp": "1792866055",
-   "broad_no": "298053127",
-   "b_title": "[캐치]양도끼 독침수거 2 / 마다옴 반응",
-   "title_history": [],
-   "broad_title": "내일은 간다",
-   "unedited": false
-  },
-  {
-   "id": "210736377",
-   "type": "CATCH",
-   "title": "[캐치]양도끼 독침수거 / 마다옴 반응",
-   "streamer_id": "limsj0204",
-   "streamer_nick": "동그란펭귄_",
-   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261025_21503839_1_r",
-   "date": "2026-10-25 03:19:43",
-   "views": "613",
-   "duration": "0:23",
-   "url": "https://vod.afreecatv.com/player/210736377",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "madaomm"
-   ],
-   "origin_nick": "마다옴_",
-   "org_title_no": "210642447",
-   "org_timestamp": "1792865983",
-   "broad_no": "298053127",
-   "b_title": "[캐치]양도끼 독침수거 / 마다옴 반응",
-   "title_history": [],
-   "broad_title": "내일은 간다",
-   "unedited": false
-  },
-  {
-   "id": "210736143",
-   "type": "CATCH",
-   "title": "[캐치]양도끼 독침수거 2 / 베베리 반응",
-   "streamer_id": "limsj0204",
-   "streamer_nick": "동그란펭귄_",
-   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261025_21503799_1_r",
-   "date": "2026-10-25 03:15:52",
-   "views": "339",
-   "duration": "0:16",
-   "url": "https://vod.afreecatv.com/player/210736143",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "hye11u"
-   ],
-   "origin_nick": "베베리",
-   "org_title_no": "210629013",
-   "org_timestamp": "1792865752",
-   "broad_no": "298051731",
-   "b_title": "[캐치]양도끼 독침수거 2 / 베베리 반응",
-   "title_history": [],
-   "broad_title": "SBO 와우 포에버즈 VS 타요 스타포스 리그 두번째 날",
-   "unedited": false
-  },
-  {
-   "id": "210736053",
-   "type": "CATCH",
-   "title": "[캐치]양도끼 독침수거 / 베베리 반응",
-   "streamer_id": "limsj0204",
-   "streamer_nick": "동그란펭귄_",
-   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261025_21503787_1_r",
-   "date": "2026-10-25 03:14:28",
-   "views": "445",
-   "duration": "0:21",
-   "url": "https://vod.afreecatv.com/player/210736053",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "hye11u"
-   ],
-   "origin_nick": "베베리",
-   "org_title_no": "210629013",
-   "org_timestamp": "1792865668",
-   "broad_no": "298051731",
-   "b_title": "[캐치]양도끼 독침수거 / 베베리 반응",
-   "title_history": [],
-   "broad_title": "SBO 와우 포에버즈 VS 타요 스타포스 리그 두번째 날",
-   "unedited": false
-  },
-  {
-   "id": "210735471",
-   "type": "CATCH",
-   "title": "[캐치]양도끼 독침수거 2 / 다시바 반응",
-   "streamer_id": "limsj0204",
-   "streamer_nick": "동그란펭귄_",
-   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261025_21503701_1_r",
-   "date": "2026-10-25 03:05:12",
-   "views": "552",
-   "duration": "0:21",
-   "url": "https://vod.afreecatv.com/player/210735471",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "tdnlamuron"
-   ],
-   "origin_nick": "다시바",
-   "org_title_no": "210641975",
-   "org_timestamp": "1792865112",
-   "broad_no": "298051197",
-   "b_title": "[캐치]양도끼 독침수거 2 / 다시바 반응",
-   "title_history": [],
-   "broad_title": "[버블란] SBO 2일차 안타 치자 다시바!",
-   "unedited": false
-  },
-  {
-   "id": "210735403",
-   "type": "CATCH",
-   "title": "[캐치]양도끼 독침수거 / 다시바 반응",
-   "streamer_id": "limsj0204",
-   "streamer_nick": "동그란펭귄_",
-   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261025_21503691_1_r",
-   "date": "2026-10-25 03:03:43",
-   "views": "369",
-   "duration": "0:28",
-   "url": "https://vod.afreecatv.com/player/210735403",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "tdnlamuron"
-   ],
-   "origin_nick": "다시바",
-   "org_title_no": "210641975",
-   "org_timestamp": "1792865023",
-   "broad_no": "298051197",
-   "b_title": "[캐치]양도끼 독침수거 / 다시바 반응",
-   "title_history": [],
-   "broad_title": "[버블란] SBO 2일차 안타 치자 다시바!",
-   "unedited": false
-  },
-  {
-   "id": "210735239",
-   "type": "CLIP",
-   "title": "[클립]양도끼 독침수거 2 / 리냐 반응",
-   "streamer_id": "limsj0204",
-   "streamer_nick": "동그란펭귄_",
-   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261025_44108493_1_r",
-   "date": "2026-10-25 03:01:28",
-   "views": "119",
-   "duration": "0:28",
-   "url": "https://vod.afreecatv.com/player/210735239",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "lina0108"
-   ],
-   "origin_nick": "리냐_LINYA"
-  },
-  {
-   "id": "210735119",
-   "type": "CLIP",
-   "title": "[클립]양도끼 독침수거 / 리냐 반응",
-   "streamer_id": "limsj0204",
-   "streamer_nick": "동그란펭귄_",
-   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261025_44108467_1_r",
-   "date": "2026-10-25 03:00:09",
-   "views": "155",
-   "duration": "0:28",
-   "url": "https://vod.afreecatv.com/player/210735119",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "lina0108"
-   ],
-   "origin_nick": "리냐_LINYA"
-  },
-  {
-   "id": "210734933",
-   "type": "CATCH",
-   "title": "[캐치]양도끼 독침수거 2 / 하치 반응",
-   "streamer_id": "limsj0204",
-   "streamer_nick": "동그란펭귄_",
-   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261025_21503623_1_r",
-   "date": "2026-10-25 02:57:25",
-   "views": "951",
-   "duration": "0:23",
-   "url": "https://vod.afreecatv.com/player/210734933",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "hachi97"
-   ],
-   "origin_nick": "하치_HACHI",
-   "org_title_no": "210642521",
-   "org_timestamp": "1792864645",
-   "broad_no": "298052069",
-   "b_title": "[캐치]양도끼 독침수거 2 / 하치 반응",
-   "title_history": [],
-   "broad_title": "[10/23] SBO 와포즈 VS 타요 스타포스",
-   "unedited": false
-  },
-  {
-   "id": "210734835",
-   "type": "CATCH",
-   "title": "[캐치]양도끼 독침수거 / 하치 반응",
-   "streamer_id": "limsj0204",
-   "streamer_nick": "동그란펭귄_",
-   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261025_21503611_1_r",
-   "date": "2026-10-25 02:56:04",
-   "views": "1087",
-   "duration": "0:30",
-   "url": "https://vod.afreecatv.com/player/210734835",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "hachi97"
-   ],
-   "origin_nick": "하치_HACHI",
-   "org_title_no": "210642521",
-   "org_timestamp": "1792864564",
-   "broad_no": "298052069",
-   "b_title": "[캐치]양도끼 독침수거 / 하치 반응",
-   "title_history": [],
-   "broad_title": "[10/23] SBO 와포즈 VS 타요 스타포스",
-   "unedited": false
-  },
-  {
-   "id": "210734715",
-   "type": "CATCH",
-   "title": "[캐치]양도끼 독침수거 2 / 김웰로 반응",
-   "streamer_id": "limsj0204",
-   "streamer_nick": "동그란펭귄_",
-   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261025_21503589_1_r",
-   "date": "2026-10-25 02:53:57",
-   "views": "412",
-   "duration": "0:20",
-   "url": "https://vod.afreecatv.com/player/210734715",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "wellro314"
-   ],
-   "origin_nick": "김웰로"
-  },
-  {
-   "id": "210734633",
-   "type": "CATCH",
-   "title": "[캐치]양도끼 독침수거 / 김웰로 반응",
-   "streamer_id": "limsj0204",
-   "streamer_nick": "동그란펭귄_",
-   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261025_21503575_1_r",
-   "date": "2026-10-25 02:52:47",
-   "views": "855",
-   "duration": "0:30",
-   "url": "https://vod.afreecatv.com/player/210734633",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "wellro314"
-   ],
-   "origin_nick": "김웰로"
-  },
-  {
-   "id": "210734251",
-   "type": "CATCH",
-   "title": "[캐치]양도끼 독침수거 2 / 히누히누 반응",
-   "streamer_id": "limsj0204",
-   "streamer_nick": "동그란펭귄_",
-   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261025_21503511_1_r",
-   "date": "2026-10-25 02:47:45",
-   "views": "319",
-   "duration": "0:30",
-   "url": "https://vod.afreecatv.com/player/210734251",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "imganzino"
-   ],
-   "origin_nick": "히누히누"
-  },
-  {
-   "id": "210734121",
-   "type": "CATCH",
-   "title": "[캐치]양도끼 독침수거 / 히누히누 반응",
-   "streamer_id": "limsj0204",
-   "streamer_nick": "동그란펭귄_",
-   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261025_21503487_1_r",
-   "date": "2026-10-25 02:46:08",
-   "views": "536",
-   "duration": "0:21",
-   "url": "https://vod.afreecatv.com/player/210734121",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "imganzino"
-   ],
-   "origin_nick": "히누히누"
-  },
-  {
-   "id": "210733887",
-   "type": "CATCH",
-   "title": "[캐치]양도끼 독침수거 2 / 박재박 반응",
-   "streamer_id": "limsj0204",
-   "streamer_nick": "동그란펭귄_",
-   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261025_21503453_1_r",
-   "date": "2026-10-25 02:42:41",
-   "views": "538",
-   "duration": "0:25",
-   "url": "https://vod.afreecatv.com/player/210733887",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "jaeparkk"
-   ],
-   "origin_nick": "박재박"
-  },
-  {
-   "id": "210733757",
-   "type": "CATCH",
-   "title": "[캐치]양도끼 독침수거 / 박재박 반응",
-   "streamer_id": "limsj0204",
-   "streamer_nick": "동그란펭귄_",
-   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=catch_20261025_21503429_1_r",
-   "date": "2026-10-25 02:40:43",
-   "views": "782",
-   "duration": "0:26",
-   "url": "https://vod.afreecatv.com/player/210733757",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "jaeparkk"
-   ],
-   "origin_nick": "박재박"
-  },
-  {
-   "id": "210721763",
-   "type": "CATCH",
-   "title": "[캐치]레전드 둬창 엔딩을 본 양도끼 / 우왁굳 반응",
-   "streamer_id": "nmoonjw0820",
-   "streamer_nick": "척화비",
-   "thumbnail": "https://iflv14.sooplive.com/clip/20261025/159/74e161d5-2373-4513-b752-f87a366abf37/21501159_r.jpg",
-   "date": "2026-10-25 00:41:04",
-   "views": "3457",
-   "duration": "0:31",
-   "url": "https://vod.afreecatv.com/player/210721763",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "ecvhao"
-   ],
-   "origin_nick": "우왁굳"
-  },
-  {
-   "id": "210719465",
-   "type": "CLIP",
-   "title": "[클립]도끼님의 충격 고백을 보는 왁굳형",
-   "streamer_id": "hita0930",
-   "streamer_nick": "Chan_찬",
-   "thumbnail": "https://iflv14.sooplive.com/clip/20261025/781/2dd0f3d2-4adb-4117-ad95-b842d1ceeee3/44103781_r.jpg",
-   "date": "2026-10-25 00:21:09",
-   "views": "148",
-   "duration": "0:39",
-   "url": "https://vod.afreecatv.com/player/210719465",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "ecvhao"
-   ],
-   "origin_nick": "우왁굳"
-  },
-  {
-   "id": "210719275",
-   "type": "CLIP",
-   "title": "[클립]개지리는 양도끼의 독침수거 우왁굳 반응",
-   "streamer_id": "atrat0",
-   "streamer_nick": "라트",
-   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261025_695_0fff90dc-b4ed-4b76-bf6b-eadf8b035f6f_44103695_r&column=2&t=1792864028",
-   "date": "2026-10-25 00:19:51",
-   "views": "421",
-   "duration": "0:33",
-   "url": "https://vod.afreecatv.com/player/210719275",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "ecvhao"
-   ],
-   "origin_nick": "우왁굳"
-  },
-  {
-   "id": "210719187",
-   "type": "CLIP",
-   "title": "[클립]도끼님 독침수거 개인화면 보는 왁굳형",
-   "streamer_id": "hita0930",
-   "streamer_nick": "Chan_찬",
-   "thumbnail": "https://iflv14.sooplive.com/clip/20261025/659/4ec23d75-9b96-44bd-95bf-8e0f30cbbc58/44103659_r.jpg",
-   "date": "2026-10-25 00:19:23",
-   "views": "93",
-   "duration": "0:35",
-   "url": "https://vod.afreecatv.com/player/210719187",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "ecvhao"
-   ],
-   "origin_nick": "우왁굳"
-  },
-  {
-   "id": "210699573",
-   "type": "CLIP",
-   "title": "[클립][김웰로]SBO 투구 중 넘어지는 김웰로 보고 바로 양도끼 호출하는 우왁굳 / 김웰로 반응 ㅋㅋㅋ",
-   "streamer_id": "iksunsa",
-   "streamer_nick": "익선사",
-   "thumbnail": "https://iflv14.sooplive.com/clip/20261024/919/330bdc40-dd37-4699-bfce-3b147c970b7a/44096919_r.jpg",
-   "date": "2026-10-24 21:25:20",
-   "views": "1051",
-   "duration": "1:17",
-   "url": "https://vod.afreecatv.com/player/210699573",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "wellro314"
-   ],
-   "origin_nick": "김웰로"
-  },
-  {
-   "id": "210699265",
-   "type": "CLIP",
-   "title": "[클립]SBO 3일차 1경기 3회초 리냐 투런 홈런 (양도끼 시점) / 리냐님 반응",
-   "streamer_id": "chastity40",
-   "streamer_nick": "민트파이_",
-   "thumbnail": "https://iflv14.sooplive.com/clip/20261024/773/04932d66-aed1-48ab-a252-deb4e2576954/44096773_r.jpg",
-   "date": "2026-10-24 21:22:41",
-   "views": "410",
-   "duration": "1:12",
-   "url": "https://vod.afreecatv.com/player/210699265",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "lina0108"
-   ],
-   "origin_nick": "리냐_LINYA"
-  },
-  {
-   "id": "210698187",
-   "type": "CLIP",
-   "title": "도끼님 이번에 밈 벗자 ㅋㅋㅋ 금도끼가자 / 2도끼 우왁굳 반응",
-   "streamer_id": "korieyo",
-   "streamer_nick": "코리다요",
-   "thumbnail": "https://iflv14.sooplive.com/clip/20261024/335/bdc8ff55-d83e-4035-bdf4-9d7a9c633891/44096335_r.jpg",
-   "date": "2026-10-24 21:14:14",
-   "views": "194",
-   "duration": "0:54",
-   "url": "https://vod.afreecatv.com/player/210698187",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "ecvhao"
-   ],
-   "origin_nick": "우왁굳"
-  },
-  {
-   "id": "210697221",
-   "type": "CATCH",
-   "title": "[캐치][SBO 본선 3일차 머독vs우왁굳] 머독팀 패배 / 머독 생일 축하하는 베베리와 몰래 생일빵 때리는 양도끼 / 베베리 : 저 왜 안 뽑았어요?",
-   "streamer_id": "whgud533",
-   "streamer_nick": "애플민트라떼",
-   "thumbnail": "https://iflv14.sooplive.com/clip/20261024/647/23448794-c8b7-4b05-b464-84076252b6a8/21495647_r.jpg",
-   "date": "2026-10-24 21:05:23",
-   "views": "383",
-   "duration": "0:32",
-   "url": "https://vod.afreecatv.com/player/210697221",
-   "keywords": [
-    "도끼"
-   ],
-   "origin_ids": [
-    "spbabobj"
-   ],
-   "origin_nick": "머독"
   }
  ]
 }
