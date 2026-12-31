@@ -34,7 +34,7 @@ rescan_hours: 3
 rescan_days: 7
 
 # 사이트에 보관할 최대 영상 수 (넘으면 가장 오래된 것부터 지워요)
-max_items: 2000
+max_items: 10000
 
 # 디스코드 알림 (웹후크 주소는 GitHub 저장소 Settings → Secrets에 DISCORD_WEBHOOK_URL로 넣어요)
 discord:
