@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31 23:25",
+ "updated_at": "2026-12-31 23:31",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -10,7 +10,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2026-12-31 23:19:31",
+   "newest": "2026-12-31 23:29:05",
    "backfill_days": 7,
    "last_rescan": "2026-12-31 21:00:30"
   },
@@ -2408,7 +2408,7 @@
    "titles": [
     "제갈금자 방송 3주년 블루점프 다이아 서버 브왁빵"
    ],
-   "checked": "2026-12-31 23:00:36"
+   "checked": "2026-12-31 23:30:44"
   },
   "299649647": {
    "titles": [
@@ -2513,14 +2513,15 @@
     "로이세끼에서 카운트다운하기  n커넥트 응원 해주면 내년도 잘풀림",
     "로이세끼에서 카운트다운하기  n커넥트 응원"
    ],
-   "checked": "2026-12-31 23:00:36"
+   "checked": "2026-12-31 23:30:44"
   },
   "299697989": {
    "titles": [
     "타요 2026년 타요어워즈",
-    "타요 2026년의 마무리는 로이세끼에서..! 오늘 혹시 술먹나요..?"
+    "타요 2026년의 마무리는 로이세끼에서..! 오늘 혹시 술먹나요..?",
+    "타요 2026년의 마무리는 로이세끼에서 술먹방 합니다!"
    ],
-   "checked": "2026-12-31 23:10:25"
+   "checked": "2026-12-31 23:30:44"
   },
   "299697587": {
    "titles": [
@@ -2530,6 +2531,32 @@
   }
  },
  "items": [
+  {
+   "id": "216874973",
+   "type": "CLIP",
+   "title": "타요: 27년에 네가 코치 한 번 해 줬으면 좋겠어 / 양도끼: 나 되게 의외로 코치 잘한다~ ( w. 햇비 진호 )",
+   "streamer_id": "hong5312",
+   "streamer_nick": "진수곡괭이",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20261231/053/209c00cd-bc3d-4651-90ac-d71352fb9569/45737053_r.jpg",
+   "date": "2026-12-31 23:29:05",
+   "views": "1",
+   "duration": "1:56",
+   "url": "https://vod.afreecatv.com/player/216874973",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "b13246"
+   ],
+   "origin_nick": "타요~",
+   "org_title_no": "",
+   "org_timestamp": "1798727345",
+   "broad_no": "299697989",
+   "b_title": "타요: 27년에 네가 코치 한 번 해 줬으면 좋겠어 / 양도끼: 나 되게 의외로 코치 잘한다~ ( w. 햇비 진호 )",
+   "title_history": [],
+   "broad_title": "타요 2026년의 마무리는 로이세끼에서 술먹방 합니다!",
+   "unedited": false
+  },
   {
    "id": "216863823",
    "type": "CATCH",
@@ -2579,7 +2606,7 @@
    "broad_no": "299697989",
    "b_title": "타요 2026년 타요어워즈) 최다 합방 시간상-양도끼",
    "title_history": [],
-   "broad_title": "타요 2026년의 마무리는 로이세끼에서..! 오늘 혹시 술먹나요..?",
+   "broad_title": "타요 2026년의 마무리는 로이세끼에서 술먹방 합니다!",
    "unedited": false
   },
   {
@@ -2590,7 +2617,7 @@
    "streamer_nick": "친친라",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261231/529/ba61e130-d599-4c87-bcda-7f832c0eb0dd/45732529_r.jpg",
    "date": "2026-12-31 21:33:40",
-   "views": "10",
+   "views": "11",
    "duration": "1:54",
    "url": "https://vod.afreecatv.com/player/216860939",
    "keywords": [
@@ -2605,7 +2632,7 @@
    "broad_no": "299697989",
    "b_title": "타요어워즈 최다 합방 시간상 : 양도끼",
    "title_history": [],
-   "broad_title": "타요 2026년의 마무리는 로이세끼에서..! 오늘 혹시 술먹나요..?",
+   "broad_title": "타요 2026년의 마무리는 로이세끼에서 술먹방 합니다!",
    "unedited": false
   },
   {
@@ -2720,7 +2747,7 @@
    "streamer_nick": "동그란펭귄_",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261231_45726679_1_r",
    "date": "2026-12-31 18:37:01",
-   "views": "24",
+   "views": "25",
    "duration": "1:11",
    "url": "https://vod.afreecatv.com/player/216841483",
    "keywords": [
@@ -2902,7 +2929,7 @@
    "streamer_nick": "메론사이다",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261231_45719647_1_r",
    "date": "2026-12-31 11:59:52",
-   "views": "272",
+   "views": "274",
    "duration": "1:18",
    "url": "https://vod.afreecatv.com/player/216815509",
    "keywords": [
@@ -2954,7 +2981,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=clip_20261231_735_207ad367-120d-4bc5-9b50-45faf1d73e58_45712735_r&column=2&t=1798645383",
    "date": "2026-12-31 00:40:26",
-   "views": "510",
+   "views": "513",
    "duration": "0:32",
    "url": "https://vod.afreecatv.com/player/216783901",
    "keywords": [
@@ -19362,7 +19389,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261210/879/a98f9e27-f4f8-455d-a80e-37921c1dfd24/45209879_r.jpg",
    "date": "2026-12-10 21:06:39",
-   "views": "562",
+   "views": "563",
    "duration": "2:00",
    "url": "https://vod.afreecatv.com/player/214941829",
    "keywords": [
@@ -19389,7 +19416,7 @@
    "streamer_nick": "축구도사여",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261210/751/fc7511d9-271d-4635-a7d3-11e61305aafc/45209751_r.jpg",
    "date": "2026-12-10 21:01:52",
-   "views": "62",
+   "views": "63",
    "duration": "1:51",
    "url": "https://vod.afreecatv.com/player/214941379",
    "keywords": [
