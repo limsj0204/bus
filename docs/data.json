@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01 19:01",
+ "updated_at": "2027-01-01 19:05",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -10,7 +10,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2027-01-01 18:59:04",
+   "newest": "2027-01-01 19:04:39",
    "backfill_days": 7,
    "last_rescan": "2027-01-01 18:00:27"
   },
@@ -20,12 +20,12 @@
    "last_rescan": "2027-01-01 18:00:27"
   },
   "단코한끼|CLIP": {
-   "newest": "2027-01-01 18:59:04",
+   "newest": "2027-01-01 19:04:39",
    "backfill_days": 7,
    "last_rescan": "2027-01-01 18:00:27"
   },
   "단코한끼|CATCH": {
-   "newest": "2027-01-01 18:58:46",
+   "newest": "2027-01-01 19:02:18",
    "backfill_days": 7,
    "last_rescan": "2027-01-01 18:00:27"
   },
@@ -2563,7 +2563,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270101/279/af8679a5-37ba-4b6c-af67-c0967b8e73d7/45765279_r.jpg",
    "date": "2027-01-01 18:57:27",
-   "views": "2",
+   "views": "5",
    "duration": "3:41",
    "url": "https://vod.afreecatv.com/player/216962583",
    "keywords": [
@@ -2589,7 +2589,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270101/373/c71c6f7a-a70d-4c84-bf08-990fa7989b89/45761373_r.jpg",
    "date": "2027-01-01 15:43:35",
-   "views": "53",
+   "views": "54",
    "duration": "2:22",
    "url": "https://vod.afreecatv.com/player/216947395",
    "keywords": [
@@ -22147,7 +22147,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261207/945/0d99c94f-5028-450c-a8c0-bee7a04f82b3/45141945_r.jpg",
    "date": "2026-12-07 20:52:04",
-   "views": "941",
+   "views": "942",
    "duration": "2:47",
    "url": "https://vod.afreecatv.com/player/214674213",
    "keywords": [
