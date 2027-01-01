@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02 01:10",
+ "updated_at": "2027-01-02 01:15",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -10,22 +10,22 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2027-01-02 01:09:02",
+   "newest": "2027-01-02 01:13:41",
    "backfill_days": 7,
    "last_rescan": "2027-01-02 00:00:54"
   },
   "도끼|CATCH": {
-   "newest": "2027-01-01 23:46:18",
+   "newest": "2027-01-02 01:11:09",
    "backfill_days": 7,
    "last_rescan": "2027-01-02 00:00:54"
   },
   "단코한끼|CLIP": {
-   "newest": "2027-01-02 01:09:02",
+   "newest": "2027-01-02 01:13:41",
    "backfill_days": 7,
    "last_rescan": "2027-01-02 00:00:54"
   },
   "단코한끼|CATCH": {
-   "newest": "2027-01-02 00:41:59",
+   "newest": "2027-01-02 01:11:09",
    "backfill_days": 7,
    "last_rescan": "2027-01-02 00:00:54"
   },
@@ -35,7 +35,7 @@
    "last_rescan": "2027-01-02 00:00:54"
   },
   "함장|CATCH": {
-   "newest": "2027-01-01 14:47:31",
+   "newest": "2027-01-02 01:11:09",
    "backfill_days": 7,
    "last_rescan": "2027-01-02 00:00:54"
   },
@@ -2577,7 +2577,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270101/751/b547cf2f-cd6a-4ebb-a2cc-0e8e681ac1e6/22691751_r.jpg",
    "date": "2027-01-01 22:31:08",
-   "views": "23",
+   "views": "25",
    "duration": "0:43",
    "url": "https://vod.afreecatv.com/player/216986239",
    "keywords": [
@@ -2629,7 +2629,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270101/121/360af9a8-b751-48a4-82d1-8d91111335d8/45771121_r.jpg",
    "date": "2027-01-01 21:29:36",
-   "views": "135",
+   "views": "138",
    "duration": "1:08",
    "url": "https://vod.afreecatv.com/player/216979297",
    "keywords": [
@@ -2681,7 +2681,7 @@
    "streamer_nick": "빙듁",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270101/301/820d0c6e-5b47-47ad-a1fa-f680190ccf45/45766301_r.jpg",
    "date": "2027-01-01 19:24:29",
-   "views": "86",
+   "views": "89",
    "duration": "1:08",
    "url": "https://vod.afreecatv.com/player/216965411",
    "keywords": [
