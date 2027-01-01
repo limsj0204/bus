@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01 14:50",
+ "updated_at": "2027-01-01 14:55",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -10,7 +10,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2027-01-01 13:31:13",
+   "newest": "2027-01-01 14:51:17",
    "backfill_days": 7,
    "last_rescan": "2027-01-01 12:00:32"
   },
@@ -2539,9 +2539,41 @@
     "오늘은 새해 잔잔뱅임"
    ],
    "checked": "2027-01-01 14:40:22"
+  },
+  "299713149": {
+   "titles": [
+    "새해 기념 웹캠 트래킹 셋팅"
+   ],
+   "checked": "2027-01-01 14:55:18"
   }
  },
  "items": [
+  {
+   "id": "216944093",
+   "type": "CLIP",
+   "title": "양도끼 12월 22일 도로주행 합격 로하 반응",
+   "streamer_id": "wnsdud4206",
+   "streamer_nick": "개랑놀은자",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20270101/555/9f611504-113d-4d6c-9b37-64ed84a4b98b/45760555_r.jpg",
+   "date": "2027-01-01 14:51:17",
+   "views": "1",
+   "duration": "1:44",
+   "url": "https://vod.afreecatv.com/player/216944093",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "haroha"
+   ],
+   "origin_nick": "하로하!",
+   "org_title_no": "",
+   "org_timestamp": "1798782677",
+   "broad_no": "299713149",
+   "b_title": "양도끼 12월 22일 도로주행 합격 로하 반응",
+   "title_history": [],
+   "broad_title": "새해 기념 웹캠 트래킹 셋팅",
+   "unedited": false
+  },
   {
    "id": "216939711",
    "type": "CLIP",
@@ -2680,7 +2712,7 @@
    "streamer_nick": "나드리신",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261231/527/738fa36b-4197-403e-89d7-bf7702444fc8/22668527_r.jpg",
    "date": "2026-12-31 20:43:58",
-   "views": "1219",
+   "views": "1222",
    "duration": "0:37",
    "url": "https://vod.afreecatv.com/player/216854849",
    "keywords": [
