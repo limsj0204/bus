@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01 19:25",
+ "updated_at": "2027-01-01 19:31",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -10,7 +10,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2027-01-01 19:24:42",
+   "newest": "2027-01-01 19:30:03",
    "backfill_days": 7,
    "last_rescan": "2027-01-01 18:00:27"
   },
@@ -20,7 +20,7 @@
    "last_rescan": "2027-01-01 18:00:27"
   },
   "단코한끼|CLIP": {
-   "newest": "2027-01-01 19:24:42",
+   "newest": "2027-01-01 19:30:03",
    "backfill_days": 7,
    "last_rescan": "2027-01-01 18:00:27"
   },
@@ -2538,23 +2538,49 @@
    "titles": [
     "오늘은 새해 잔잔뱅임"
    ],
-   "checked": "2027-01-01 19:00:26"
+   "checked": "2027-01-01 19:30:36"
   },
   "299713149": {
    "titles": [
     "새해 기념 웹캠 트래킹 셋팅",
     "아ㅏ"
    ],
-   "checked": "2027-01-01 19:00:26"
+   "checked": "2027-01-01 19:30:36"
   },
   "299718813": {
    "titles": [
     "신년부터 우리 달려보눈거다"
    ],
-   "checked": "2027-01-01 19:25:17"
+   "checked": "2027-01-01 19:30:36"
   }
  },
  "items": [
+  {
+   "id": "216965625",
+   "type": "CLIP",
+   "title": "[민결희 반응] 블루점프화 되면서 수위가 높아져가는 양도끼(w.타요)",
+   "streamer_id": "whgud533",
+   "streamer_nick": "애플민트라떼",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20270101/389/8ebb7211-3a31-44fb-bceb-0398164c5e8c/45766389_r.jpg",
+   "date": "2027-01-01 19:26:59",
+   "views": "9",
+   "duration": "1:20",
+   "url": "https://vod.afreecatv.com/player/216965625",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "mingyeolhee"
+   ],
+   "origin_nick": "민결희",
+   "org_title_no": "",
+   "org_timestamp": "1798799219",
+   "broad_no": "299718813",
+   "b_title": "[민결희 반응] 블루점프화 되면서 수위가 높아져가는 양도끼(w.타요)",
+   "title_history": [],
+   "broad_title": "신년부터 우리 달려보눈거다",
+   "unedited": false
+  },
   {
    "id": "216965411",
    "type": "CLIP",
@@ -2563,7 +2589,7 @@
    "streamer_nick": "빙듁",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270101/301/820d0c6e-5b47-47ad-a1fa-f680190ccf45/45766301_r.jpg",
    "date": "2027-01-01 19:24:29",
-   "views": "1",
+   "views": "4",
    "duration": "1:08",
    "url": "https://vod.afreecatv.com/player/216965411",
    "keywords": [
@@ -2589,7 +2615,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270101/279/af8679a5-37ba-4b6c-af67-c0967b8e73d7/45765279_r.jpg",
    "date": "2027-01-01 18:57:27",
-   "views": "16",
+   "views": "18",
    "duration": "3:41",
    "url": "https://vod.afreecatv.com/player/216962583",
    "keywords": [
@@ -15357,7 +15383,7 @@
    "streamer_nick": "주장._.",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261222/141/2aafae46-61ea-4f94-81c2-4ee80c9a889e/45485141_r.jpg",
    "date": "2026-12-22 19:53:33",
-   "views": "105",
+   "views": "107",
    "duration": "4:19",
    "url": "https://vod.afreecatv.com/player/215987563",
    "keywords": [
