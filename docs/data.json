@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01 20:36",
+ "updated_at": "2027-01-01 20:40",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -10,7 +10,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2027-01-01 20:34:46",
+   "newest": "2027-01-01 20:35:07",
    "backfill_days": 7,
    "last_rescan": "2027-01-01 18:00:27"
   },
@@ -20,7 +20,7 @@
    "last_rescan": "2027-01-01 18:00:27"
   },
   "단코한끼|CLIP": {
-   "newest": "2027-01-01 20:35:07",
+   "newest": "2027-01-01 20:36:07",
    "backfill_days": 7,
    "last_rescan": "2027-01-01 18:00:27"
   },
@@ -2589,7 +2589,7 @@
    "streamer_nick": "빙듁",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270101/301/820d0c6e-5b47-47ad-a1fa-f680190ccf45/45766301_r.jpg",
    "date": "2027-01-01 19:24:29",
-   "views": "31",
+   "views": "32",
    "duration": "1:08",
    "url": "https://vod.afreecatv.com/player/216965411",
    "keywords": [
@@ -20246,7 +20246,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261210_45201263_1_r&column=2&t=1796875610",
    "date": "2026-12-10 13:05:37",
-   "views": "779",
+   "views": "780",
    "duration": "1:44",
    "url": "https://vod.afreecatv.com/player/214909445",
    "keywords": [
@@ -20273,7 +20273,7 @@
    "streamer_nick": "펠레르",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261210_45201241_1_r&column=2&t=1796875425",
    "date": "2026-12-10 13:01:19",
-   "views": "616",
+   "views": "617",
    "duration": "1:30",
    "url": "https://vod.afreecatv.com/player/214909293",
    "keywords": [
