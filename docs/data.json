@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01 15:25",
+ "updated_at": "2027-01-01 15:30",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -10,7 +10,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2027-01-01 15:21:34",
+   "newest": "2027-01-01 15:25:19",
    "backfill_days": 7,
    "last_rescan": "2027-01-01 15:00:30"
   },
@@ -2544,10 +2544,36 @@
    "titles": [
     "새해 기념 웹캠 트래킹 셋팅"
    ],
-   "checked": "2027-01-01 15:25:22"
+   "checked": "2027-01-01 15:30:24"
   }
  },
  "items": [
+  {
+   "id": "216946179",
+   "type": "CLIP",
+   "title": "블점 회의 있는거 까먹고 방송 킨 양도끼의 방제 로하 반응",
+   "streamer_id": "wnsdud4206",
+   "streamer_nick": "개랑놀은자",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20270101/061/0cd084d5-489f-45cd-b018-d087a35e30ee/45761061_r.jpg",
+   "date": "2027-01-01 15:25:19",
+   "views": "2",
+   "duration": "0:29",
+   "url": "https://vod.afreecatv.com/player/216946179",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "haroha"
+   ],
+   "origin_nick": "하로하!",
+   "org_title_no": "",
+   "org_timestamp": "1798784719",
+   "broad_no": "299713149",
+   "b_title": "블점 회의 있는거 까먹고 방송 킨 양도끼의 방제 로하 반응",
+   "title_history": [],
+   "broad_title": "새해 기념 웹캠 트래킹 셋팅",
+   "unedited": false
+  },
   {
    "id": "216945929",
    "type": "CLIP",
@@ -2556,7 +2582,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270101/007/3da89060-9b01-4554-bc05-79166b0b22a2/45761007_r.jpg",
    "date": "2027-01-01 15:21:34",
-   "views": "1",
+   "views": "2",
    "duration": "2:48",
    "url": "https://vod.afreecatv.com/player/216945929",
    "keywords": [
@@ -2582,7 +2608,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270101/791/16281eb6-2184-4b1d-a2ee-7dd39f4c88a6/45760791_r.jpg",
    "date": "2027-01-01 15:07:00",
-   "views": "6",
+   "views": "9",
    "duration": "1:11",
    "url": "https://vod.afreecatv.com/player/216945031",
    "keywords": [
@@ -2608,7 +2634,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270101/555/9f611504-113d-4d6c-9b37-64ed84a4b98b/45760555_r.jpg",
    "date": "2027-01-01 14:51:17",
-   "views": "4",
+   "views": "5",
    "duration": "1:44",
    "url": "https://vod.afreecatv.com/player/216944093",
    "keywords": [
@@ -2634,7 +2660,7 @@
    "streamer_nick": "boraJoa●",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270101/323/d2e7a0e8-7c32-403e-9ac2-206643430ea7/45759323_r.jpg",
    "date": "2027-01-01 13:31:13",
-   "views": "14",
+   "views": "15",
    "duration": "1:27",
    "url": "https://vod.afreecatv.com/player/216939711",
    "keywords": [
@@ -2764,7 +2790,7 @@
    "streamer_nick": "나드리신",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261231/527/738fa36b-4197-403e-89d7-bf7702444fc8/22668527_r.jpg",
    "date": "2026-12-31 20:43:58",
-   "views": "1278",
+   "views": "1291",
    "duration": "0:37",
    "url": "https://vod.afreecatv.com/player/216854849",
    "keywords": [
