@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01 21:45",
+ "updated_at": "2027-01-01 21:50",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -10,7 +10,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2027-01-01 21:37:20",
+   "newest": "2027-01-01 21:47:09",
    "backfill_days": 7,
    "last_rescan": "2027-01-01 21:00:31"
   },
@@ -20,7 +20,7 @@
    "last_rescan": "2027-01-01 21:00:31"
   },
   "단코한끼|CLIP": {
-   "newest": "2027-01-01 21:22:44",
+   "newest": "2027-01-01 21:47:09",
    "backfill_days": 7,
    "last_rescan": "2027-01-01 21:00:31"
   },
@@ -2589,7 +2589,7 @@
    "streamer_nick": "빙듁",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270101/301/820d0c6e-5b47-47ad-a1fa-f680190ccf45/45766301_r.jpg",
    "date": "2027-01-01 19:24:29",
-   "views": "42",
+   "views": "43",
    "duration": "1:08",
    "url": "https://vod.afreecatv.com/player/216965411",
    "keywords": [
