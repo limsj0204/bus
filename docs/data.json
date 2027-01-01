@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01 19:20",
+ "updated_at": "2027-01-01 19:25",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -10,7 +10,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2027-01-01 19:18:01",
+   "newest": "2027-01-01 19:24:42",
    "backfill_days": 7,
    "last_rescan": "2027-01-01 18:00:27"
   },
@@ -20,7 +20,7 @@
    "last_rescan": "2027-01-01 18:00:27"
   },
   "단코한끼|CLIP": {
-   "newest": "2027-01-01 19:18:01",
+   "newest": "2027-01-01 19:24:42",
    "backfill_days": 7,
    "last_rescan": "2027-01-01 18:00:27"
   },
@@ -30,7 +30,7 @@
    "last_rescan": "2027-01-01 18:00:27"
   },
   "함장|CLIP": {
-   "newest": "2027-01-01 02:38:53",
+   "newest": "2027-01-01 19:24:29",
    "backfill_days": 7,
    "last_rescan": "2027-01-01 18:00:27"
   },
@@ -2551,10 +2551,36 @@
    "titles": [
     "신년부터 우리 달려보눈거다"
    ],
-   "checked": "2027-01-01 19:00:26"
+   "checked": "2027-01-01 19:25:17"
   }
  },
  "items": [
+  {
+   "id": "216965411",
+   "type": "CLIP",
+   "title": "타요 산타 방셀에서 풀발기 모자 매력적이었다며 맛잇겠다는 함장 / 민결희 반응",
+   "streamer_id": "shaking1234",
+   "streamer_nick": "빙듁",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20270101/301/820d0c6e-5b47-47ad-a1fa-f680190ccf45/45766301_r.jpg",
+   "date": "2027-01-01 19:24:29",
+   "views": "1",
+   "duration": "1:08",
+   "url": "https://vod.afreecatv.com/player/216965411",
+   "keywords": [
+    "함장"
+   ],
+   "origin_ids": [
+    "mingyeolhee"
+   ],
+   "origin_nick": "민결희",
+   "org_title_no": "",
+   "org_timestamp": "1798799069",
+   "broad_no": "299718813",
+   "b_title": "타요 산타 방셀에서 풀발기 모자 매력적이었다며 맛잇겠다는 함장 / 민결희 반응",
+   "title_history": [],
+   "broad_title": "신년부터 우리 달려보눈거다",
+   "unedited": false
+  },
   {
    "id": "216962583",
    "type": "CLIP",
@@ -2563,7 +2589,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270101/279/af8679a5-37ba-4b6c-af67-c0967b8e73d7/45765279_r.jpg",
    "date": "2027-01-01 18:57:27",
-   "views": "14",
+   "views": "16",
    "duration": "3:41",
    "url": "https://vod.afreecatv.com/player/216962583",
    "keywords": [
