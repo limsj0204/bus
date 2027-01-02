@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02 18:46",
+ "updated_at": "2027-01-02 18:50",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -10,7 +10,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2027-01-02 18:41:56",
+   "newest": "2027-01-02 18:48:55",
    "backfill_days": 7,
    "last_rescan": "2027-01-02 18:00:27"
   },
@@ -2578,7 +2578,7 @@
    "titles": [
     "않이;;;  쇠구컵 그리고 버축리... 감컴퍼니 버블란"
    ],
-   "checked": "2027-01-02 18:15:42"
+   "checked": "2027-01-02 18:50:21"
   },
   "299737739": {
    "titles": [
@@ -2607,6 +2607,32 @@
  },
  "items": [
   {
+   "id": "217060117",
+   "type": "CLIP",
+   "title": "블점화가 진행되며 높아지는 도끼의 수위 금자 반응",
+   "streamer_id": "wnsdud4206",
+   "streamer_nick": "개랑놀은자",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20270102/197/eae1140d-5b5b-4949-8ad2-df5abe84f2ab/45792197_r.jpg",
+   "date": "2027-01-02 18:48:55",
+   "views": "1",
+   "duration": "1:06",
+   "url": "https://vod.afreecatv.com/player/217060117",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "dlsn9911"
+   ],
+   "origin_nick": "제갈금자",
+   "org_title_no": "",
+   "org_timestamp": "1798883335",
+   "broad_no": "299737739",
+   "b_title": "블점화가 진행되며 높아지는 도끼의 수위 금자 반응",
+   "title_history": [],
+   "broad_title": "밀린 카페 탐방과 완벽한 타인 같이 봐요!!",
+   "unedited": false
+  },
+  {
    "id": "217059451",
    "type": "CLIP",
    "title": "양도끼: \"마로니 죽여버릴거야\" 금자 반응",
@@ -2614,7 +2640,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270102/029/bb2603fe-488e-403d-9044-158439809685/45792029_r.jpg",
    "date": "2027-01-02 18:41:56",
-   "views": "1",
+   "views": "6",
    "duration": "1:34",
    "url": "https://vod.afreecatv.com/player/217059451",
    "keywords": [
@@ -2640,7 +2666,7 @@
    "streamer_nick": "드높이denope",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270102/575/e9b75d4f-94d9-4850-95fb-47b7da79b841/45791575_r.jpg",
    "date": "2027-01-02 18:21:27",
-   "views": "13",
+   "views": "16",
    "duration": "0:20",
    "url": "https://vod.afreecatv.com/player/217057667",
    "keywords": [
@@ -2744,7 +2770,7 @@
    "streamer_nick": "식량꽁처",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270102/223/e9eb6790-2d18-4909-b1c1-30390837175c/45790223_r.jpg",
    "date": "2027-01-02 17:27:30",
-   "views": "132",
+   "views": "137",
    "duration": "2:12",
    "url": "https://vod.afreecatv.com/player/217052881",
    "keywords": [
@@ -2796,7 +2822,7 @@
    "streamer_nick": "동그란펭귄_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270102/557/2cbf4461-88dd-4586-ae8d-2c39021f57a0/22702557_r.jpg",
    "date": "2027-01-02 17:20:22",
-   "views": "32",
+   "views": "33",
    "duration": "0:35",
    "url": "https://vod.afreecatv.com/player/217052319",
    "keywords": [
@@ -2822,7 +2848,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270102/961/73e02ab7-3150-416a-aa49-e0c27869ad3f/45789961_r.jpg",
    "date": "2027-01-02 17:18:42",
-   "views": "36",
+   "views": "37",
    "duration": "1:44",
    "url": "https://vod.afreecatv.com/player/217052195",
    "keywords": [
@@ -2848,7 +2874,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270102/933/27585f9e-1707-478e-9047-ef0fde1ff156/45789933_r.jpg",
    "date": "2027-01-02 17:18:04",
-   "views": "170",
+   "views": "176",
    "duration": "1:11",
    "url": "https://vod.afreecatv.com/player/217052131",
    "keywords": [
@@ -2874,7 +2900,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270102/751/ca34ca9a-2a7a-4279-bfb0-d795c6d96b4f/45789751_r.jpg",
    "date": "2027-01-02 17:10:57",
-   "views": "23",
+   "views": "24",
    "duration": "2:55",
    "url": "https://vod.afreecatv.com/player/217051497",
    "keywords": [
@@ -2900,7 +2926,7 @@
    "streamer_nick": "카_린",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270102/547/985d723b-d9a8-48cf-b8b4-b9555035f497/45789547_r.jpg",
    "date": "2027-01-02 17:01:33",
-   "views": "48",
+   "views": "51",
    "duration": "1:04",
    "url": "https://vod.afreecatv.com/player/217050735",
    "keywords": [
@@ -2926,7 +2952,7 @@
    "streamer_nick": "빵안사온단츄",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20270102_45788133_1_r&column=2&t=1798871938",
    "date": "2027-01-02 15:33:26",
-   "views": "44",
+   "views": "45",
    "duration": "3:03",
    "url": "https://vod.afreecatv.com/player/217044543",
    "keywords": [
@@ -3238,7 +3264,7 @@
    "streamer_nick": "빙듁",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270101/301/820d0c6e-5b47-47ad-a1fa-f680190ccf45/45766301_r.jpg",
    "date": "2027-01-01 19:24:29",
-   "views": "175",
+   "views": "177",
    "duration": "1:08",
    "url": "https://vod.afreecatv.com/player/216965411",
    "keywords": [
