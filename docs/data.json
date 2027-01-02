@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02 15:05",
+ "updated_at": "2027-01-02 15:11",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -10,7 +10,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2027-01-02 14:46:59",
+   "newest": "2027-01-02 15:10:12",
    "backfill_days": 7,
    "last_rescan": "2027-01-02 15:00:46"
   },
@@ -20,7 +20,7 @@
    "last_rescan": "2027-01-02 15:00:46"
   },
   "단코한끼|CLIP": {
-   "newest": "2027-01-02 15:00:46",
+   "newest": "2027-01-02 15:10:12",
    "backfill_days": 7,
    "last_rescan": "2027-01-02 15:00:46"
   },
@@ -2571,10 +2571,62 @@
    "titles": [
     "축구 고민.."
    ],
-   "checked": "2027-01-02 14:50:23"
+   "checked": "2027-01-02 15:10:45"
   }
  },
  "items": [
+  {
+   "id": "217043035",
+   "type": "CLIP",
+   "title": "[단츄]양도끼 어워즈 최고의 케미상 단츄 4위 단츄 반응",
+   "streamer_id": "thskan9900",
+   "streamer_nick": "헤켄",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20270102/667/0c39db7e-da41-4403-a52a-20fb55261373/45787667_r.jpg",
+   "date": "2027-01-02 15:10:12",
+   "views": "0",
+   "duration": "1:15",
+   "url": "https://vod.afreecatv.com/player/217043035",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "danchu17"
+   ],
+   "origin_nick": "단츄♪",
+   "org_title_no": "",
+   "org_timestamp": "1798870212",
+   "broad_no": "299735243",
+   "b_title": "[단츄]양도끼 어워즈 최고의 케미상 단츄 4위 단츄 반응",
+   "title_history": [],
+   "broad_title": "축구 고민..",
+   "unedited": false
+  },
+  {
+   "id": "217042937",
+   "type": "CLIP",
+   "title": "양도끼 어워즈 최고의 동아리상과 케미상을 보고 충격받은 단츄님",
+   "streamer_id": "yjb2013",
+   "streamer_nick": "모자수집가",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20270102/625/1887a7e2-616c-49d5-86c1-515f8a1b7be4/45787625_r.jpg",
+   "date": "2027-01-02 15:08:35",
+   "views": "3",
+   "duration": "1:23",
+   "url": "https://vod.afreecatv.com/player/217042937",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "danchu17"
+   ],
+   "origin_nick": "단츄♪",
+   "org_title_no": "",
+   "org_timestamp": "1798870115",
+   "broad_no": "299735243",
+   "b_title": "양도끼 어워즈 최고의 동아리상과 케미상을 보고 충격받은 단츄님",
+   "title_history": [],
+   "broad_title": "축구 고민..",
+   "unedited": false
+  },
   {
    "id": "217041869",
    "type": "CLIP",
@@ -2583,7 +2635,7 @@
    "streamer_nick": "동그란펭귄_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270102/355/15229c48-83e1-4af3-b854-a196236ec5ed/45787355_r.jpg",
    "date": "2027-01-02 14:46:59",
-   "views": "14",
+   "views": "17",
    "duration": "1:35",
    "url": "https://vod.afreecatv.com/player/217041869",
    "keywords": [
@@ -2609,7 +2661,7 @@
    "streamer_nick": "헤켄",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270102/339/7d85e88f-8b95-40cb-b39c-8f4237b849f3/45787339_r.jpg",
    "date": "2027-01-02 14:45:23",
-   "views": "21",
+   "views": "32",
    "duration": "1:49",
    "url": "https://vod.afreecatv.com/player/217041803",
    "keywords": [
