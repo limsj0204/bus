@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02 17:21",
+ "updated_at": "2027-01-02 17:25",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -15,7 +15,7 @@
    "last_rescan": "2027-01-02 15:00:46"
   },
   "도끼|CATCH": {
-   "newest": "2027-01-02 02:01:47",
+   "newest": "2027-01-02 17:20:22",
    "backfill_days": 7,
    "last_rescan": "2027-01-02 15:00:46"
   },
@@ -2585,9 +2585,41 @@
     "밀린 카페 탐방과 완벽한 타인 같이 봐요!!"
    ],
    "checked": "2027-01-02 17:20:35"
+  },
+  "299735661": {
+   "titles": [
+    "잔디 복귀.. 제가 잘할 수 있을까요? !surfshark [이브닛]"
+   ],
+   "checked": "2027-01-02 17:25:16"
   }
  },
  "items": [
+  {
+   "id": "217052319",
+   "type": "CATCH",
+   "title": "여르미 : 어? 도끼언니가 좋아하는 애니 ㅋㅋㅋㅋㅋㅋㅋㅋ",
+   "streamer_id": "limsj0204",
+   "streamer_nick": "동그란펭귄_",
+   "thumbnail": "https://iflv14.sooplive.com/clip/20270102/557/2cbf4461-88dd-4586-ae8d-2c39021f57a0/22702557_r.jpg",
+   "date": "2027-01-02 17:20:22",
+   "views": "2",
+   "duration": "0:35",
+   "url": "https://vod.afreecatv.com/player/217052319",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "yeorumi030"
+   ],
+   "origin_nick": "여르미_",
+   "org_title_no": "",
+   "org_timestamp": "1798878022",
+   "broad_no": "299735661",
+   "b_title": "여르미 : 어? 도끼언니가 좋아하는 애니 ㅋㅋㅋㅋㅋㅋㅋㅋ",
+   "title_history": [],
+   "broad_title": "잔디 복귀.. 제가 잘할 수 있을까요? !surfshark [이브닛]",
+   "unedited": false
+  },
   {
    "id": "217052195",
    "type": "CLIP",
@@ -2596,7 +2628,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270102/961/73e02ab7-3150-416a-aa49-e0c27869ad3f/45789961_r.jpg",
    "date": "2027-01-02 17:18:42",
-   "views": "3",
+   "views": "9",
    "duration": "1:44",
    "url": "https://vod.afreecatv.com/player/217052195",
    "keywords": [
@@ -2622,7 +2654,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270102/933/27585f9e-1707-478e-9047-ef0fde1ff156/45789933_r.jpg",
    "date": "2027-01-02 17:18:04",
-   "views": "8",
+   "views": "28",
    "duration": "1:11",
    "url": "https://vod.afreecatv.com/player/217052131",
    "keywords": [
@@ -2648,7 +2680,7 @@
    "streamer_nick": "개랑놀은자",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270102/751/ca34ca9a-2a7a-4279-bfb0-d795c6d96b4f/45789751_r.jpg",
    "date": "2027-01-02 17:10:57",
-   "views": "0",
+   "views": "4",
    "duration": "2:55",
    "url": "https://vod.afreecatv.com/player/217051497",
    "keywords": [
@@ -2674,7 +2706,7 @@
    "streamer_nick": "카_린",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270102/547/985d723b-d9a8-48cf-b8b4-b9555035f497/45789547_r.jpg",
    "date": "2027-01-02 17:01:33",
-   "views": "16",
+   "views": "18",
    "duration": "1:04",
    "url": "https://vod.afreecatv.com/player/217050735",
    "keywords": [
@@ -2700,7 +2732,7 @@
    "streamer_nick": "빵안사온단츄",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20270102_45788133_1_r&column=2&t=1798871938",
    "date": "2027-01-02 15:33:26",
-   "views": "32",
+   "views": "33",
    "duration": "3:03",
    "url": "https://vod.afreecatv.com/player/217044543",
    "keywords": [
@@ -2830,7 +2862,7 @@
    "streamer_nick": "헤켄",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270102/339/7d85e88f-8b95-40cb-b39c-8f4237b849f3/45787339_r.jpg",
    "date": "2027-01-02 14:45:23",
-   "views": "89",
+   "views": "91",
    "duration": "1:49",
    "url": "https://vod.afreecatv.com/player/217041803",
    "keywords": [
@@ -2856,7 +2888,7 @@
    "streamer_nick": "모자수집가",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270102/271/025b2bf8-73cb-4ac0-a7be-ea110615ff1b/45787271_r.jpg",
    "date": "2027-01-02 14:39:59",
-   "views": "30",
+   "views": "31",
    "duration": "2:11",
    "url": "https://vod.afreecatv.com/player/217041553",
    "keywords": [
@@ -2882,7 +2914,7 @@
    "streamer_nick": "낫애니모어",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270102/411/fee91ca6-9bc4-4228-bbcf-19fab95d7858/45786411_r.jpg",
    "date": "2027-01-02 13:36:33",
-   "views": "127",
+   "views": "128",
    "duration": "1:47",
    "url": "https://vod.afreecatv.com/player/217038137",
    "keywords": [
@@ -47995,7 +48027,7 @@
    "streamer_nick": "낫애니모어",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261109/477/c612b8b2-c5c5-47f3-bb64-37ee1ccdcd2e/44481477_r.jpg",
    "date": "2026-11-09 19:14:08",
-   "views": "10251",
+   "views": "10252",
    "duration": "1:13",
    "url": "https://vod.afreecatv.com/player/212156085",
    "keywords": [
