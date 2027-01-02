@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02 15:35",
+ "updated_at": "2027-01-02 15:40",
  "keywords": [
   "도끼",
   "단코한끼",
@@ -10,7 +10,7 @@
  ],
  "progress": {
   "도끼|CLIP": {
-   "newest": "2027-01-02 15:10:12",
+   "newest": "2027-01-02 15:33:26",
    "backfill_days": 7,
    "last_rescan": "2027-01-02 15:00:46"
   },
@@ -25,7 +25,7 @@
    "last_rescan": "2027-01-02 15:00:46"
   },
   "단코한끼|CATCH": {
-   "newest": "2027-01-02 15:21:42",
+   "newest": "2027-01-02 15:39:01",
    "backfill_days": 7,
    "last_rescan": "2027-01-02 15:00:46"
   },
@@ -2569,12 +2569,65 @@
   },
   "299735243": {
    "titles": [
-    "축구 고민.."
+    "축구 고민..",
+    "사도 같이보기 (안본눈)"
    ],
-   "checked": "2027-01-02 15:10:45"
+   "checked": "2027-01-02 15:40:19"
   }
  },
  "items": [
+  {
+   "id": "217044543",
+   "type": "CLIP",
+   "title": "[단츄] 블루점프 다이아 서버 중 멤버들에게 식폭행 당하는 양도끼",
+   "streamer_id": "kty724",
+   "streamer_nick": "빵안사온단츄",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20270102_45788133_1_r&column=2&t=1798871938",
+   "date": "2027-01-02 15:33:26",
+   "views": "1",
+   "duration": "3:03",
+   "url": "https://vod.afreecatv.com/player/217044543",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "danchu17"
+   ],
+   "origin_nick": "단츄♪",
+   "org_title_no": "217044251",
+   "org_timestamp": "1798871606",
+   "broad_no": "299735243",
+   "b_title": "[단츄] 블루점프 다이아 서버 중 멤버들에게 식폭행 당하는 양도끼",
+   "title_history": [],
+   "broad_title": "사도 같이보기 (안본눈)",
+   "unedited": false
+  },
+  {
+   "id": "217044497",
+   "type": "CLIP",
+   "title": "[단츄] 꼼장어 비주얼 보고 기겁하는 양도끼 - 그런 모습이 그저 귀엽게 느껴지는 단츄",
+   "streamer_id": "kty724",
+   "streamer_nick": "빵안사온단츄",
+   "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20270102_45788111_1_r&column=2&t=1798871860",
+   "date": "2027-01-02 15:32:30",
+   "views": "1",
+   "duration": "4:36",
+   "url": "https://vod.afreecatv.com/player/217044497",
+   "keywords": [
+    "도끼"
+   ],
+   "origin_ids": [
+    "danchu17"
+   ],
+   "origin_nick": "단츄♪",
+   "org_title_no": "217044251",
+   "org_timestamp": "1798871550",
+   "broad_no": "299735243",
+   "b_title": "[단츄] 꼼장어 비주얼 보고 기겁하는 양도끼 - 그런 모습이 그저 귀엽게 느껴지는 단츄",
+   "title_history": [],
+   "broad_title": "사도 같이보기 (안본눈)",
+   "unedited": false
+  },
   {
    "id": "217043035",
    "type": "CLIP",
@@ -2583,7 +2636,7 @@
    "streamer_nick": "헤켄",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270102/667/0c39db7e-da41-4403-a52a-20fb55261373/45787667_r.jpg",
    "date": "2027-01-02 15:10:12",
-   "views": "16",
+   "views": "18",
    "duration": "1:15",
    "url": "https://vod.afreecatv.com/player/217043035",
    "keywords": [
@@ -2598,7 +2651,7 @@
    "broad_no": "299735243",
    "b_title": "[단츄]양도끼 어워즈 최고의 케미상 단츄 4위 단츄 반응",
    "title_history": [],
-   "broad_title": "축구 고민..",
+   "broad_title": "사도 같이보기 (안본눈)",
    "unedited": false
   },
   {
@@ -2624,7 +2677,7 @@
    "broad_no": "299735243",
    "b_title": "양도끼 어워즈 최고의 동아리상과 케미상을 보고 충격받은 단츄님",
    "title_history": [],
-   "broad_title": "축구 고민..",
+   "broad_title": "사도 같이보기 (안본눈)",
    "unedited": false
   },
   {
@@ -2635,7 +2688,7 @@
    "streamer_nick": "동그란펭귄_",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270102/355/15229c48-83e1-4af3-b854-a196236ec5ed/45787355_r.jpg",
    "date": "2027-01-02 14:46:59",
-   "views": "29",
+   "views": "30",
    "duration": "1:35",
    "url": "https://vod.afreecatv.com/player/217041869",
    "keywords": [
@@ -2650,7 +2703,7 @@
    "broad_no": "299735243",
    "b_title": "양도끼 다이아서버 애교 / 단츄 반응",
    "title_history": [],
-   "broad_title": "축구 고민..",
+   "broad_title": "사도 같이보기 (안본눈)",
    "unedited": false
   },
   {
@@ -2661,7 +2714,7 @@
    "streamer_nick": "헤켄",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270102/339/7d85e88f-8b95-40cb-b39c-8f4237b849f3/45787339_r.jpg",
    "date": "2027-01-02 14:45:23",
-   "views": "51",
+   "views": "54",
    "duration": "1:49",
    "url": "https://vod.afreecatv.com/player/217041803",
    "keywords": [
@@ -2676,7 +2729,7 @@
    "broad_no": "299735243",
    "b_title": "[단츄]시청자 머리 위에 다리 올리는 양도끼 단츄 반응",
    "title_history": [],
-   "broad_title": "축구 고민..",
+   "broad_title": "사도 같이보기 (안본눈)",
    "unedited": false
   },
   {
@@ -2702,7 +2755,7 @@
    "broad_no": "299735243",
    "b_title": "시청자 머리 위에 다리 올려놓는 양도끼님보고 단속하는 단츄님",
    "title_history": [],
-   "broad_title": "축구 고민..",
+   "broad_title": "사도 같이보기 (안본눈)",
    "unedited": false
   },
   {
@@ -2713,7 +2766,7 @@
    "streamer_nick": "낫애니모어",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270102/411/fee91ca6-9bc4-4228-bbcf-19fab95d7858/45786411_r.jpg",
    "date": "2027-01-02 13:36:33",
-   "views": "96",
+   "views": "97",
    "duration": "1:47",
    "url": "https://vod.afreecatv.com/player/217038137",
    "keywords": [
@@ -2728,7 +2781,7 @@
    "broad_no": "299735243",
    "b_title": "단츄의 비싼취미 23일 공개(w.결희 한결 도끼 곰이)",
    "title_history": [],
-   "broad_title": "축구 고민..",
+   "broad_title": "사도 같이보기 (안본눈)",
    "unedited": false
   },
   {
@@ -2739,7 +2792,7 @@
    "streamer_nick": "진수곡괭이",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270101/751/b547cf2f-cd6a-4ebb-a2cc-0e8e681ac1e6/22691751_r.jpg",
    "date": "2027-01-01 22:31:08",
-   "views": "72",
+   "views": "73",
    "duration": "0:43",
    "url": "https://vod.afreecatv.com/player/216986239",
    "keywords": [
@@ -2765,7 +2818,7 @@
    "streamer_nick": "애플민트라떼",
    "thumbnail": "https://iflv14.sooplive.com/clip/20270101/667/02236c48-523c-4d2b-925b-432b2984676a/22691667_r.jpg",
    "date": "2027-01-01 22:27:54",
-   "views": "85",
+   "views": "87",
    "duration": "0:39",
    "url": "https://vod.afreecatv.com/player/216985899",
    "keywords": [
@@ -15637,7 +15690,7 @@
    "streamer_nick": "주장._.",
    "thumbnail": "https://iflv14.sooplive.com/clip/20261222/141/2aafae46-61ea-4f94-81c2-4ee80c9a889e/45485141_r.jpg",
    "date": "2026-12-22 19:53:33",
-   "views": "132",
+   "views": "133",
    "duration": "4:19",
    "url": "https://vod.afreecatv.com/player/215987563",
    "keywords": [
@@ -21308,7 +21361,7 @@
    "streamer_nick": "그냥블기단",
    "thumbnail": "https://videoimg.sooplive.com/php/SnapshotLoad.php?rowKey=20261208_45165021_1_r",
    "date": "2026-12-08 21:33:45",
-   "views": "141",
+   "views": "142",
    "duration": "1:43",
    "url": "https://vod.afreecatv.com/player/214765131",
    "keywords": [
